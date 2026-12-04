@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "meta": {
+    "en": {
+      "title": "Our Story — S&R Lab",
+      "description": "Conferences, awards and camps of S&R Lab, Dong-eui University — ISAMS, ICMART, JSOM and the EBM camps since 2023.",
+      "heading": "Our Story",
+      "eyebrow": "Since 2023",
+      "lede": "Conferences, awards and camps since 2023 — where the lab met the field.",
+      "awarded_label": "Awarded for the presentation",
+      "blog_link": "Full post on the blog"
+    },
+    "ko": {
+      "title": "우리 이야기 — S&R Lab",
+      "description": "동의대학교 S&R Lab의 학술대회·수상·캠프 기록. 2023년부터 ISAMS·ICMART·JSOM.",
+      "heading": "우리 이야기",
+      "eyebrow": "2023년부터",
+      "lede": "2023년부터 이어온 학술대회, 수상, 캠프의 기록.",
+      "awarded_label": "발표상 수상",
+      "blog_link": "블로그 원문 보기"
+    }
+  },
+  "hero_image": 2,
+  "hero_caption_en": "S&R Lab at BPEX, Busan",
+  "hero_caption_ko": "부산 BPEX에서, S&R Lab",
+  "years": [
+    {
+      "year": "2025",
+      "items": [
+        {
+          "month": "2025.10.",
+          "text_en": "Student researcher Jeonggwan Yu's presentation at the ISAMS 2025 conference in Busan.",
+          "text_ko": "학생연구자 유정관의 부산 ISAMS 2025 학술대회 발표.",
+          "title_en": "A Two-Step Needle Counting System Using Vibration and Magnetic Alignment",
+          "title_ko": "진동과 자기 정렬을 이용한 2단계 침 계수 시스템",
+          "awarded": true,
+          "images": [
+            4,
+            3
+          ],
+          "hidden": false
+        },
+        {
+          "month": "2025.09.",
+          "text_en": "Prof Kwon's presentation at the Seoul Korean Medicine Association in Seoul.",
+          "text_ko": "권찬영 교수의 서울 대한한의학회 발표.",
+          "title_en": "Multidisciplinary research and the role of Korean medicine doctors in the AI era",
+          "title_ko": "AI 시대의 다학제 연구와 한의사의 역할",
+          "awarded": false,
+          "images": [],
+          "hidden": false
+        },
+        {
+          "month": "2025.09.",
+          "text_en": "With prof. Eunsik Kim from Windsor University, for collaborative research in Republic of Korea.",
+          "text_ko": "윈저대학교 김은식 교수와 국내 공동연구를 위한 자리.",
+          "title_en": "",
+          "title_ko": "",
+          "awarded": false,
+          "images": [
+            5
+          ],
+          "hidden": false
+        },
+        {
+          "month": "2025.09.",
+          "text_en": "Prof Kwon's presentation at the U-BDIA Festival & Tech Transfer Fair in Busan.",
+          "text_ko": "권찬영 교수의 부산 U-BDIA 페스티벌 & 기술이전 설명회 발표.",
+          "title_en": "AI-based Korean Medicine Music Therapy: Development and Therapeutic Applications",
+          "title_ko": "AI 기반 한의 음악치료: 개발과 치료적 적용",
+          "awarded": false,
+          "images": [
+            6
+          ],
+          "hidden": false
+        },
+        {
+          "month": "2025.06.",
+          "text_en": "Prof Kwon's presentation at the JSOM 2025 conference in Japan.",
+          "text_ko": "권찬영 교수의 일본 JSOM 2025 학술대회 발표.",
+          "title_en": "Results of the Korean Medicine Dementia Prevention Project for the Elderly, implemented in Busan",
+          "title_ko": "부산에서 시행한 노인 대상 한의 치매예방 사업의 결과",
+          "awarded": false,
+          "images": [
+            7
+          ],
+          "hidden": false
+        },
+        {
+          "month": "2025.02.",
+          "text_en": "EBM & Digital Healthcare Camp for student researchers.",
+          "text_ko": "학생연구자를 위한 EBM & 디지털 헬스케어 캠프.",
+          "title_en": "",
+          "title_ko": "",
+          "awarded": false,
+          "images": [
+            8
+          ],
+          "hidden": false
+        }
+      ]
+    },
+    {
+      "year": "2024",
+      "items": [
+        {
+          "month": "2024.09.",
+          "text_en": "With student researchers and Professor Seo at the ICMART 2024 conference in Jeju.",
+          "text_ko": "학생연구자들과 서 교수님이 함께한 제주 ICMART 2024 학술대회.",
+          "title_en": "",
+          "title_ko": "",
+          "awarded": false,
+          "images": [
+            9
+          ],
+          "hidden": false
+        },
+        {
+          "month": "2024.09.",
+          "text_en": "Student researcher Ji-Won Lee's presentation at the ICMART 2024 conference in Jeju.",
+          "text_ko": "학생연구자 이지원의 제주 ICMART 2024 발표.",
+          "title_en": "The Fusion of Korean Medicine and Artificial Intelligence",
+          "title_ko": "한의학과 인공지능의 융합",
+          "awarded": false,
+          "images": [
+            10
+          ],
+          "hidden": false
+        },
+        {
+          "month": "2024.09.",
+          "text_en": "Public hearing held on “South Korea's High Suicide Rate and the Role of Korean Medicine Doctors.”",
+          "text_ko": "‘한국의 높은 자살률과 한의사의 역할’ 공청회 개최.",
+          "title_en": "",
+          "title_ko": "",
+          "awarded": false,
+          "images": [
+            11
+          ],
+          "hidden": false
+        },
+        {
+          "month": "2024.01.",
+          "text_en": "Clinical Research Methodology & EBM Camp for student researchers.",
+          "text_ko": "학생연구자를 위한 임상연구 방법론 & EBM 캠프.",
+          "title_en": "",
+          "title_ko": "",
+          "awarded": false,
+          "images": [
+            12
+          ],
+          "hidden": false
+        }
+      ]
+    },
+    {
+      "year": "2023",
+      "items": [
+        {
+          "month": "2023.10.",
+          "text_en": "Student researcher Ji-Won Lee's presentation at the ISAMS 2023 conference in Jeju.",
+          "text_ko": "학생연구자 이지원의 제주 ISAMS 2023 발표.",
+          "title_en": "Korean medicine psychotherapy and traditional Chinese medicine psychotherapy for anxiety",
+          "title_ko": "불안에 대한 한의 정신요법과 중의 정신요법",
+          "awarded": false,
+          "images": [
+            13
+          ],
+          "hidden": false
+        },
+        {
+          "month": "2023.10.",
+          "text_en": "Student researcher Jung-Gyung Lee's presentation at the ISAMS 2023 conference in Jeju.",
+          "text_ko": "학생연구자 이정경의 제주 ISAMS 2023 발표.",
+          "title_en": "Patient status of natural products for sleep improvement",
+          "title_ko": "수면 개선 천연물의 환자 사용 현황",
+          "awarded": false,
+          "images": [
+            14
+          ],
+          "hidden": false
+        },
+        {
+          "month": "2023.10.",
+          "text_en": "Student researcher Sung-Hyun Kang's presentation at the ISAMS 2023 conference in Jeju.",
+          "text_ko": "학생연구자 강성현의 제주 ISAMS 2023 발표.",
+          "title_en": "Suicidal use of East Asian Traditional Herbal medicine",
+          "title_ko": "동아시아 전통 본초의 자살 관련 사용",
+          "awarded": true,
+          "images": [
+            17,
+            16
+          ],
+          "hidden": false
+        },
+        {
+          "month": "2023.10.",
+          "text_en": "Student researcher In-Jun Hwang's presentation at the ISAMS 2023 conference in Jeju.",
+          "text_ko": "학생연구자 황인준의 제주 ISAMS 2023 발표.",
+          "title_en": "A Qualitative Study on the Factors of Satisfaction and Dissatisfaction of Korean Medical College Students in Classes of Pre-Korean Medicine",
+          "title_ko": "예과 수업에 대한 한의과대학생의 만족·불만족 요인에 관한 질적 연구",
+          "awarded": true,
+          "images": [
+            15
+          ],
+          "hidden": false
+        },
+        {
+          "month": "2023.10.",
+          "text_en": "Student researcher Min-Ryeong Park's presentation at the ISAMS 2023 conference in Jeju.",
+          "text_ko": "학생연구자 박민령의 제주 ISAMS 2023 발표.",
+          "title_en": "Analysis of registration information of RCT on suicide attempters: Based on WHO-ICTRP",
+          "title_ko": "자살 시도자 대상 무작위대조시험 등록정보 분석: WHO-ICTRP 기반",
+          "awarded": true,
+          "images": [
+            20,
+            19
+          ],
+          "hidden": false
+        },
+        {
+          "month": "2023.10.",
+          "text_en": "With student researchers: Ji-Won Lee, Jung-Gyung Lee, Sung-Hyun Kang, In-Jun Hwang, and Min-Ryeong Park.",
+          "text_ko": "학생연구자 이지원, 이정경, 강성현, 황인준, 박민령과 함께.",
+          "title_en": "",
+          "title_ko": "",
+          "awarded": false,
+          "images": [
+            18
+          ],
+          "hidden": false
+        },
+        {
+          "month": "2023.09.",
+          "text_en": "With student researchers, Professor Kim, and Professor Seo.",
+          "text_ko": "학생연구자들, 김 교수님, 서 교수님과 함께.",
+          "title_en": "",
+          "title_ko": "",
+          "awarded": false,
+          "images": [
+            21
+          ],
+          "hidden": false
+        },
+        {
+          "month": "2023.01.",
+          "text_en": "Clinical Research Methodology & EBM Camp for student researchers.",
+          "text_ko": "학생연구자를 위한 임상연구 방법론 & EBM 캠프.",
+          "title_en": "",
+          "title_ko": "",
+          "awarded": false,
+          "images": [
+            22
+          ],
+          "hidden": false
+        }
+      ]
+    }
+  ]
+}

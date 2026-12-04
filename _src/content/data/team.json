@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "meta": {
+    "en": {
+      "title": "Team Member — S&R Lab",
+      "description": "Members of S&R Lab, Dong-eui University: full-time researchers, graduate students and undergraduate students.",
+      "heading": "Our team",
+      "eyebrow": "People",
+      "sub": "Stress & Resilience Lab. (Since 2025)",
+      "alumni_heading": "Alumni",
+      "photos_heading": "Hwabyung & Stress Center"
+    },
+    "ko": {
+      "title": "구성원 — S&R Lab",
+      "description": "동의대학교 S&R Lab 구성원. 전임연구원, 대학원생, 학부생.",
+      "heading": "우리 팀",
+      "eyebrow": "구성원",
+      "sub": "Stress & Resilience Lab. (2025년~)",
+      "alumni_heading": "졸업생·수료생",
+      "photos_heading": "화병스트레스센터"
+    }
+  },
+  "groups": [
+    {
+      "en": "Full-time researcher",
+      "ko": "전임연구원",
+      "members": [
+        {
+          "name_en": "Dohi Yun",
+          "name_ko": "윤도희",
+          "role_en": "Clinical Research Coordinator",
+          "role_ko": "임상연구코디네이터",
+          "period_en": "2023–current",
+          "period_ko": "2023–현재",
+          "note": "“그 까~이거!!”",
+          "image": 2
+        },
+        {
+          "name_en": "Seon Yeong Ji",
+          "name_ko": "지선영",
+          "role_en": "Full-time Researcher",
+          "role_ko": "전임연구원",
+          "period_en": "2025–current",
+          "period_ko": "2025–현재",
+          "note": "“모든 날 굿데이!”",
+          "image": 3
+        },
+        {
+          "name_en": "Mingyeong Seo",
+          "name_ko": "서민경",
+          "role_en": "Full-time Researcher · MD (DKM) · Master's degree",
+          "role_ko": "전임연구원 · 한의사 · 석사",
+          "period_en": "2026–current",
+          "period_ko": "2026–현재",
+          "note": "“뜻깊고, 알차게!”",
+          "image": 4
+        }
+      ]
+    },
+    {
+      "en": "Graduate students",
+      "ko": "대학원생",
+      "members": [
+        {
+          "name_en": "Min-Jae Kim",
+          "name_ko": "김민재",
+          "role_en": "MD (DKM) · Master's degree",
+          "role_ko": "한의사 · 석사",
+          "period_en": "2023–current",
+          "period_ko": "2023–현재",
+          "note": "“즐겁게 살아봅시다!”",
+          "image": 5
+        },
+        {
+          "name_en": "Ahreum Maeng",
+          "name_ko": "맹아름",
+          "role_en": "MD (DKM) · Doctor's degree",
+          "role_ko": "한의사 · 박사",
+          "period_en": "2025–current",
+          "period_ko": "2025–현재",
+          "note": "“하고싶은건 하고 살자”",
+          "image": 6
+        },
+        {
+          "name_en": "Gyeongmin Son",
+          "name_ko": "손경민",
+          "role_en": "MD (DKM) · Master's degree",
+          "role_ko": "한의사 · 석사",
+          "period_en": "2026–current",
+          "period_ko": "2026–현재",
+          "note": "“느리지만, 꾸준히”",
+          "image": 7
+        }
+      ]
+    },
+    {
+      "en": "Under-graduate students",
+      "ko": "학부생",
+      "members": [
+        {
+          "name_en": "Ji-Eun Choi",
+          "name_ko": "최지은",
+          "role_en": "Undergraduate student (DKM)",
+          "role_ko": "한의예과 학생",
+          "period_en": "2025–current",
+          "period_ko": "2025–현재",
+          "note": "“현재를 살자”",
+          "image": 10
+        },
+        {
+          "name_en": "Bo-Min Kim",
+          "name_ko": "김보민",
+          "role_en": "Undergraduate student (DKM)",
+          "role_ko": "한의예과 학생",
+          "period_en": "2025–current",
+          "period_ko": "2025–현재",
+          "note": "“재밌는게 쵝오!”",
+          "image": 11
+        }
+      ]
+    }
+  ],
+  "alumni": [
+    {
+      "name_en": "Ji-Won Kim",
+      "name_ko": "김지원",
+      "role_en": "Undergraduate student (DKM)",
+      "role_ko": "한의예과 학생",
+      "period_en": "2024–2025",
+      "period_ko": "2024–2025",
+      "image": 8
+    },
+    {
+      "name_en": "Ji-Won Oh",
+      "name_ko": "오지원",
+      "role_en": "Undergraduate student (DKM)",
+      "role_ko": "한의예과 학생",
+      "period_en": "2024–2025",
+      "period_ko": "2024–2025",
+      "image": 9
+    },
+    {
+      "name_en": "Wontaek Lee",
+      "name_ko": "이원택",
+      "role_en": "Undergraduate student (DKM)",
+      "role_ko": "한의예과 학생",
+      "period_en": "2025",
+      "period_ko": "2025",
+      "image": 12
+    },
+    {
+      "name_en": "Dana Kim",
+      "name_ko": "김다나",
+      "role_en": "Undergraduate student (DKM)",
+      "role_ko": "한의예과 학생",
+      "period_en": "2025–2026",
+      "period_ko": "2025–2026",
+      "image": 13
+    },
+    {
+      "name_en": "Yeji Kim",
+      "name_ko": "김예지",
+      "role_en": "Undergraduate student (DKM)",
+      "role_ko": "한의예과 학생",
+      "period_en": "2025",
+      "period_ko": "2025",
+      "image": 14
+    },
+    {
+      "name_en": "Nagyeong Lee",
+      "name_ko": "이나경",
+      "role_en": "Undergraduate student (DKM)",
+      "role_ko": "한의예과 학생",
+      "period_en": "2025",
+      "period_ko": "2025",
+      "image": 15
+    },
+    {
+      "name_en": "Minjoo Kim",
+      "name_ko": "김민주",
+      "role_en": "Undergraduate student (DKM)",
+      "role_ko": "한의예과 학생",
+      "period_en": "2025",
+      "period_ko": "2025",
+      "image": 16
+    },
+    {
+      "name_en": "Seung Gu Yeo",
+      "name_ko": "여승구",
+      "role_en": "Undergraduate student (DKM)",
+      "role_ko": "한의예과 학생",
+      "period_en": "2025",
+      "period_ko": "2025",
+      "image": 17
+    },
+    {
+      "name_en": "Min Seo Kim",
+      "name_ko": "김민서",
+      "role_en": "Undergraduate student (DKM)",
+      "role_ko": "한의예과 학생",
+      "period_en": "2025",
+      "period_ko": "2025",
+      "image": 18
+    }
+  ],
+  "photos": [
+    {
+      "date": "2025.10.30.",
+      "image": 19,
+      "caption_en": "Hwabyung & Stress Center, Dong-eui Medical Center",
+      "caption_ko": "화병스트레스센터 (동의의료원)"
+    },
+    {
+      "date": "2026.02.11.",
+      "image": 20,
+      "caption_en": "Hwabyung & Stress Center",
+      "caption_ko": "화병스트레스센터"
+    },
+    {
+      "date": "2026.02.12.",
+      "image": 21,
+      "caption_en": "Hwabyung & Stress Center",
+      "caption_ko": "화병스트레스센터"
+    }
+  ]
+}

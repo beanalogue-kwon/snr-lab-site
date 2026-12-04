@@ -1,0 +1,48 @@
+name: Build site from content
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "_src/content/data/**"
+      - "_src/content/*.py"
+      - "_src/templates/**"
+      - "build.py"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-site
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install build dependency
+        run: pip install --quiet jinja2
+
+      - name: Render the site
+        run: python3 build.py
+
+      - name: Commit the rendered pages
+        run: |
+          git config user.name "S&R Lab content bot"
+          git config user.email "beanalogue@deu.ac.kr"
+          git add -A -- index.html 404.html sitemap.xml robots.txt \
+            ko projects papers professor story team contact \
+            assets css js icons manifest.webmanifest sw.js _worker.js
+          if git diff --quiet --cached; then
+            echo "Nothing to render."
+          else
+            git commit -m "chore(build): render site from content ${{ github.sha }}"
+            git push
+          fi
