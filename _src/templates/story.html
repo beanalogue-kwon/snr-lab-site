@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block content %}
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">{{ t.nav.story }}</p>
+    <h1>{{ c.heading }}</h1>
+    <p>{{ c.lede }}</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    {% if c.hero_image %}
+    <div class="story-hero-img">
+      <img src="{{ asset('our-story', c.hero_image) }}" alt="{{ c.hero_caption }}" loading="lazy">
+    </div>
+    <p class="story-hero-cap">{{ c.hero_caption }}</p>
+    {% endif %}
+
+    {% for y in c.years %}
+    <div class="year">
+      <div class="year-head">
+        <h2>{{ y.year }}</h2>
+        <span class="line"></span>
+      </div>
+      <div class="timeline">
+        {% for e in y['items'] %}
+        <article class="entry">
+          <div class="entry-month">{{ e.month }}</div>
+          <div class="entry-body">
+            <p>{{ e.text }}</p>
+            {% if e.title %}<p class="entry-title">{{ e.title }}</p>{% endif %}
+            {% if e.awarded %}<span class="award">★ {{ c.awarded_label }}</span>{% endif %}
+            {% if e.images %}
+            <div class="entry-media{% if e.images | length > 1 %} multi{% endif %}">
+              {% for n in e.images %}
+              <img src="{{ asset('our-story', n) }}" alt="{{ e.month }} {{ c.heading }}" loading="lazy">
+              {% endfor %}
+            </div>
+            {% endif %}
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+{% endblock %}

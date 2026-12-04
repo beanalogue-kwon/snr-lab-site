@@ -1,0 +1,85 @@
+{% extends "base.html" %}
+{% block jsonld %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"{{ 'Chan-Young Kwon' if lang == 'en' else '권찬영' }}","jobTitle":"{{ c.role }}","worksFor":{"@type":"Organization","name":"Dong-eui University"},"url":"https://beanalogue.com{{ canonical }}","image":"https://beanalogue.com{{ asset('professor-kwon', c.photo) }}","email":"{{ site.email }}","sameAs":["{{ site.orcid }}","{{ site.researchgate }}","{{ site.youtube }}"]}
+</script>
+{% endblock %}
+{% block content %}
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">{{ t.nav.professor }}</p>
+    <h1>{{ c.name }}</h1>
+    <p>{{ c.role }}</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap profile">
+    <div class="profile-photo">
+      <img src="{{ asset('professor-kwon', c.photo) }}" alt="{{ c.name }}" width="303" height="432">
+    </div>
+    <div>
+      <h2>{{ c.name }}</h2>
+      <p class="role">{{ c.role }}</p>
+
+      {% for heading, lines in c.sections %}
+      <div class="block">
+        <h3>{{ heading }}</h3>
+        <ul class="plain">{% for line in lines %}<li>{{ line }}</li>{% endfor %}</ul>
+      </div>
+      {% endfor %}
+
+      <div class="block">
+        <h3>{{ c.director_heading }}</h3>
+        <ul class="project-list">
+          {% for slug, title in c.director.in_progress %}
+          <li><span class="tag in">{{ t.in_progress }}</span><a href="{{ '/ko/projects/' if lang == 'ko' else '/projects/' }}#{{ slug }}">{{ title }}</a></li>
+          {% endfor %}
+          {% for slug, title in c.director.completed %}
+          <li><span class="tag done">{{ t.completed }}</span><a href="{{ '/ko/projects/' if lang == 'ko' else '/projects/' }}#{{ slug }}">{{ title }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+
+      <div class="block">
+        <h3>{{ c.research_interests_heading }}</h3>
+        <ul class="plain">{% for i in c.interests %}<li>{{ i }}</li>{% endfor %}</ul>
+      </div>
+
+      <div class="block">
+        <h3>{{ c.lab_heading }}</h3>
+        <ul class="plain"><li>{{ c.lab }}</li></ul>
+      </div>
+
+      <div class="block">
+        <h3>{{ c.contact_heading }}</h3>
+        <ul class="plain">
+          <li>{{ t.email }}: <a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+          <li>{{ t.address }}: {{ site.address[lang] }}</li>
+        </ul>
+      </div>
+
+      <div class="profile-links">
+        <a href="{{ site.researchgate }}" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3h9.2c3.2 0 5.3 1.7 5.3 4.6 0 2.2-1.2 3.6-3.1 4.2L19 21h-3.6l-3.3-8.2H7.2V21H4V3zm3.2 2.7v4.4h5.4c1.7 0 2.6-.8 2.6-2.2s-.9-2.2-2.6-2.2H7.2z"/></svg>
+          ResearchGate
+        </a>
+        <a href="{{ site.orcid }}" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="8" r="1.4"/><rect x="11.1" y="10.4" width="1.8" height="6.4" rx=".4"/></svg>
+          ORCID {{ site.orcid_id }}
+        </a>
+        <a href="{{ site.scholar }}" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3 1.5 8.6 12 14.2l9.1-4.9v6.1h1.9V8.6L12 3zM5.4 12.9v4.2c0 2 3 3.6 6.6 3.6s6.6-1.6 6.6-3.6v-4.2L12 15.9l-6.6-3z"/></svg>
+          Google Scholar
+        </a>
+        <a href="{{ site.youtube }}" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 12s0-3.4-.4-5c-.2-.9-.9-1.6-1.8-1.8C19.2 4.8 12 4.8 12 4.8s-7.2 0-8.8.4c-.9.2-1.6.9-1.8 1.8C1 8.6 1 12 1 12s0 3.4.4 5c.2.9.9 1.6 1.8 1.8 1.6.4 8.8.4 8.8.4s7.2 0 8.8-.4c.9-.2 1.6-.9 1.8-1.8.4-1.6.4-5 .4-5zM9.8 15.5v-7l6 3.5-6 3.5z"/></svg>
+          YouTube
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

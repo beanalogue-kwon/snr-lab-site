@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% block content %}
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">{{ t.nav.projects }}</p>
+    <h1>{{ c.heading }}</h1>
+    <p>{{ c.lede }}</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="status-tabs" role="tablist" aria-label="{{ c.heading }}">
+      <button class="status-tab" role="tab" data-filter="in_progress" aria-selected="true">
+        {{ c.inprogress_heading }} <span class="count">{{ c['items'] | selectattr('status', 'equalto', 'in_progress') | list | length }}</span>
+      </button>
+      <button class="status-tab" role="tab" data-filter="completed" aria-selected="false">
+        {{ c.completed_heading }} <span class="count">{{ c['items'] | selectattr('status', 'equalto', 'completed') | list | length }}</span>
+      </button>
+      <button class="status-tab" role="tab" data-filter="all" aria-selected="false">
+        {{ t.nav.projects }} <span class="count">{{ c['items'] | length }}</span>
+      </button>
+    </div>
+
+    <div id="project-list">
+      {% for item in c['items'] %}
+      <article class="project" id="{{ item.slug }}" data-status="{{ item.status }}">
+        <div class="project-media">
+          <img src="{{ asset('projects', item.image) }}" alt="{{ item.title }}" loading="lazy">
+        </div>
+        <div class="project-body">
+          <h3>{{ item.title }}</h3>
+          <div class="project-meta">
+            <span class="chip {% if item.status == 'in_progress' %}status-in{% else %}status-done{% endif %}">
+              {{ t.in_progress if item.status == 'in_progress' else t.completed }}
+            </span>
+            <span class="chip">{{ item.period }}</span>
+            <span class="chip">{{ item.funder }}</span>
+          </div>
+          <p class="label">{{ t.overview }}</p>
+          <p class="body">{{ item.overview }}</p>
+          <p class="label">{{ t.innovation }}</p>
+          <p class="body">{{ item.innovation }}</p>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<script>
+(function () {
+  var tabs = document.querySelectorAll('.status-tab');
+  var items = document.querySelectorAll('.project');
+  function apply(filter) {
+    items.forEach(function (el) {
+      var show = filter === 'all' || el.getAttribute('data-status') === filter;
+      el.style.display = show ? '' : 'none';
+    });
+    tabs.forEach(function (tab) {
+      tab.setAttribute('aria-selected', tab.getAttribute('data-filter') === filter ? 'true' : 'false');
+    });
+  }
+  tabs.forEach(function (tab) {
+    tab.addEventListener('click', function () { apply(tab.getAttribute('data-filter')); });
+  });
+  var hash = location.hash.replace('#', '');
+  if (hash) {
+    var target = document.getElementById(hash);
+    if (target) { apply(target.getAttribute('data-status')); }
+  }
+})();
+</script>
+
+{% endblock %}

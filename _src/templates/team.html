@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% block content %}
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">{{ t.nav.team }}</p>
+    <h1>{{ c.heading }}</h1>
+    <p>{{ c.sub }}</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    {% for group, members in c.groups %}
+    <div class="team-group">
+      <h2>{{ group }}</h2>
+      <span class="count">{{ members | length }}</span>
+      <div class="member-grid">
+        {% for m in members %}
+        <article class="member">
+          <img src="{{ asset('team-member', m.image) }}" alt="{{ m.name }}" loading="lazy">
+          <div>
+            <h3>{{ m.name }}</h3>
+            {% if m.name_en %}<p class="name-en">{{ m.name_en }}</p>{% endif %}
+            <p class="role">{{ m.role }}</p>
+            <p class="period">{{ m.period }}</p>
+            {% if m.note %}<p class="note">{{ m.note }}</p>{% endif %}
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+
+    <div class="team-group">
+      <h2>{{ c.alumni_heading }}</h2>
+      <span class="count">{{ c.alumni | length }}</span>
+      <ul class="alumni-list">
+        {% for a in c.alumni %}
+        <li>
+          <img src="{{ asset('team-member', a.image) }}" alt="" loading="lazy">
+          <span class="an">{{ a.name }}{% if a.name_en %} <span style="font-weight:400;color:var(--muted)">· {{ a.name_en }}</span>{% endif %}</span>
+          <span class="ap">{{ a.period }}</span>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+
+    <div class="team-group">
+      <h2>{{ c.photos_heading }}</h2>
+      <span class="count">{{ c.photos | length }}</span>
+      <div class="photo-grid">
+        {% for ph in c.photos %}
+        <figure>
+          <img src="{{ asset('team-member', ph.image) }}" alt="{{ ph.caption }}" loading="lazy">
+          <figcaption>{{ ph.date }} — {{ ph.caption }}</figcaption>
+        </figure>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

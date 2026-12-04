@@ -1,0 +1,123 @@
+{% extends "base.html" %}
+{% block content %}
+
+<section class="hero">
+  <img class="hero-art" src="/assets/home/01.png" alt="" aria-hidden="true">
+  <div class="wrap">
+    <p class="hero-eyebrow">{{ c.hero_eyebrow }}</p>
+    <h1>{{ c.hero_title }}</h1>
+    <p class="hero-sub">{{ c.hero_sub }}</p>
+    <p class="hero-tag">{{ c.hero_tag }}</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="{{ '/ko/projects/' if lang == 'ko' else '/projects/' }}">{{ t.nav.projects }}</a>
+      <a class="btn btn-ghost" href="{{ '/ko/papers/' if lang == 'ko' else '/papers/' }}">{{ t.nav.papers }}</a>
+      <a class="btn btn-ghost" href="https://papers.beanalogue.com" target="_blank" rel="noopener">{{ t.all_papers }} ↗</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap intro-grid">
+    <div class="intro-copy">
+      <h2>{{ c.intro_heading }}</h2>
+      {% for para in c.intro %}<p>{{ para }}</p>{% endfor %}
+    </div>
+    <div class="intro-media logo-card">
+      <img src="/assets/home/01.png" alt="S&amp;R Lab emblem" width="260" height="251" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="bg-paper">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">{{ t.nav.home }}</p>
+      <h2 class="section-title">{{ c.areas_heading }}</h2>
+      <p class="section-lede">{{ c.areas_intro }}</p>
+    </div>
+    <div class="area-grid">
+      {% for a in c.areas %}
+      <article class="area-card">
+        <div class="area-icon"><img src="{{ asset('home', a.n) }}" alt="" loading="lazy"></div>
+        <h3>{{ a.title }}</h3>
+        <p>{{ a.text }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">{{ t.nav.projects }}</p>
+      <h2 class="section-title">{{ c.featured_heading }}</h2>
+    </div>
+    <div class="feature-grid">
+      {% for f in c.featured %}
+      <article class="feature-card">
+        <div class="feature-media"><img src="{{ asset('home', f.image) }}" alt="{{ f.name }}" loading="lazy"></div>
+        <div class="feature-body">
+          <p class="feature-kind">{{ f.kind }}</p>
+          <h3>{{ f.name }}</h3>
+          <ul>{% for b in f.bullets %}<li>{{ b }}</li>{% endfor %}</ul>
+          <a class="feature-link" href="{{ f.href }}">{{ t.read_more }} →</a>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="bg-slate">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">{{ c.mission_heading }}</p>
+      <h2 class="section-title">{{ c.mission_heading }}</h2>
+    </div>
+    <div class="mission">
+      {% for para in c.mission %}<p>{{ para }}</p>{% endfor %}
+    </div>
+    <div class="mission" style="margin-top:32px">
+      <p class="eyebrow">{{ c.collab_heading }}</p>
+      <p>{{ c.collab }}</p>
+      <div class="hero-actions" style="margin-top:22px">
+        <a class="btn btn-primary" href="{{ '/ko/contact/' if lang == 'ko' else '/contact/' }}">{{ t.contact_cta }}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-paper">
+  <div class="wrap">
+    <div class="feed-grid">
+      <div class="feed">
+        <h3>{{ t.latest_papers }}</h3>
+        <p class="feed-sub">{{ t.all_papers }}</p>
+        <ul class="feed-list" data-papers="3" data-empty="{{ t.no_items }}"></ul>
+        <a class="feed-more" href="{{ '/ko/papers/' if lang == 'ko' else '/papers/' }}">{{ t.nav.papers }} →</a>
+      </div>
+      <div class="feed">
+        <h3>{{ t.latest_videos }}</h3>
+        <p class="feed-sub">YouTube @deuonp</p>
+        <ul class="feed-list" data-videos="3" data-empty="{{ t.no_items }}"></ul>
+        <a class="feed-more" href="{{ site.youtube }}" target="_blank" rel="noopener">{{ t.view_channel }} ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="section-title">{{ c.partners_heading }}</h2>
+    </div>
+    <div class="partner-grid">
+      {% for n, name in c.partners %}
+      <div class="partner"><img src="{{ asset('home', n) }}" alt="{{ name }}" title="{{ name }}" loading="lazy"></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% endblock %}

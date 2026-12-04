@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block content %}
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">{{ t.contact_title }}</p>
+    <h1>{{ c.heading }}</h1>
+    <p>{{ c.lede }}</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap contact-grid">
+    <div class="contact-card">
+      <dl>
+        <dt>{{ t.email }}</dt>
+        <dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd>
+        <dt>{{ t.address }}</dt>
+        <dd>{{ site.address[lang] }}<br>
+          <a href="https://map.google.com/?q=%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90+%ED%95%9C%EC%9D%98%EA%B3%BC%EB%8C%80%ED%95%99" target="_blank" rel="noopener noreferrer">{{ t.directions }} ↗</a>
+        </dd>
+        <dt>{{ t.profiles }}</dt>
+        <dd>
+          <a href="{{ site.orcid }}" target="_blank" rel="noopener noreferrer">ORCID</a> ·
+          <a href="{{ site.researchgate }}" target="_blank" rel="noopener noreferrer">ResearchGate</a> ·
+          <a href="{{ site.youtube }}" target="_blank" rel="noopener noreferrer">YouTube</a>
+        </dd>
+      </dl>
+    </div>
+    <div class="map-card">
+      <div class="map-body">
+        <h3>{{ c.affiliation }}</h3>
+        <p>{{ c.hours_note }}</p>
+        <p>{{ c.form_note }}</p>
+        <div class="hero-actions" style="margin-top:20px">
+          <a class="btn btn-solid" href="mailto:{{ site.email }}">{{ t.email }}</a>
+          <a class="btn btn-line" href="https://papers.beanalogue.com" target="_blank" rel="noopener">{{ t.all_papers }} ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

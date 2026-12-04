@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block content %}
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">{{ t.nav.papers }}</p>
+    <h1>{{ c.heading }}</h1>
+    <p>{{ c.lede }}</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="stat-grid" data-stats>
+      <div class="stat"><div class="num" data-stat="total">—</div><div class="lbl">{{ 'Total papers' if lang == 'en' else '전체 논문' }}</div></div>
+      <div class="stat"><div class="num" data-stat="scie">—</div><div class="lbl">SCIE · SSCI</div></div>
+      <div class="stat"><div class="num" data-stat="kci">—</div><div class="lbl">KCI</div></div>
+      <div class="stat"><div class="num" data-stat="year">—</div><div class="lbl">{{ 'This year' if lang == 'en' else '올해' }}</div></div>
+    </div>
+    <p class="section-lede" style="margin-top:-24px;margin-bottom:40px;font-size:13.5px">
+      {{ c.stats_note }} <span data-stat-updated></span>
+    </p>
+
+    <h2 class="section-title" style="font-size:24px;margin-bottom:8px">{{ t.latest_papers }}</h2>
+    <p class="section-lede" style="font-size:14px;margin-bottom:18px">{{ c.recent_note }}</p>
+    <ul class="paper-list" data-papers="5" data-empty="{{ t.loading }}"></ul>
+
+    <div class="cta-panel">
+      <div>
+        <h3>{{ c.cta_title }}</h3>
+        <p>{{ c.cta_text }}</p>
+      </div>
+      <a class="btn btn-primary" href="https://papers.beanalogue.com" target="_blank" rel="noopener">{{ c.open_app }} ↗</a>
+    </div>
+  </div>
+</section>
+
+{% endblock %}
