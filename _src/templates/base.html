@@ -88,7 +88,7 @@
         <p>{{ site.tagline[lang] }}<br>{{ site.university }}, College of Korean Medicine</p>
       </div>
       <div>
-        <h4>{{ t.nav.home }}</h4>
+        <h4>{{ t.menu }}</h4>
         <ul>
           {% for n in nav %}
           {% set href = ('/ko' + n.path) if lang == 'ko' else n.path %}
