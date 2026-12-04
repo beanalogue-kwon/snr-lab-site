@@ -2,6 +2,13 @@
 (function () {
   'use strict';
 
+  /* -------------------------------------------------------- service worker */
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('/sw.js').catch(function () {});
+    });
+  }
+
   /* ---------------------------------------------------------------- menu */
   var toggle = document.querySelector('.menu-toggle');
   var nav = document.getElementById('primary-nav');
