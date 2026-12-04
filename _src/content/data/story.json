@@ -20,7 +20,7 @@
       "blog_link": "블로그 원문 보기"
     }
   },
-  "hero_image": 2,
+  "hero_image": 0,
   "hero_caption_en": "S&R Lab at BPEX, Busan",
   "hero_caption_ko": "부산 BPEX에서, S&R Lab",
   "years": [
@@ -35,7 +35,7 @@
           "title_ko": "진동과 자기 정렬을 이용한 2단계 침 계수 시스템",
           "awarded": true,
           "images": [
-            4,
+            2,
             3
           ],
           "hidden": false
@@ -47,7 +47,9 @@
           "title_en": "Multidisciplinary research and the role of Korean medicine doctors in the AI era",
           "title_ko": "AI 시대의 다학제 연구와 한의사의 역할",
           "awarded": false,
-          "images": [],
+          "images": [
+            4
+          ],
           "hidden": false
         },
         {
@@ -188,7 +190,7 @@
           "title_ko": "동아시아 전통 본초의 자살 관련 사용",
           "awarded": true,
           "images": [
-            17,
+            15,
             16
           ],
           "hidden": false
@@ -201,7 +203,7 @@
           "title_ko": "예과 수업에 대한 한의과대학생의 만족·불만족 요인에 관한 질적 연구",
           "awarded": true,
           "images": [
-            15
+            17
           ],
           "hidden": false
         },
@@ -213,7 +215,7 @@
           "title_ko": "자살 시도자 대상 무작위대조시험 등록정보 분석: WHO-ICTRP 기반",
           "awarded": true,
           "images": [
-            20,
+            18,
             19
           ],
           "hidden": false
@@ -226,7 +228,7 @@
           "title_ko": "",
           "awarded": false,
           "images": [
-            18
+            20
           ],
           "hidden": false
         },
