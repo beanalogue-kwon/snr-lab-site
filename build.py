@@ -6,6 +6,7 @@ static site to the repository root (Cloudflare Pages serves it as-is).
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import re
@@ -38,6 +39,16 @@ for _page in ASSET_DIRS:
     _asset_map[_page] = m
 
 
+def _asset_versions() -> dict:
+    """Short content hashes so a deploy is never served from a 4-hour cache."""
+    out = {}
+    for rel in ("css/site.css", "js/boot.js", "js/site.js", "sw.js"):
+        f = SRC / "static" / rel if rel != "sw.js" else SRC / "static" / "sw.js"
+        digest = hashlib.md5(f.read_bytes()).hexdigest()[:8] if f.exists() else "0"
+        out[rel.split("/")[-1].replace(".", "_")] = digest
+    return out
+
+
 def asset(page: str, n: int) -> str:
     """Site-relative URL of an archived Google Sites image."""
     name = _asset_map[page].get(n)
@@ -63,6 +74,7 @@ def build() -> None:
     env.globals["site"] = content.SITE
     env.globals["nav"] = content.NAV
     env.globals["build_year"] = datetime.now().year
+    env.globals["v"] = _asset_versions()
 
     pages = content.PAGES
 
