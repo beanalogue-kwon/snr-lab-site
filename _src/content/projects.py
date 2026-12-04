@@ -20,23 +20,6 @@ EN = {
     "completed_heading": "Completed",
     "items": [
         {
-            "slug": "advancing-a-multinational-driver-emotion-monitoring-system",
-            "status": "in_progress",
-            "title": "Advancing a Multinational Driver Emotion Monitoring System Through Biosignal "
-            "Integration and Computer Vision",
-            "period": "2025–2026",
-            "funder": "National Research Foundation of Korea",
-            "image": 2,
-            "overview": "This project develops an AI-driven multinational driver emotion monitoring "
-            "system. It integrates biosignals and computer vision to accurately assess driver "
-            "emotional states, enhancing road safety and well-being across diverse populations.",
-            "innovation": "Our innovation is a culturally-adaptive driver emotion system. By "
-            "combining diverse biosignals and computer vision, it offers a comprehensive, resilient "
-            "understanding of driver emotions. This unique blend ensures cross-cultural "
-            "applicability, setting a new standard for intelligent transportation with proactive, "
-            "real-time emotional insights.",
-        },
-        {
             "slug": "microneedle-auricular-acupuncture",
             "status": "in_progress",
             "title": "Development of Next-generation Auricular Acupuncture Based on ABVN-targeting "
@@ -119,6 +102,23 @@ EN = {
             "service quality, this system facilitates \u201cAging in Place (AIP)\u201d. It establishes "
             "a technology-driven ecosystem that enhances the well-being of both care recipients and "
             "frontline providers.",
+        },
+        {
+            "slug": "advancing-a-multinational-driver-emotion-monitoring-system",
+            "status": "completed",
+            "title": "Advancing a Multinational Driver Emotion Monitoring System Through Biosignal "
+            "Integration and Computer Vision",
+            "period": "2025–2026",
+            "funder": "National Research Foundation of Korea",
+            "image": 2,
+            "overview": "This project develops an AI-driven multinational driver emotion monitoring "
+            "system. It integrates biosignals and computer vision to accurately assess driver "
+            "emotional states, enhancing road safety and well-being across diverse populations.",
+            "innovation": "Our innovation is a culturally-adaptive driver emotion system. By "
+            "combining diverse biosignals and computer vision, it offers a comprehensive, resilient "
+            "understanding of driver emotions. This unique blend ensures cross-cultural "
+            "applicability, setting a new standard for intelligent transportation with proactive, "
+            "real-time emotional insights.",
         },
         {
             "slug": "suicide-prevention-evidence",
@@ -232,24 +232,10 @@ KO = {
     "디지털 치료제, 의료인 정신건강 등.",
     "heading": "프로젝트",
     "eyebrow": "연구과제",
-    "lede": "진행 중인 과제 6건과 완료된 과제 6건 — 화병 디지털 치료제부터 에이지테크 통합돌봄까지.",
+    "lede": "진행 중인 과제 5건과 완료된 과제 7건 — 화병 디지털 치료제부터 에이지테크 통합돌봄까지.",
     "inprogress_heading": "진행 중",
     "completed_heading": "완료",
     "items": [
-        {
-            "slug": "advancing-a-multinational-driver-emotion-monitoring-system",
-            "status": "in_progress",
-            "title": "생체신호 통합과 컴퓨터 비전을 통한 다국적 운전자 감정 모니터링 시스템 고도화",
-            "period": "2025–2026",
-            "funder": "한국연구재단",
-            "image": 2,
-            "overview": "AI 기반 다국적 운전자 감정 모니터링 시스템을 개발하는 과제입니다. 생체신호와 "
-            "컴퓨터 비전을 통합해 운전자의 감정 상태를 정확히 평가함으로써 다양한 인구집단에서 도로 "
-            "안전과 안녕을 높입니다.",
-            "innovation": "혁신은 문화 적응형 운전자 감정 시스템입니다. 다양한 생체신호와 컴퓨터 "
-            "비전을 결합해 운전자 감정을 포괄적이고 견고하게 이해합니다. 이 결합은 문화 간 적용 "
-            "가능성을 확보하고, 실시간 감정 통찰을 갖춘 지능형 교통의 새로운 기준을 세웁니다.",
-        },
         {
             "slug": "microneedle-auricular-acupuncture",
             "status": "in_progress",
@@ -319,6 +305,20 @@ KO = {
             "치유 콘텐츠를 결합해 안정적이고 지속 가능한 돌봄 모델을 구현합니다. 사회적 의료비를 "
             "낮추고 서비스 질을 높여 \u2018지역사회 계속 거주(Aging in Place, AIP)\u2019를 가능하게 "
             "하며, 돌봄 받는 사람과 현장 제공자 모두의 안녕을 높이는 기술 생태계를 구축합니다.",
+        },
+        {
+            "slug": "advancing-a-multinational-driver-emotion-monitoring-system",
+            "status": "completed",
+            "title": "생체신호 통합과 컴퓨터 비전을 통한 다국적 운전자 감정 모니터링 시스템 고도화",
+            "period": "2025–2026",
+            "funder": "한국연구재단",
+            "image": 2,
+            "overview": "AI 기반 다국적 운전자 감정 모니터링 시스템을 개발하는 과제입니다. 생체신호와 "
+            "컴퓨터 비전을 통합해 운전자의 감정 상태를 정확히 평가함으로써 다양한 인구집단에서 도로 "
+            "안전과 안녕을 높입니다.",
+            "innovation": "혁신은 문화 적응형 운전자 감정 시스템입니다. 다양한 생체신호와 컴퓨터 "
+            "비전을 결합해 운전자 감정을 포괄적이고 견고하게 이해합니다. 이 결합은 문화 간 적용 "
+            "가능성을 확보하고, 실시간 감정 통찰을 갖춘 지능형 교통의 새로운 기준을 세웁니다.",
         },
         {
             "slug": "suicide-prevention-evidence",

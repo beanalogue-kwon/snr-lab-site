@@ -206,9 +206,6 @@ TEAM = {
 DIRECTOR_PROJECTS = {
     "en": {
         "in_progress": [
-            ("advancing-a-multinational-driver-emotion-monitoring-system",
-             "Advancing a Multinational Driver Emotion Monitoring System Through Biosignal "
-             "Integration and Computer Vision"),
             ("microneedle-auricular-acupuncture",
              "Development of Next-generation Auricular Acupuncture Based on ABVN-targeting "
              "Microneedle Pharmacopuncture for Novel Sleep Disorder Treatment"),
@@ -223,6 +220,9 @@ DIRECTOR_PROJECTS = {
              "Kyung-ok-go for Post-COVID Fatigue: Clinical Efficacy Study"),
         ],
         "completed": [
+            ("advancing-a-multinational-driver-emotion-monitoring-system",
+             "Advancing a Multinational Driver Emotion Monitoring System Through Biosignal "
+             "Integration and Computer Vision"),
             ("ict-based-mental-health-system",
              "ICT-Based Mental Health System for High-Risk Healthcare Workers"),
             ("suicide-prevention-evidence",
@@ -234,8 +234,6 @@ DIRECTOR_PROJECTS = {
     },
     "ko": {
         "in_progress": [
-            ("advancing-a-multinational-driver-emotion-monitoring-system",
-             "생체신호 통합과 컴퓨터 비전을 통한 다국적 운전자 감정 모니터링 시스템 고도화"),
             ("microneedle-auricular-acupuncture",
              "ABVN 표적 미세바늘 약침 기반 차세대 이침 개발: 새로운 수면장애 치료법"),
             ("three-axis-breathing",
@@ -248,6 +246,8 @@ DIRECTOR_PROJECTS = {
              "경옥고의 코로나19 후유증 피로에 대한 임상적 유효성 연구"),
         ],
         "completed": [
+            ("advancing-a-multinational-driver-emotion-monitoring-system",
+             "생체신호 통합과 컴퓨터 비전을 통한 다국적 운전자 감정 모니터링 시스템 고도화"),
             ("ict-based-mental-health-system", "고위험군 의료인을 위한 ICT 기반 정신건강 시스템"),
             ("suicide-prevention-evidence", "자살 관련 한의학 치료의 근거 종합"),
             ("dementia-bpsd-evidence", "치매 비인지증상에 대한 한의학 치료의 근거 종합"),
