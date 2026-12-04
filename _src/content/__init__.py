@@ -7,6 +7,7 @@ PAPERS = {
         "description": "Publications of S&R Lab: 237 peer-reviewed papers with search, filters and "
         "one-minute video summaries.",
         "heading": "Researches",
+        "eyebrow": "Publications",
         "lede": "Every paper from the lab, updated daily — search, filter by index and role, and "
         "watch the one-minute summaries.",
         "stats_note": "Counted from the lab's publication database.",
@@ -20,6 +21,7 @@ PAPERS = {
         "title": "연구 — S&R Lab",
         "description": "S&R Lab의 논문 237편. 검색·필터·1분 해설 영상까지.",
         "heading": "연구",
+        "eyebrow": "논문",
         "lede": "연구실의 모든 논문을 매일 갱신해 보여 드립니다. 검색하고, 색인과 역할로 걸러 보고, "
         "1분 해설 영상까지 확인하세요.",
         "stats_note": "연구실 논문 데이터베이스 기준 집계입니다.",
@@ -36,6 +38,7 @@ CONTACT = {
         "description": "Contact S&R Lab at Dong-eui University: beanalogue@deu.ac.kr, 62 Yangjeong-ro, "
         "Busanjin-gu, Busan.",
         "heading": "Contact & collaboration",
+        "eyebrow": "Contact",
         "lede": "For research collaboration, student supervision or a question about our work, write "
         "to us — we read every message.",
         "affiliation": "Stress & Resilience Lab · College of Korean Medicine, Dong-eui University",
@@ -46,6 +49,7 @@ CONTACT = {
         "title": "연락 및 협력 — S&R Lab",
         "description": "동의대학교 S&R Lab 연락처. beanalogue@deu.ac.kr, 부산광역시 부산진구 양정로 62.",
         "heading": "연락 및 협력",
+        "eyebrow": "연락처",
         "lede": "공동연구, 학생 지도, 또는 연구에 대한 문의는 메일로 보내 주세요. 모든 메일에 "
         "답장합니다.",
         "affiliation": "동의대학교 한의과대학 스트레스·회복탄력성 연구실",

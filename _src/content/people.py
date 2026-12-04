@@ -6,6 +6,7 @@ PROFESSOR = {
         "description": "Chan-Young Kwon, Associate Professor of Korean Medicine at Dong-eui "
         "University: neuropsychiatry, evidence-based integrative medicine, digital therapeutics.",
         "name": "Prof. Dr. Chan-Young Kwon",
+        "eyebrow": "Principal Investigator",
         "role": "Associate Professor, Dong-Eui University of Korean Medicine",
         "photo": 2,
         "sections": [
@@ -45,6 +46,7 @@ PROFESSOR = {
         "description": "동의대학교 한의과대학 권찬영 부교수. 신경정신의학, 근거 기반 통합의학, "
         "디지털 치료제 연구.",
         "name": "권찬영",
+        "eyebrow": "연구책임자",
         "role": "동의대학교 한의과대학 부교수",
         "photo": 2,
         "sections": [
@@ -85,6 +87,7 @@ TEAM = {
         "description": "Members of S&R Lab, Dong-eui University: full-time researchers, graduate "
         "students and undergraduate students.",
         "heading": "Our team",
+        "eyebrow": "People",
         "sub": "Stress & Resilience Lab. (Since 2025)",
         "groups": [
             ("Full-time researcher", [
@@ -142,6 +145,7 @@ TEAM = {
         "title": "구성원 — S&R Lab",
         "description": "동의대학교 S&R Lab 구성원. 전임연구원, 대학원생, 학부생.",
         "heading": "우리 팀",
+        "eyebrow": "구성원",
         "sub": "Stress & Resilience Lab. (2025년~)",
         "groups": [
             ("전임연구원", [
@@ -150,7 +154,7 @@ TEAM = {
                 {"name": "지선영", "name_en": "Seon Yeong Ji", "role": "전임연구원",
                  "period": "2025–현재", "note": "\u201c모든 날 굿데이!\u201d", "image": 3},
                 {"name": "서민경", "name_en": "Mingyeong Seo",
-                 "role": "전임연구원 · 한의학 박사수료 · 석사", "period": "2026–현재",
+                 "role": "전임연구원 · 한의사 · 석사", "period": "2026–현재",
                  "note": "\u201c뜻깊고, 알차게!\u201d", "image": 4},
             ]),
             ("대학원생", [

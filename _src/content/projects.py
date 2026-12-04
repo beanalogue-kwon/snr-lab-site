@@ -13,6 +13,7 @@ EN = {
     "monitoring, microneedle auricular acupuncture, Hwa-byung digital therapeutics, "
     "digital mental health for healthcare workers and more.",
     "heading": "Projects",
+    "eyebrow": "Research projects",
     "lede": "Twelve funded research projects, in progress and completed — from digital "
     "therapeutics for Hwa-byung to AgeTech care support.",
     "inprogress_heading": "In progress",
@@ -230,6 +231,7 @@ KO = {
     "description": "동의대학교 S&R Lab의 연구과제 12건. 운전자 감정 모니터링, 미세바늘 이침, 화병 "
     "디지털 치료제, 의료인 정신건강 등.",
     "heading": "프로젝트",
+    "eyebrow": "연구과제",
     "lede": "진행 중인 과제 6건과 완료된 과제 6건 — 화병 디지털 치료제부터 에이지테크 통합돌봄까지.",
     "inprogress_heading": "진행 중",
     "completed_heading": "완료",

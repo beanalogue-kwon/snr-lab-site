@@ -291,7 +291,8 @@ h2.section-title{font-size:clamp(26px,3.4vw,36px);color:var(--slate)}
 /* ------------------------------------------------------------------- team */
 .team-group{margin-bottom:56px}
 .team-group>h2{font-size:26px;color:var(--slate);margin-bottom:6px}
-.team-group .count{font-size:13px;color:var(--muted);margin-bottom:22px;display:block}
+.team-group .count{display:inline-block;font-size:12px;color:var(--muted);border:1px solid var(--line);
+  border-radius:999px;padding:1px 9px;margin:-4px 0 20px 8px;vertical-align:middle}
 .member-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .member{
   background:var(--paper);border:1px solid var(--line-soft);border-radius:var(--radius);

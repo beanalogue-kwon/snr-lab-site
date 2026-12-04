@@ -5,6 +5,7 @@ EN = {
     "description": "Conferences, awards and camps of S&R Lab, Dong-eui University — ISAMS, ICMART, "
     "JSOM and the EBM camps since 2023.",
     "heading": "Our Story",
+    "eyebrow": "Since 2023",
     "lede": "Conferences, awards and camps since 2023 — where the lab met the field.",
     "hero_image": 2,
     "hero_caption": "S&R Lab at BPEX, Busan",
@@ -91,6 +92,7 @@ KO = {
     "title": "우리 이야기 — S&R Lab",
     "description": "동의대학교 S&R Lab의 학술대회·수상·캠프 기록. 2023년부터 ISAMS·ICMART·JSOM.",
     "heading": "우리 이야기",
+    "eyebrow": "2023년부터",
     "lede": "2023년부터 이어온 학술대회, 수상, 캠프의 기록.",
     "hero_image": 2,
     "hero_caption": "부산 BPEX에서, S&R Lab",
