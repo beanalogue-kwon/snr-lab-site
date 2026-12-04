@@ -68,7 +68,10 @@
   var hash = location.hash.replace('#', '');
   if (hash) {
     var target = document.getElementById(hash);
-    if (target) { apply(target.getAttribute('data-status')); }
+    if (target) {
+      apply(target.getAttribute('data-status'));
+      window.setTimeout(function () { target.scrollIntoView({ block: 'start' }); }, 30);
+    }
   }
 })();
 </script>
