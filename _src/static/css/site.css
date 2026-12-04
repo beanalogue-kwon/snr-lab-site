@@ -287,6 +287,9 @@ h2.section-title{font-size:clamp(26px,3.4vw,36px);color:var(--slate)}
 .entry-media{display:grid;gap:10px;margin-top:16px}
 .entry-media img{border-radius:12px;border:1px solid var(--line-soft);box-shadow:0 4px 14px rgba(24,44,46,.05)}
 .entry-media.multi{grid-template-columns:1fr 1fr}
+.entry-src{margin-top:12px;font-size:13px}
+.entry-src a{color:var(--teal);border-bottom:1px solid rgba(24,44,46,.18)}
+.entry-src a:hover{border-bottom-color:var(--teal)}
 
 /* ------------------------------------------------------------------- team */
 .team-group{margin-bottom:56px}

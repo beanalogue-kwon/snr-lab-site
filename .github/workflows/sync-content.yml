@@ -26,15 +26,18 @@ jobs:
       - name: Rebuild papers.json and videos.json
         run: python _src/sync_content.py --site --root .
 
+      - name: Rebuild blog.json from the Naver blog
+        run: python _src/sync_blog.py --site --root .
+
       - name: Commit if changed
         run: |
           git config user.name "S&R Lab content bot"
           git config user.email "beanalogue@deu.ac.kr"
-          git add data/papers.json data/videos.json
+          git add data/papers.json data/videos.json data/blog.json
           if git diff --quiet --cached; then
             echo "No change today — nothing to commit."
           else
-            git commit -m "chore(content): papers/videos sync $(date -u +%Y-%m-%d)"
+            git commit -m "chore(content): papers/videos/blog sync $(date -u +%Y-%m-%d)"
             git push
           fi
 
