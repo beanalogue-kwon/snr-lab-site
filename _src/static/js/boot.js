@@ -10,6 +10,8 @@
   var now = Date.now();
   var last = 0;
   try { last = parseInt(localStorage.getItem(KEY) || '0', 10) || 0; } catch (e) {}
+  /* ?boot=1 replays the intro (handy for checking the brand splash) */
+  var force = /[?&]boot=1/.test(window.location.search);
   var reduce = false;
   try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
 
@@ -21,7 +23,7 @@
     }, 240);
   }
 
-  if (now - last < DAY) { finish(); return; }
+  if (!force && now - last < DAY) { finish(); return; }
   try { localStorage.setItem(KEY, String(now)); } catch (e) {}
   window.setTimeout(finish, reduce ? 200 : 1100);
 })();
