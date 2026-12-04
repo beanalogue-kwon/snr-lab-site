@@ -143,8 +143,13 @@ h2.section-title{font-size:clamp(26px,3.4vw,36px);color:var(--slate)}
   padding:26px 24px 24px;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
 }
 .area-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--line)}
-.area-icon{width:56px;height:56px;margin-bottom:18px;opacity:.95}
-.area-icon img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.area-icon{
+  width:84px;height:84px;margin-bottom:20px;border-radius:20px;
+  display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(120% 120% at 28% 18%,#fbfaf5 0%,#efeee3 100%);
+  border:1px solid var(--line-soft);
+}
+.area-icon img{width:76px;height:76px;object-fit:contain;mix-blend-mode:multiply}
 .area-card h3{font-size:19px;color:var(--slate);margin-bottom:8px}
 .area-card p{font-size:15px;color:var(--muted);line-height:1.62}
 
