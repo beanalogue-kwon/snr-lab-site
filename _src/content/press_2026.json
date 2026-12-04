@@ -1,0 +1,826 @@
+{
+ "updated": "2026-12-04",
+ "source": "https://rss.blog.naver.com/beanalogue.xml",
+ "note": "2026년 ○언론/○칼럼 글에서 정리. press는 기사·라디오·TV 보도, columns는 본인이 쓴 연재·기고(민족의학신문 <돌봄을 돌보다>, 한국한의약진흥원 웹진 <한의약 내일로>, 한의신문 <시니어 한의(韓醫) 리포트> ②~⑥). note는 내부 메모이므로 화면에 쓰지 않는다.",
+ "counts": {
+  "press": 26,
+  "columns": 16
+ },
+ "press": [
+  {
+   "date": "2026-11-06",
+   "posted": "2026-11-09",
+   "kind": "article",
+   "outlet": {
+    "ko": "부산일보",
+    "en": "Busan Ilbo",
+    "domain": "n.news.naver.com"
+   },
+   "title": {
+    "ko": "동의대한방병원, 중국 대표단에 한의학 연구 소개",
+    "en": "Dong-eui Korean Medicine Hospital presents its research to a Chinese delegation"
+   },
+   "url": "https://n.news.naver.com/mnews/article/082/0001406017?sid=103",
+   "blog_url": "https://blog.naver.com/beanalogue/224469906214",
+   "mentions_professor": 1,
+   "note": "제19차 한·중 전통의학협력조정위원회 부산 일정 중 병원 방문 보도"
+  },
+  {
+   "date": "2026-11-03",
+   "posted": "2026-11-03",
+   "kind": "article",
+   "outlet": {
+    "ko": "한의신문",
+    "en": "Korean Medicine Times",
+    "domain": "akomnews.com"
+   },
+   "title": {
+    "ko": "“위고비·마운자로, 감량 이후가 문제”…침·한약의 GLP-1 조절기전 주목",
+    "en": "“With Wegovy and Mounjaro the problem comes after the weight loss”: acupuncture and herbal GLP-1 mechanisms in focus"
+   },
+   "url": "https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=68887",
+   "blog_url": "https://blog.naver.com/beanalogue/224464045232",
+   "mentions_professor": 2,
+   "note": "ISAMS 2026 발표 내용 보도"
+  },
+  {
+   "date": "2026-09-30",
+   "posted": "2026-10-01",
+   "kind": "article",
+   "outlet": {
+    "ko": "민족의학신문",
+    "en": "Minjok Medicine News",
+    "domain": "mjmedi.com"
+   },
+   "title": {
+    "ko": "부산 한의약의 역사 되짚고 미래 100년 잇는다",
+    "en": "Looking back on Busan's Korean medicine history, carrying it into the next 100 years"
+   },
+   "url": "https://www.mjmedi.com/news/articleView.html?idxno=63204",
+   "blog_url": "https://blog.naver.com/beanalogue/224428065655",
+   "mentions_professor": 1,
+   "note": "제1회 한의약의 날 기념행사 보도"
+  },
+  {
+   "date": "2026-09-22",
+   "posted": "2026-09-22",
+   "kind": "radio",
+   "outlet": {
+    "ko": "BBS 부산불교방송",
+    "en": "BBS Busan",
+    "domain": "news.bbsi.co.kr"
+   },
+   "title": {
+    "ko": "명절...오랜만에 뵌 부모님이 예전 같지 않을 때",
+    "en": "Holidays: when the parents you have not seen for a while seem different"
+   },
+   "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4108060",
+   "blog_url": "https://blog.naver.com/beanalogue/224419773758",
+   "mentions_professor": 6,
+   "note": "박찬민 기자 진행 주간 한의학 상담 — 출연"
+  },
+  {
+   "date": "2026-09-15",
+   "posted": "2026-09-15",
+   "kind": "article",
+   "outlet": {
+    "ko": "한의신문",
+    "en": "Korean Medicine Times",
+    "domain": "akomnews.com"
+   },
+   "title": {
+    "ko": "“화병도 앱으로 관리”…화병 환자 30명 대상 4주 앱 프로그램 적용",
+    "en": "“Hwa-byung managed by an app”: a four-week app programme for 30 patients"
+   },
+   "url": "https://www.akomnews.com/68383",
+   "blog_url": "https://blog.naver.com/beanalogue/224412474080",
+   "mentions_professor": 3,
+   "note": "화푸리 파일럿 결과(Healthcare 게재) 보도"
+  },
+  {
+   "date": "2026-08-18",
+   "posted": "2026-08-18",
+   "kind": "radio",
+   "outlet": {
+    "ko": "BBS 부산불교방송",
+    "en": "BBS Busan",
+    "domain": "news.bbsi.co.kr"
+   },
+   "title": {
+    "ko": "환절기 몸살?...환절기마다 유독 힘든 이유",
+    "en": "Aches at the change of season? Why the transition hits some people harder"
+   },
+   "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4101186",
+   "blog_url": "https://blog.naver.com/beanalogue/224382020404",
+   "mentions_professor": 5,
+   "note": "박찬민 기자 진행 주간 한의학 상담 — 출연"
+  },
+  {
+   "date": "2026-08-13",
+   "posted": "2026-08-14",
+   "kind": "article",
+   "outlet": {
+    "ko": "국제신문",
+    "en": "Kookje Shinmun",
+    "domain": "n.news.naver.com"
+   },
+   "title": {
+    "ko": "국립부경대, ‘부산 디지털 헬스케어 데이터도시 조성사업’ 전문가 세미나 개최",
+    "en": "Pukyong National University holds an expert seminar for Busan's digital healthcare data city project"
+   },
+   "url": "https://n.news.naver.com/mnews/article/658/0000152264?sid=102",
+   "blog_url": "https://blog.naver.com/beanalogue/224378206259",
+   "mentions_professor": 2,
+   "note": "자문 전문가로 참석"
+  },
+  {
+   "date": "2026-08-11",
+   "posted": "2026-08-12",
+   "kind": "tv",
+   "outlet": {
+    "ko": "KBS 뉴스",
+    "en": "KBS News",
+    "domain": "news.kbs.co.kr"
+   },
+   "title": {
+    "ko": "AI 헬스케어의 새로운 변화",
+    "en": "New shifts in AI healthcare"
+   },
+   "url": "",
+   "blog_url": "https://blog.naver.com/beanalogue/224376161199",
+   "mentions_professor": 0,
+   "note": "KBS <지금 AI> — AI 클론으로 출연(방송 링크 없음)"
+  },
+  {
+   "date": "2026-08-06",
+   "posted": "2026-08-06",
+   "kind": "article",
+   "outlet": {
+    "ko": "한의신문",
+    "en": "Korean Medicine Times",
+    "domain": "akomnews.com"
+   },
+   "title": {
+    "ko": "“통증은 줄고, 돌봄은 가벼워져”…한의재택의료가 만든 ‘AIP’ 가능성",
+    "en": "“Less pain, lighter care”: the case for ageing in place through Korean medicine home-visit care"
+   },
+   "url": "https://www.akomnews.com/67968",
+   "blog_url": "https://blog.naver.com/beanalogue/224369998248",
+   "mentions_professor": 3,
+   "note": "한의약진흥원·전국 6개 센터 RWD 분석 보도"
+  },
+  {
+   "date": "2026-07-03",
+   "posted": "2026-07-03",
+   "kind": "article",
+   "outlet": {
+    "ko": "아시아경제",
+    "en": "Asia Economy",
+    "domain": "n.news.naver.com"
+   },
+   "title": {
+    "ko": "국립부경대, 부산형 디지털 헬스케어 데이터도시 밑그림 그렸다",
+    "en": "Pukyong National University sketches Busan's digital healthcare data city"
+   },
+   "url": "https://n.news.naver.com/mnews/article/277/0005785273?sid=102",
+   "blog_url": "https://blog.naver.com/beanalogue/224335740378",
+   "mentions_professor": 1,
+   "note": "전문가 논의 참석"
+  },
+  {
+   "date": "2026-07-01",
+   "posted": "2026-07-01",
+   "kind": "article",
+   "outlet": {
+    "ko": "한의신문",
+    "en": "Korean Medicine Times",
+    "domain": "akomnews.com"
+   },
+   "title": {
+    "ko": "국내 거주 외국인 및 귀화 한국인…4명 중 1명 화병",
+    "en": "One in four foreign residents and naturalised Koreans in Korea has hwa-byung"
+   },
+   "url": "https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=67624",
+   "blog_url": "https://blog.naver.com/beanalogue/224333415951",
+   "mentions_professor": 3,
+   "note": "Journal of Pharmacopuncture 게재 연구 보도"
+  },
+  {
+   "date": "2026-06-30",
+   "posted": "2026-06-30",
+   "kind": "tv",
+   "outlet": {
+    "ko": "KBS 뉴스",
+    "en": "KBS News",
+    "domain": "news.kbs.co.kr"
+   },
+   "title": {
+    "ko": "AI가 바꾸는 한의학 진단 방식",
+    "en": "How AI is changing Korean medicine diagnosis"
+   },
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8598634",
+   "blog_url": "https://blog.naver.com/beanalogue/224332203497",
+   "mentions_professor": 0,
+   "note": "KBS <지금 AI> — AI 클론으로 출연"
+  },
+  {
+   "date": "2026-06-18",
+   "posted": "2026-06-18",
+   "kind": "article",
+   "outlet": {
+    "ko": "한의신문",
+    "en": "Korean Medicine Times",
+    "domain": "akomnews.com"
+   },
+   "title": {
+    "ko": "부산 한의 치매예방 관리사업, 일본동양의학회 소속 의사들에게 호평",
+    "en": "Busan's Korean medicine dementia-prevention programme praised by Japanese Oriental medicine doctors"
+   },
+   "url": "https://www.akomnews.com/67485",
+   "blog_url": "https://blog.naver.com/beanalogue/224319524562",
+   "mentions_professor": 3,
+   "note": "제76회 일본동양의학회 학술총회 발표 보도"
+  },
+  {
+   "date": "2026-06-09",
+   "posted": "2026-06-09",
+   "kind": "article",
+   "outlet": {
+    "ko": "동의대학교",
+    "en": "Dong-eui University",
+    "domain": "deu.ac.kr"
+   },
+   "title": {
+    "ko": "동의대, 2025학년도 강의평가 우수교원 표창",
+    "en": "Dong-eui University honours its best teachers of 2025"
+   },
+   "url": "https://www.deu.ac.kr/www/deu-today.do?mode=view&articleNo=86839&article.offset=0&articleLimit=10",
+   "blog_url": "https://blog.naver.com/beanalogue/224310763697",
+   "mentions_professor": 1,
+   "note": "베스트 티처 표창자 명단에 포함"
+  },
+  {
+   "date": "2026-05-22",
+   "posted": "2026-05-22",
+   "kind": "article",
+   "outlet": {
+    "ko": "한의신문",
+    "en": "Korean Medicine Times",
+    "domain": "akomnews.com"
+   },
+   "title": {
+    "ko": "동의대-한의학연, ‘신허(腎虛)’ 기반 중년 우울증 예측 AI 모델 개발",
+    "en": "Dong-eui University and KIOM develop a kidney-deficiency-based AI model that predicts midlife depression"
+   },
+   "url": "https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=67262",
+   "blog_url": "https://blog.naver.com/beanalogue/224293475592",
+   "mentions_professor": 2,
+   "note": "공동연구 보도"
+  },
+  {
+   "date": "2026-05-19",
+   "posted": "2026-05-19",
+   "kind": "radio",
+   "outlet": {
+    "ko": "BBS 부산불교방송",
+    "en": "BBS Busan",
+    "domain": "news.bbsi.co.kr"
+   },
+   "title": {
+    "ko": "치매 가족 돌봄 도움이 필요하면...한의재택의료로",
+    "en": "When family dementia care needs help: Korean medicine home-visit care"
+   },
+   "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4084542",
+   "blog_url": "https://blog.naver.com/beanalogue/224290310941",
+   "mentions_professor": 6,
+   "note": "박찬민 기자 진행 주간 한의학 상담 — 출연"
+  },
+  {
+   "date": "2026-05-06",
+   "posted": "2026-05-07",
+   "kind": "article",
+   "outlet": {
+    "ko": "한국대학신문",
+    "en": "University News Network",
+    "domain": "news.unn.net"
+   },
+   "title": {
+    "ko": "생성형 AI, 교육혁신에서 취업지원·사회문제 해결까지… 대학의 미래를 다시 설계하다",
+    "en": "Generative AI redesigns the university: teaching, careers and social problems"
+   },
+   "url": "https://news.unn.net/news/articleView.html?idxno=592307",
+   "blog_url": "https://blog.naver.com/beanalogue/224278153824",
+   "mentions_professor": 1,
+   "note": "동의대 가상환자 플랫폼 사례로 소개"
+  },
+  {
+   "date": "2026-04-27",
+   "posted": "2026-04-27",
+   "kind": "article",
+   "outlet": {
+    "ko": "한의신문",
+    "en": "Korean Medicine Times",
+    "domain": "akomnews.com"
+   },
+   "title": {
+    "ko": "한의신문, “회원의 현장 속으로 한 걸음 더”",
+    "en": "Korean Medicine Times steps closer to its members' clinics"
+   },
+   "url": "https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=67025",
+   "blog_url": "https://blog.naver.com/beanalogue/224266578309",
+   "mentions_professor": 1,
+   "note": "지면 개편 보도 — 권찬영 교수의 새 연재 ‘AI의 맥락’ 소개"
+  },
+  {
+   "date": "2026-03-09",
+   "posted": "2026-03-09",
+   "kind": "article",
+   "outlet": {
+    "ko": "한의신문",
+    "en": "Korean Medicine Times",
+    "domain": "akomnews.com"
+   },
+   "title": {
+    "ko": "자살 위험 사각지대 ‘아역치 우울증’…한의일차의료 조기 역할 주목",
+    "en": "Subthreshold depression as a blind spot for suicide risk: the early role of Korean medicine primary care"
+   },
+   "url": "https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=66492",
+   "blog_url": "https://blog.naver.com/beanalogue/224210250533",
+   "mentions_professor": 2,
+   "note": "한국의료패널 기반 연구 보도"
+  },
+  {
+   "date": "2026-03-06",
+   "posted": "2026-03-06",
+   "kind": "article",
+   "outlet": {
+    "ko": "한의신문",
+    "en": "Korean Medicine Times",
+    "domain": "akomnews.com"
+   },
+   "title": {
+    "ko": "“한의임상, 자살 위험 선별 역량 강화 시급”…10년 추적연구가 던진 과제",
+    "en": "“Suicide-risk screening in Korean medicine clinics needs strengthening”: what a 10-year follow-up study asks"
+   },
+   "url": "https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=66471",
+   "blog_url": "https://blog.naver.com/beanalogue/224206776425",
+   "mentions_professor": 3,
+   "note": "우울증 환자 한의의료 이용 코호트 연구 보도"
+  },
+  {
+   "date": "2026-03-03",
+   "posted": "2026-03-03",
+   "kind": "article",
+   "outlet": {
+    "ko": "한의신문",
+    "en": "Korean Medicine Times",
+    "domain": "akomnews.com"
+   },
+   "title": {
+    "ko": "한의대 학부생, 한의학×AI 융합 교육 본격화…“미래 인재 양성 신호탄”",
+    "en": "Korean medicine students take on AI: the winter EBM & AI camp"
+   },
+   "url": "https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=66426",
+   "blog_url": "https://blog.naver.com/beanalogue/224202767743",
+   "mentions_professor": 3,
+   "note": "겨울방학 EBM & AI 교육캠프 보도"
+  },
+  {
+   "date": "2026-02-19",
+   "posted": "2026-02-19",
+   "kind": "article",
+   "outlet": {
+    "ko": "민족의학신문",
+    "en": "Minjok Medicine News",
+    "domain": "mjmedi.com"
+   },
+   "title": {
+    "ko": "한의학적 판단, 어떤 구조로 이뤄지는가",
+    "en": "How is Korean medicine clinical judgement structured?"
+   },
+   "url": "https://www.mjmedi.com/news/articleView.html?idxno=62109",
+   "blog_url": "https://blog.naver.com/beanalogue/224188346362",
+   "mentions_professor": 1,
+   "note": "다이트학술대회 2026 발표 보도"
+  },
+  {
+   "date": "2026-02-11",
+   "posted": "2026-02-11",
+   "kind": "article",
+   "outlet": {
+    "ko": "한의신문",
+    "en": "Korean Medicine Times",
+    "domain": "akomnews.com"
+   },
+   "title": {
+    "ko": "치매환자 사별 후 돌봄가족 건강 위험 규명",
+    "en": "Health risks in family caregivers after a dementia patient's death"
+   },
+   "url": "https://www.akomnews.com/66253",
+   "blog_url": "https://blog.naver.com/beanalogue/224180083905",
+   "mentions_professor": 3,
+   "note": "BMC Psychology 게재 연구 보도"
+  },
+  {
+   "date": "2026-02-10",
+   "posted": "2026-02-10",
+   "kind": "article",
+   "outlet": {
+    "ko": "한의신문",
+    "en": "Korean Medicine Times",
+    "domain": "akomnews.com"
+   },
+   "title": {
+    "ko": "AI·영양 결합 ‘다중 조절 모델’…한의비만치료의 새 패러다임 제시",
+    "en": "An AI-and-nutrition 'multi-control model': a new paradigm for Korean medicine obesity care"
+   },
+   "url": "https://www.akomnews.com/66243",
+   "blog_url": "https://blog.naver.com/beanalogue/224179046459",
+   "mentions_professor": 3,
+   "note": "다이트연구소 5주년 학술제 발표 보도"
+  },
+  {
+   "date": "2026-01-26",
+   "posted": "2026-01-26",
+   "kind": "article",
+   "outlet": {
+    "ko": "한의신문",
+    "en": "Korean Medicine Times",
+    "domain": "akomnews.com"
+   },
+   "title": {
+    "ko": "한·중·일 치매 관리, 전통의학 통합 방식 제각각",
+    "en": "Dementia care in Korea, China and Japan: three ways of integrating traditional medicine"
+   },
+   "url": "https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=66034",
+   "blog_url": "https://blog.naver.com/beanalogue/224160134256",
+   "mentions_professor": 2,
+   "note": "3개국 치매정책 분석 연구 보도"
+  },
+  {
+   "date": "2026-01-20",
+   "posted": "2026-01-20",
+   "kind": "radio",
+   "outlet": {
+    "ko": "BBS 부산불교방송",
+    "en": "BBS Busan",
+    "domain": "news.bbsi.co.kr"
+   },
+   "title": {
+    "ko": "지긋지긋한 편두통, 침치료가 도움된다",
+    "en": "Migraine that never lets up: acupuncture can help"
+   },
+   "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4062834",
+   "blog_url": "https://blog.naver.com/beanalogue/224152883341",
+   "mentions_professor": 5,
+   "note": "박찬민 기자 진행 주간 한의학 상담 — 출연"
+  }
+ ],
+ "columns": [
+  {
+   "date": "2026-10-15",
+   "posted": "2026-10-16",
+   "kind": "column",
+   "outlet": {
+    "ko": "민족의학신문",
+    "en": "Minjok Medicine News",
+    "domain": "mjmedi.com"
+   },
+   "series": {
+    "ko": "돌봄을 돌보다",
+    "en": "Caring for the Carers",
+    "no": 10
+   },
+   "title": {
+    "ko": "돌봄제공자의 분노와 화병도 주목해야 한다",
+    "en": "The carer's anger and hwa-byung deserve attention too"
+   },
+   "url": "https://www.mjmedi.com/news/articleView.html?idxno=63245",
+   "blog_url": "https://blog.naver.com/beanalogue/224443398830"
+  },
+  {
+   "date": "2026-10-06",
+   "posted": "2026-10-06",
+   "kind": "column",
+   "outlet": {
+    "ko": "한의신문",
+    "en": "Korean Medicine Times",
+    "domain": "akomnews.com"
+   },
+   "title": {
+    "ko": "시니어 한의(韓醫) 리포트 ⑥",
+    "en": "Senior Korean Medicine Report ⑥"
+   },
+   "url": "https://www.akomnews.com/68592",
+   "blog_url": "https://blog.naver.com/beanalogue/224433217586",
+   "mentions_professor": 0,
+   "note": "한의신문 연재 지면 — 본인 칼럼으로 확인(2026-12-04)",
+   "series": {
+    "ko": "시니어 한의(韓醫) 리포트",
+    "en": "Senior Korean Medicine Report",
+    "no": 6
+   }
+  },
+  {
+   "date": "2026-10-02",
+   "posted": "2026-10-02",
+   "kind": "column",
+   "outlet": {
+    "ko": "민족의학신문",
+    "en": "Minjok Medicine News",
+    "domain": "mjmedi.com"
+   },
+   "series": {
+    "ko": "돌봄을 돌보다",
+    "en": "Caring for the Carers",
+    "no": 9
+   },
+   "title": {
+    "ko": "다음 집으로 가기 전, 숨 한 번 길게 내쉬자",
+    "en": "One long breath before the next house"
+   },
+   "url": "https://www.mjmedi.com/news/articleView.html?idxno=63202",
+   "blog_url": "https://blog.naver.com/beanalogue/224429406221"
+  },
+  {
+   "date": "2026-09-07",
+   "posted": "2026-09-07",
+   "kind": "column",
+   "outlet": {
+    "ko": "한의신문",
+    "en": "Korean Medicine Times",
+    "domain": "akomnews.com"
+   },
+   "title": {
+    "ko": "시니어 한의(韓醫) 리포트 ⑤",
+    "en": "Senior Korean Medicine Report ⑤"
+   },
+   "url": "https://www.akomnews.com/68288",
+   "blog_url": "https://blog.naver.com/beanalogue/224404160398",
+   "mentions_professor": 0,
+   "note": "한의신문 연재 지면 — 본인 칼럼으로 확인(2026-12-04)",
+   "series": {
+    "ko": "시니어 한의(韓醫) 리포트",
+    "en": "Senior Korean Medicine Report",
+    "no": 5
+   }
+  },
+  {
+   "date": "2026-09-04",
+   "posted": "2026-09-04",
+   "kind": "column",
+   "outlet": {
+    "ko": "민족의학신문",
+    "en": "Minjok Medicine News",
+    "domain": "mjmedi.com"
+   },
+   "series": {
+    "ko": "돌봄을 돌보다",
+    "en": "Caring for the Carers",
+    "no": 8
+   },
+   "title": {
+    "ko": "죽음에 노출된 환자와 돌봄제공자들",
+    "en": "Patients and carers exposed to death"
+   },
+   "url": "https://www.mjmedi.com/news/articleView.html?idxno=63081",
+   "blog_url": "https://blog.naver.com/beanalogue/224400511782"
+  },
+  {
+   "date": "2026-08-07",
+   "posted": "2026-08-07",
+   "kind": "column",
+   "outlet": {
+    "ko": "민족의학신문",
+    "en": "Minjok Medicine News",
+    "domain": "mjmedi.com"
+   },
+   "series": {
+    "ko": "돌봄을 돌보다",
+    "en": "Caring for the Carers",
+    "no": 7
+   },
+   "title": {
+    "ko": "치매 환자의 배우자 역시 치매 위험이 높다는 연구 결과를 보며",
+    "en": "On the study showing that spouses of dementia patients are also at higher risk"
+   },
+   "url": "https://www.mjmedi.com/news/articleView.html?idxno=62928",
+   "blog_url": "https://blog.naver.com/beanalogue/224371563894"
+  },
+  {
+   "date": "2026-07-13",
+   "posted": "2026-07-17",
+   "kind": "column",
+   "outlet": {
+    "ko": "한의신문",
+    "en": "Korean Medicine Times",
+    "domain": "akomnews.com"
+   },
+   "title": {
+    "ko": "시니어 한의(韓醫) 리포트 ④",
+    "en": "Senior Korean Medicine Report ④"
+   },
+   "url": "https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=67739",
+   "blog_url": "https://blog.naver.com/beanalogue/224349759711",
+   "mentions_professor": 0,
+   "note": "한의신문 연재 지면 — 본인 칼럼으로 확인(2026-12-04)",
+   "series": {
+    "ko": "시니어 한의(韓醫) 리포트",
+    "en": "Senior Korean Medicine Report",
+    "no": 4
+   }
+  },
+  {
+   "date": "2026-07-05",
+   "posted": "2026-07-17",
+   "kind": "column",
+   "outlet": {
+    "ko": "한국한의약진흥원 웹진 「건강한 한의약」",
+    "en": "NIKOM webzine, Healthy Korean Medicine",
+    "domain": "nikom.or.kr"
+   },
+   "series": {
+    "ko": "한의약 내일로",
+    "en": "Toward Tomorrow's Korean Medicine"
+   },
+   "title": {
+    "ko": "스마트 처방의 시대, 한의약 데이터와의 만남",
+    "en": "The era of smart prescribing meets Korean medicine data"
+   },
+   "url": "https://nikom.or.kr/webzine/wp/202607/%ed%95%9c%ec%9d%98%ec%95%bd-%eb%82%b4%ec%9d%bc%eb%a1%9c/",
+   "blog_url": "https://blog.naver.com/beanalogue/224349704394"
+  },
+  {
+   "date": "2026-07-03",
+   "posted": "2026-07-03",
+   "kind": "column",
+   "outlet": {
+    "ko": "민족의학신문",
+    "en": "Minjok Medicine News",
+    "domain": "mjmedi.com"
+   },
+   "series": {
+    "ko": "돌봄을 돌보다",
+    "en": "Caring for the Carers",
+    "no": 6
+   },
+   "title": {
+    "ko": "예측 불가능한 스트레스, 우리를 병들게 한다",
+    "en": "Unpredictable stress is what makes us ill"
+   },
+   "url": "https://www.mjmedi.com/news/articleView.html?idxno=62772",
+   "blog_url": "https://blog.naver.com/beanalogue/224335738145"
+  },
+  {
+   "date": "2026-06-16",
+   "posted": "2026-06-16",
+   "kind": "column",
+   "outlet": {
+    "ko": "한의신문",
+    "en": "Korean Medicine Times",
+    "domain": "akomnews.com"
+   },
+   "title": {
+    "ko": "시니어 한의(韓醫) 리포트 ③",
+    "en": "Senior Korean Medicine Report ③"
+   },
+   "url": "https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=67451",
+   "blog_url": "https://blog.naver.com/beanalogue/224317829647",
+   "mentions_professor": 0,
+   "note": "한의신문 연재 지면 — 본인 칼럼으로 확인(2026-12-04)",
+   "series": {
+    "ko": "시니어 한의(韓醫) 리포트",
+    "en": "Senior Korean Medicine Report",
+    "no": 3
+   }
+  },
+  {
+   "date": "2026-06-12",
+   "posted": "2026-06-12",
+   "kind": "column",
+   "outlet": {
+    "ko": "민족의학신문",
+    "en": "Minjok Medicine News",
+    "domain": "mjmedi.com"
+   },
+   "series": {
+    "ko": "돌봄을 돌보다",
+    "en": "Caring for the Carers",
+    "no": 5
+   },
+   "title": {
+    "ko": "돌봄제공자에게도 연결이 필요하다",
+    "en": "Carers need connection too"
+   },
+   "url": "https://www.mjmedi.com/news/articleView.html?idxno=62644",
+   "blog_url": "https://blog.naver.com/beanalogue/224313564634"
+  },
+  {
+   "date": "2026-05-26",
+   "posted": "2026-05-27",
+   "kind": "column",
+   "outlet": {
+    "ko": "한의신문",
+    "en": "Korean Medicine Times",
+    "domain": "akomnews.com"
+   },
+   "title": {
+    "ko": "시니어 한의(韓醫) 리포트 ②",
+    "en": "Senior Korean Medicine Report ②"
+   },
+   "url": "https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=67280",
+   "blog_url": "https://blog.naver.com/beanalogue/224297704929",
+   "mentions_professor": 0,
+   "note": "한의신문 연재 지면 — 본인 칼럼으로 확인(2026-12-04)",
+   "series": {
+    "ko": "시니어 한의(韓醫) 리포트",
+    "en": "Senior Korean Medicine Report",
+    "no": 2
+   }
+  },
+  {
+   "date": "2026-05-08",
+   "posted": "2026-05-08",
+   "kind": "column",
+   "outlet": {
+    "ko": "민족의학신문",
+    "en": "Minjok Medicine News",
+    "domain": "mjmedi.com"
+   },
+   "series": {
+    "ko": "돌봄을 돌보다",
+    "en": "Caring for the Carers",
+    "no": 4
+   },
+   "title": {
+    "ko": "지속 가능한 돌봄의 핵심, 나를 향한 너그러움(자기자비)",
+    "en": "Self-compassion: what makes care sustainable"
+   },
+   "url": "https://www.mjmedi.com/news/articleView.html?idxno=62485",
+   "blog_url": "https://blog.naver.com/beanalogue/224278532765"
+  },
+  {
+   "date": "2026-04-23",
+   "posted": "2026-04-24",
+   "kind": "column",
+   "outlet": {
+    "ko": "민족의학신문",
+    "en": "Minjok Medicine News",
+    "domain": "mjmedi.com"
+   },
+   "series": {
+    "ko": "돌봄을 돌보다",
+    "en": "Caring for the Carers",
+    "no": 3
+   },
+   "title": {
+    "ko": "공감하다 지치기도 한다 — 공감피로",
+    "en": "Empathy can wear you out: compassion fatigue"
+   },
+   "url": "https://www.mjmedi.com/news/articleView.html?idxno=62434",
+   "blog_url": "https://blog.naver.com/beanalogue/224263374945"
+  },
+  {
+   "date": "2026-03-20",
+   "posted": "2026-03-23",
+   "kind": "column",
+   "outlet": {
+    "ko": "민족의학신문",
+    "en": "Minjok Medicine News",
+    "domain": "mjmedi.com"
+   },
+   "series": {
+    "ko": "돌봄을 돌보다",
+    "en": "Caring for the Carers",
+    "no": 2
+   },
+   "title": {
+    "ko": "치매 환자 떠난 뒤, 가족에 남은 외로움",
+    "en": "After the dementia patient is gone, loneliness stays with the family"
+   },
+   "url": "https://www.mjmedi.com/news/articleView.html?idxno=62252",
+   "blog_url": "https://blog.naver.com/beanalogue/224226646579"
+  },
+  {
+   "date": "2026-02-05",
+   "posted": "2026-02-05",
+   "kind": "column",
+   "outlet": {
+    "ko": "민족의학신문",
+    "en": "Minjok Medicine News",
+    "domain": "mjmedi.com"
+   },
+   "series": {
+    "ko": "돌봄을 돌보다",
+    "en": "Caring for the Carers",
+    "no": 1
+   },
+   "title": {
+    "ko": "통합돌봄 시대, 돌봄제공자를 돌보는 것이 먼저다",
+    "en": "Caring for the carers comes first in the era of integrated care"
+   },
+   "url": "https://www.mjmedi.com/news/articleView.html?idxno=62064",
+   "blog_url": "https://blog.naver.com/beanalogue/224172602044"
+  }
+ ]
+}

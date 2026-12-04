@@ -25,6 +25,29 @@
     });
   }
 
+  /* -------------------------------------------------- story: press tabs */
+  var pressTabs = document.querySelector('[data-press-tabs]');
+  if (pressTabs) {
+    var tabs = pressTabs.querySelectorAll('[data-press-tab]');
+    var panels = document.querySelectorAll('[data-press-panel]');
+    var show = function (name) {
+      Array.prototype.forEach.call(tabs, function (tab) {
+        var on = tab.getAttribute('data-press-tab') === name;
+        tab.classList.toggle('is-active', on);
+        tab.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+      Array.prototype.forEach.call(panels, function (panel) {
+        panel.hidden = panel.getAttribute('data-press-panel') !== name;
+      });
+    };
+    pressTabs.addEventListener('click', function (e) {
+      var tab = e.target.closest('[data-press-tab]');
+      if (tab) show(tab.getAttribute('data-press-tab'));
+    });
+    // a link to #press-columns opens on the columns, everything else on press
+    show(location.hash === '#press-columns' ? 'columns' : 'media');
+  }
+
   /* --------------------------------------------------------------- utils */
   function $(sel, root) { return (root || document).querySelector(sel); }
   function esc(s) {

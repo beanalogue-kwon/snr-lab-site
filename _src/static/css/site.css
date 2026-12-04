@@ -291,6 +291,47 @@ h2.section-title{font-size:clamp(26px,3.4vw,36px);color:var(--slate)}
 .entry-src a{color:var(--teal);border-bottom:1px solid rgba(24,44,46,.18)}
 .entry-src a:hover{border-bottom-color:var(--teal)}
 
+/* -------------------------------------------------- press & columns (story) */
+.press-section{border-top:1px solid var(--line)}
+.press-section .section-head{max-width:64ch}
+.press-section .section-lede{word-break:keep-all}
+.press-tabs{
+  display:inline-flex;gap:4px;padding:4px;margin-bottom:30px;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+}
+.press-tab{
+  display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:999px;
+  font-size:14.5px;color:#3b4b49;transition:background .18s ease,color .18s ease;
+}
+.press-tab:hover{background:rgba(24,44,46,.06)}
+.press-tab.is-active{background:var(--slate);color:#f6f5ef}
+.press-count{
+  font-size:11.5px;font-weight:700;line-height:1;padding:4px 7px;border-radius:999px;
+  background:rgba(24,44,46,.1);color:inherit;
+}
+.press-tab.is-active .press-count{background:rgba(244,243,238,.22)}
+.press-panel[hidden]{display:none}
+.press-list{display:grid}
+.press-item{
+  display:grid;grid-template-columns:132px 1fr;gap:22px;
+  padding:15px 0;border-top:1px solid var(--line-soft);align-items:baseline;
+}
+.press-item:first-child{border-top:0;padding-top:4px}
+.press-date{font-family:var(--serif);font-size:14.5px;color:var(--teal);letter-spacing:.02em}
+.press-meta{font-size:12.5px;font-weight:600;letter-spacing:.03em;color:var(--muted)}
+.press-title{font-size:16.2px;line-height:1.55;color:#24322f;margin-top:3px}
+.press-title a{border-bottom:1px solid transparent;transition:color .18s ease,border-color .18s ease}
+.press-title a:hover{color:var(--teal);border-bottom-color:rgba(47,107,99,.45)}
+.press-note{font-size:12.5px;color:var(--muted)}
+.press-series{margin-bottom:38px}
+.press-series:last-child{margin-bottom:0}
+.press-series-head{
+  display:flex;align-items:baseline;flex-wrap:wrap;gap:10px;
+  padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:2px;
+}
+.press-series-head h3{font-size:20px;color:var(--slate)}
+.press-series-meta{font-size:12.5px;color:var(--muted);margin-left:auto}
+
 /* ------------------------------------------------------------------- team */
 .team-group{margin-bottom:56px}
 .team-group>h2{font-size:26px;color:var(--slate);margin-bottom:6px}
@@ -437,6 +478,10 @@ body.booted #boot{opacity:0;pointer-events:none}
   .stat .num{font-size:30px}
   .entry-media.multi{grid-template-columns:1fr}
   .year-head h2{font-size:34px}
+  .press-item{grid-template-columns:1fr;gap:4px}
+  .press-series-meta{margin-left:0}
+  .press-tabs{display:flex;width:100%}
+  .press-tab{flex:1;justify-content:center}
   .profile-links a{padding:9px 13px;font-size:13px}
 }
 @media print{

@@ -43,6 +43,19 @@ def _blog_years(lang: str) -> list[dict]:
     return [{"year": y, "items": rows} for y, rows in sorted(groups.items(), reverse=True)]
 
 
+# Merge by year: the curated file already has 2023–2026 buckets, so a blog
+# entry for a year that is already there joins that year instead of opening a
+# second header with the same number.
 for _lang, _page in (("en", EN), ("ko", KO)):
-    for _group in reversed(_blog_years(_lang)):
-        _page["years"].insert(0, _group)
+    _by_year = {y["year"]: y for y in _page["years"]}
+    for _group in _blog_years(_lang):
+        _hit = _by_year.get(_group["year"])
+        if _hit:
+            _hit["items"] = _group["items"] + _hit["items"]
+        else:
+            _page["years"].append(_group)
+            _by_year[_group["year"]] = _group
+    _page["years"].sort(key=lambda y: y["year"], reverse=True)
+    # newest month first inside a year; equal months keep the curated order
+    for _year in _page["years"]:
+        _year["items"].sort(key=lambda i: i["month"], reverse=True)

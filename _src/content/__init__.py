@@ -1,5 +1,5 @@
 """Assembles page definitions for the builder."""
-from . import home, people, projects, site, story
+from . import home, people, press, projects, site, story
 
 PAPERS = {
     "en": {
@@ -80,7 +80,7 @@ PAGES = [
     {"key": "story", "path": "/story/", "template": "story.html",
      "title": {"en": story.EN["title"], "ko": story.KO["title"]},
      "description": {"en": story.EN["description"], "ko": story.KO["description"]},
-     "en": story.EN, "ko": story.KO},
+     "en": {**story.EN, "press": press.EN}, "ko": {**story.KO, "press": press.KO}},
     {"key": "team", "path": "/team/", "template": "team.html",
      "title": {"en": people.TEAM["en"]["title"], "ko": people.TEAM["ko"]["title"]},
      "description": {"en": people.TEAM["en"]["description"], "ko": people.TEAM["ko"]["description"]},

@@ -49,4 +49,61 @@
   </div>
 </section>
 
+<section class="press-section bg-paper" id="press">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">{{ c.press.eyebrow }}</p>
+      <h2 class="section-title">{{ c.press.heading }}</h2>
+      <p class="section-lede">{{ c.press.lede }}</p>
+    </div>
+
+    <div class="press-tabs" data-press-tabs role="tablist">
+      <button class="press-tab is-active" type="button" role="tab" aria-selected="true"
+              aria-controls="press-panel-media" data-press-tab="media">
+        {{ c.press.tab_press }}<span class="press-count">{{ c.press.press_count }}</span>
+      </button>
+      <button class="press-tab" type="button" role="tab" aria-selected="false"
+              aria-controls="press-panel-columns" data-press-tab="columns">
+        {{ c.press.tab_columns }}<span class="press-count">{{ c.press.column_count }}</span>
+      </button>
+    </div>
+
+    <div class="press-panel" id="press-panel-media" role="tabpanel" data-press-panel="media">
+      <ul class="press-list">
+        {% for it in c.press.press %}
+        <li class="press-item">
+          <span class="press-date">{{ it.date_label }}</span>
+          <div class="press-main">
+            <p class="press-meta">{{ it.outlet }}{% if it.kind_label %} · {{ it.kind_label }}{% endif %}</p>
+            <p class="press-title">{% if it.url %}<a href="{{ it.url }}" target="_blank" rel="noopener">{{ it.title }}</a>{% else %}{{ it.title }} <span class="press-note">{{ c.press.no_link }}</span>{% endif %}</p>
+          </div>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+
+    <div class="press-panel" id="press-panel-columns" role="tabpanel" data-press-panel="columns">
+      {% for g in c.press.columns %}
+      <div class="press-series">
+        <div class="press-series-head">
+          <h3>{{ g.name }}</h3>
+          <span class="press-series-meta">{{ g.outlet }} · {{ g.count_label }}</span>
+        </div>
+        <ul class="press-list">
+          {% for it in g['items'] %}
+          <li class="press-item">
+            <span class="press-date">{{ it.date_label }}</span>
+            <div class="press-main">
+              <p class="press-meta">{% if it.part_label %}{{ it.part_label }} · {% endif %}{{ it.outlet }}</p>
+              <p class="press-title">{% if it.url %}<a href="{{ it.url }}" target="_blank" rel="noopener">{{ it.title or c.press.open_link }}</a>{% else %}{{ it.title }}{% endif %}</p>
+            </div>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
 {% endblock %}
