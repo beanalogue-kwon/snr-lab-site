@@ -23,7 +23,13 @@
     }, 240);
   }
 
+  var hold = /[?&]hold=1/.test(window.location.search);
   if (!force && now - last < DAY) { finish(); return; }
   try { localStorage.setItem(KEY, String(now)); } catch (e) {}
+  if (hold) {
+    el.addEventListener('click', finish);
+    window.addEventListener('keydown', finish);
+    return;
+  }
   window.setTimeout(finish, reduce ? 200 : 1100);
 })();
