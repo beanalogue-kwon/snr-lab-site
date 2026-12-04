@@ -1,6 +1,10 @@
-"""Projects page: the 12 research projects from the archive, with corrections
-applied (Korean medicine typo, ICT status aligned with the professor page,
-microneedle project title unified)."""
+"""Projects page: 19 research projects — the 12 from the archive plus 7 added in
+December 2026 (anchor AI screening, sarcopenia pragmatic RCT, on-device care
+robot, care-call service, IPF guideline CP, secondary-data reporting guidance,
+insomnia pharmacopuncture EMR), with corrections applied (Korean medicine typo,
+ICT status aligned with the professor page, microneedle project title unified).
+Only information suitable for the public site is included: no research budget
+figures, grant numbers, staff names or accounting classifications."""
 
 _COMMON_EN = {
     "overview_head": "Project Overview:",
@@ -9,13 +13,13 @@ _COMMON_EN = {
 
 EN = {
     "title": "Projects — S&R Lab",
-    "description": "Twelve research projects of S&R Lab, Dong-eui University: driver emotion "
+    "description": "Nineteen research projects of S&R Lab, Dong-eui University: driver emotion "
     "monitoring, microneedle auricular acupuncture, Hwa-byung digital therapeutics, "
-    "digital mental health for healthcare workers and more.",
+    "sarcopenia pharmacopuncture, AI screening and care technologies, and more.",
     "heading": "Projects",
     "eyebrow": "Research projects",
-    "lede": "Twelve funded research projects, in progress and completed — from digital "
-    "therapeutics for Hwa-byung to AgeTech care support.",
+    "lede": "Nineteen funded research projects, nine in progress and ten completed — from digital "
+    "therapeutics for Hwa-byung to AI screening and AgeTech care.",
     "inprogress_heading": "In progress",
     "completed_heading": "Completed",
     "items": [
@@ -102,6 +106,78 @@ EN = {
             "service quality, this system facilitates \u201cAging in Place (AIP)\u201d. It establishes "
             "a technology-driven ecosystem that enhances the well-being of both care recipients and "
             "frontline providers.",
+        },
+        {
+            "slug": "anchor-ai-cognitive-screening",
+            "status": "in_progress",
+            "title": "AI Prediction Model for Early Screening of Cognitive Impairment in Older "
+            "Adults Using Non-face-to-face Phone Calls (Year 2)",
+            "period": "2026",
+            "funder": "Busan Institute of Science and Technology Promotion (BISTEP) · Burning "
+            "Sweet Potato Co., Ltd.",
+            "image": 14,
+            "overview": "The second year of an industry–academia collaboration that builds an AI "
+            "model for early screening of cognitive impairment in older adults from ordinary "
+            "non-face-to-face phone calls, so that people who rarely visit a clinic can still be "
+            "screened from home.",
+            "innovation": "Instead of requiring in-person testing, we read speech and conversation "
+            "features from a routine call and turn it into a screening opportunity. Developed with "
+            "an industry partner and validated with community-dwelling older adults, the model is "
+            "meant to be a low-burden first step before formal cognitive assessment — and a "
+            "practical tool for regional services that already reach seniors by telephone.",
+        },
+        {
+            "slug": "sarcopenia-pharmacopuncture-pragmatic-rct",
+            "status": "in_progress",
+            "title": "Effectiveness of Korean Medicine for Healthy Ageing: A Pragmatic Randomized "
+            "Controlled Trial of Pharmacopuncture for Sarcopenia",
+            "period": "2026–2028",
+            "funder": "Ministry of Science and ICT · Korea Institute of Oriental Medicine",
+            "image": 15,
+            "overview": "A pragmatic randomized controlled trial of pharmacopuncture for "
+            "sarcopenia in older adults, designed to reflect how the treatment is actually "
+            "delivered in Korean medicine practice rather than under tightly controlled "
+            "experimental conditions.",
+            "innovation": "Pragmatic trials answer the question clinicians and patients actually "
+            "ask: does this work in usual care? By combining acupoint pharmacopuncture with "
+            "standard care, with broad eligibility and routine outcome measures, the study aims "
+            "at evidence that can be adopted directly for muscle strength, physical function and "
+            "quality of life in age-related muscle loss.",
+        },
+        {
+            "slug": "on-device-ai-care-robot-cognitive-depression",
+            "status": "in_progress",
+            "title": "On-device AI Care Robot for Ageing in Place: A Cognitive and Depression "
+            "Prevention Intervention Programme",
+            "period": "2026–2027",
+            "funder": "Ministry of SMEs and Startups · Korea Technology and Information Promotion "
+            "Agency for SMEs",
+            "image": 16,
+            "overview": "As a commissioned study within a care-robot development consortium, this "
+            "project develops the cognitive-impairment and depression prevention programme that "
+            "runs on an on-device AI care robot supporting ageing in place (AIP) for older adults "
+            "living at home.",
+            "innovation": "The intervention is designed for a robot rather than a clinic: short, "
+            "repeatable sessions of cognitive stimulation and emotional care that fit daily life "
+            "at home. On-device processing keeps voice and behaviour data on the device, "
+            "addressing the privacy concerns that keep many older adults and their families from "
+            "accepting camera- or cloud-based monitoring.",
+        },
+        {
+            "slug": "insomnia-pharmacopuncture-retrospective-emr",
+            "status": "in_progress",
+            "title": "Effectiveness and Safety of Pharmacopuncture for Insomnia: A Retrospective "
+            "EMR Analysis",
+            "period": "2026",
+            "funder": "Daejeon University Industry-Academic Cooperation Foundation",
+            "image": 20,
+            "overview": "A retrospective analysis of electronic medical records of patients "
+            "treated for insomnia with pharmacopuncture in routine Korean medicine practice, "
+            "examining sleep-related outcomes and adverse events.",
+            "innovation": "Pharmacopuncture is widely used for insomnia but thinly documented in "
+            "the literature. Analysing real treatment records rather than a controlled sample "
+            "shows who actually receives the treatment, how it is combined with other care and "
+            "what safety signals appear — the practical groundwork before a prospective trial.",
         },
         {
             "slug": "advancing-a-multinational-driver-emotion-monitoring-system",
@@ -223,16 +299,70 @@ EN = {
             "critical mental health needs of frontline healthcare workers by providing convenient, "
             "professional-grade interventions through familiar smartphone technology.",
         },
+        {
+            "slug": "care-call-emotional-cognitive-service",
+            "status": "completed",
+            "title": "Emotional and Cognitive Care-call Service for People at Risk of Depression "
+            "and Cognitive Decline",
+            "period": "2026",
+            "funder": "Busan Metropolitan City · Busan Economic Promotion Agency",
+            "image": 17,
+            "overview": "For a company that runs a care-call service for older adults living "
+            "alone, this project developed and refined the conversational scenarios used in daily "
+            "check-in calls, so that each call can also pick up signs of depression and cognitive "
+            "decline.",
+            "innovation": "Rather than adding another app, the project upgrades a channel older "
+            "adults already use — the telephone. Structured, evidence-informed dialogue scenarios "
+            "help call operators notice emotional and cognitive risk earlier and respond "
+            "consistently, while keeping the conversation natural enough that recipients stay "
+            "engaged.",
+        },
+        {
+            "slug": "ipf-clinical-practice-guideline-cp",
+            "status": "completed",
+            "title": "Clinician Survey and Critical Pathway Development for a Korean Medicine "
+            "Clinical Practice Guideline on Idiopathic Pulmonary Fibrosis",
+            "period": "2026",
+            "funder": "Wonkwang University Industry-Academic Cooperation Foundation",
+            "image": 18,
+            "overview": "Commissioned research supporting a Korean medicine clinical practice "
+            "guideline for idiopathic pulmonary fibrosis (IPF): a survey of clinicians on current "
+            "practice and needs, followed by a critical pathway (CP) that translates the "
+            "guideline into the sequence of care a patient actually receives.",
+            "innovation": "Guidelines often stop at recommendations; this project carries them "
+            "into practice through a critical pathway. The survey makes the pathway reflect what "
+            "Korean medicine doctors treating IPF actually do and need, so the result is usable in "
+            "respiratory care rather than only citable.",
+        },
+        {
+            "slug": "km-secondary-data-quality-reporting-guideline",
+            "status": "completed",
+            "title": "Quality Appraisal Criteria and Systematic Reporting Guidance for Secondary "
+            "Data Analysis in Korean Medicine",
+            "period": "2026",
+            "funder": "Ministry of Health and Welfare · National Institute for Korean Medicine "
+            "Development",
+            "image": 19,
+            "overview": "Secondary analyses of claims, registry and electronic medical record "
+            "data are growing quickly in Korean medicine, yet there is no shared standard for "
+            "appraising their quality or reporting them. This project reviews that literature and "
+            "proposes quality appraisal criteria together with systematic reporting guidance.",
+            "innovation": "We are building methodological infrastructure the field lacks: criteria "
+            "that reviewers can apply to a secondary data study, and a reporting checklist authors "
+            "can follow. The aim is comparability and reproducibility — so evidence generated from "
+            "existing data can be trusted, compared and reused in policy and clinical decisions.",
+        },
     ],
 }
 
 KO = {
     "title": "프로젝트 — S&R Lab",
-    "description": "동의대학교 S&R Lab의 연구과제 12건. 운전자 감정 모니터링, 미세바늘 이침, 화병 "
-    "디지털 치료제, 의료인 정신건강 등.",
+    "description": "동의대학교 S&R Lab의 연구과제 19건. 운전자 감정 모니터링, 미세바늘 이침, 화병 "
+    "디지털 치료제, 근감소증 약침, AI 선별·돌봄 기술 등.",
     "heading": "프로젝트",
     "eyebrow": "연구과제",
-    "lede": "진행 중인 과제 5건과 완료된 과제 7건 — 화병 디지털 치료제부터 에이지테크 통합돌봄까지.",
+    "lede": "진행 중인 과제 9건과 완료된 과제 10건 — 화병 디지털 치료제부터 AI 선별과 "
+    "에이지테크 돌봄까지.",
     "inprogress_heading": "진행 중",
     "completed_heading": "완료",
     "items": [
@@ -305,6 +435,66 @@ KO = {
             "치유 콘텐츠를 결합해 안정적이고 지속 가능한 돌봄 모델을 구현합니다. 사회적 의료비를 "
             "낮추고 서비스 질을 높여 \u2018지역사회 계속 거주(Aging in Place, AIP)\u2019를 가능하게 "
             "하며, 돌봄 받는 사람과 현장 제공자 모두의 안녕을 높이는 기술 생태계를 구축합니다.",
+        },
+        {
+            "slug": "anchor-ai-cognitive-screening",
+            "status": "in_progress",
+            "title": "비대면 통화 기반 고령자 인지장애 조기선별 AI 예측모델 개발 (2차년도)",
+            "period": "2026",
+            "funder": "부산과학기술고등교육진흥원(BISTEP) · (주)불타는고구마",
+            "image": 14,
+            "overview": "산학연 공동연구의 2차년도 과제입니다. 고령자가 일상에서 하는 비대면 전화 "
+            "통화만으로 인지장애를 조기에 선별하는 AI 예측모델을 개발해, 진료실을 자주 찾기 어려운 "
+            "어르신도 집에서 선별의 출발점에 설 수 있게 하는 것이 목표입니다.",
+            "innovation": "대면 검사를 전제로 하지 않고 통화 속 말과 대화의 특징을 분석해, "
+            "일상적인 안부 전화를 선별의 기회로 바꿉니다. 기업 파트너와 함께 지역사회 어르신을 "
+            "대상으로 검증해, 정식 인지평가에 앞선 부담 낮은 1차 선별 도구이자 전화로 어르신께 닿는 "
+            "지역 돌봄 서비스의 실용 도구가 되도록 합니다.",
+        },
+        {
+            "slug": "sarcopenia-pharmacopuncture-pragmatic-rct",
+            "status": "in_progress",
+            "title": "건강노화를 위한 한의치료 효용성: 근감소증 약침술 실용적 무작위 대조 임상시험",
+            "period": "2026–2028",
+            "funder": "과학기술정보통신부 · 한국한의학연구원",
+            "image": 15,
+            "overview": "노인의 근감소증에 대한 약침술의 효과를, 통제된 실험 조건이 아니라 한의 "
+            "임상에서 실제로 시행되는 방식 그대로 설계한 실용적 무작위 대조 임상시험(Pragmatic "
+            "RCT)으로 평가합니다.",
+            "innovation": "임상의와 환자가 실제로 묻는 질문, 곧 ‘진료 현장에서도 효과가 있는가’에 "
+            "답하는 설계입니다. 경혈 약침과 표준 치료를 결합하고 대상 범위와 평가 지표를 일상 진료에 "
+            "맞춰, 노화에 따른 근육 감소에서 근력·신체 기능·삶의 질에 바로 적용할 수 있는 근거를 "
+            "만들고자 합니다.",
+        },
+        {
+            "slug": "on-device-ai-care-robot-cognitive-depression",
+            "status": "in_progress",
+            "title": "고령자 자립생활(AIP) 지원 온디바이스 AI 기반 돌봄로봇 인지·우울 예방 중재 "
+            "프로그램 개발",
+            "period": "2026–2027",
+            "funder": "중소벤처기업부 · 중소기업기술정보진흥원",
+            "image": 16,
+            "overview": "돌봄로봇 개발 컨소시엄의 위탁연구로, 고령자의 자립생활(Aging in Place)을 "
+            "돕는 온디바이스 AI 돌봄로봇에 탑재되는 인지장애·우울 예방 중재 프로그램을 "
+            "개발합니다.",
+            "innovation": "이 중재는 진료실이 아니라 로봇을 위해 설계됩니다. 집에서의 하루 일과에 "
+            "맞춰 짧게 반복할 수 있는 인지 자극과 정서 돌봄 세션으로 구성되며, 온디바이스 처리를 "
+            "통해 음성·행동 데이터를 기기 안에 두어 카메라·클라우드 기반 모니터링에 대한 어르신과 "
+            "가족의 프라이버시 우려를 덜어 줍니다.",
+        },
+        {
+            "slug": "insomnia-pharmacopuncture-retrospective-emr",
+            "status": "in_progress",
+            "title": "불면 환자 대상 약침 시술의 유효성·안전성 후향적 EMR 분석 연구",
+            "period": "2026",
+            "funder": "대전대학교산학협력단",
+            "image": 20,
+            "overview": "한의 임상에서 불면으로 약침 시술을 받은 환자의 전자의무기록을 후향적으로 "
+            "분석해 수면 관련 성과와 이상반응을 확인하는 연구입니다.",
+            "innovation": "불면에 약침이 널리 쓰이지만 문헌 기록은 적습니다. 통제된 표본이 아니라 "
+            "실제 진료 기록을 분석해 어떤 환자가 치료를 받고 다른 치료와 어떻게 병행되는지, "
+            "안전성 신호는 무엇인지를 포착해, 전향적 임상시험을 설계하기 전에 필요한 현장 근거를 "
+            "마련합니다.",
         },
         {
             "slug": "advancing-a-multinational-driver-emotion-monitoring-system",
@@ -403,6 +593,49 @@ KO = {
             "도구를 만들어, 마음챙김 수행과 현대 ICT를 결합한 지속 가능한 스트레스 관리를 제공합니다. "
             "익숙한 스마트폰 기술을 통해 편리하고 전문가 수준의 개입을 제공함으로써 일선 의료인의 "
             "중요한 정신건강 요구에 대응합니다.",
+        },
+        {
+            "slug": "care-call-emotional-cognitive-service",
+            "status": "completed",
+            "title": "우울·인지저하 위험군 대상 정서·인지 케어콜 서비스 개발 및 사업화",
+            "period": "2026",
+            "funder": "부산광역시 · 재단법인 부산경제진흥원",
+            "image": 17,
+            "overview": "독거노인 대상 케어콜 서비스를 운영하는 기업과 함께, 일상적인 안부 전화에 "
+            "쓰이는 대화 시나리오를 고도화해 통화 한 번으로 우울과 인지저하의 위험 신호까지 살필 "
+            "수 있도록 한 연구입니다.",
+            "innovation": "새로운 앱을 더하는 대신 어르신이 이미 쓰고 있는 전화라는 통로를 "
+            "업그레이드합니다. 근거에 기반한 구조화된 대화 시나리오로 상담원이 정서·인지 위험을 더 "
+            "이르게 알아차리고 일관되게 대응하도록 하면서도, 대화가 자연스러워 어르신이 계속 통화에 "
+            "응하도록 만드는 데 중점을 두었습니다.",
+        },
+        {
+            "slug": "ipf-clinical-practice-guideline-cp",
+            "status": "completed",
+            "title": "만성심폐질환(IPF) 한의임상진료지침 설문 및 표준임상경로(CP) 개발 연구",
+            "period": "2026",
+            "funder": "원광대학교산학협력단",
+            "image": 18,
+            "overview": "특발성 폐심유증(IPF) 한의임상진료지침을 뒷받침하는 용역연구로, 임상의의 "
+            "현재 진료 실태와 요구를 설문으로 확인한 뒤, 지침을 환자가 실제로 받는 진료의 순서로 "
+            "옮긴 표준임상경로(CP)를 개발했습니다.",
+            "innovation": "지침이 권고에서 멈추지 않고 진료 현장까지 이어지도록 CP로 완성한 점이 "
+            "핵심입니다. 설문을 통해 IPF를 진료하는 한의사의 실제 수행과 필요를 반영해, 인용되는 "
+            "문서가 아니라 호흡기 진료에서 실제로 쓰이는 문서가 되도록 했습니다.",
+        },
+        {
+            "slug": "km-secondary-data-quality-reporting-guideline",
+            "status": "completed",
+            "title": "한의계 2차 자료원 분석 연구의 질 평가 기준 설정 및 체계적 보고 지침 개발",
+            "period": "2026",
+            "funder": "보건복지부 · 한국한의약진흥원",
+            "image": 19,
+            "overview": "청구자료·등록자료·전자의무기록을 활용한 2차 자료원 분석 연구가 한의계에서 "
+            "빠르게 늘고 있지만, 그 질을 평가하거나 결과를 보고하는 공통 기준은 없습니다. 이 과제는 "
+            "그 문헌을 검토해 질 평가 기준과 체계적 보고 지침을 마련했습니다.",
+            "innovation": "한의계에 없던 방법론적 기반을 만듭니다. 연구자에게는 따를 수 있는 보고 "
+            "체크리스트를, 심사자에게는 적용할 수 있는 질 평가 기준을 제공해, 기존 데이터로 만든 "
+            "근거를 서로 비교하고 재현하며 정책과 임상 결정에 다시 쓸 수 있게 하는 것이 목표입니다.",
         },
     ],
 }

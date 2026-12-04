@@ -27,7 +27,7 @@ PROFESSOR = {
                 "Editorial Board Member: Integrative Medicine Research (SCIE-indexed)",
             ]),
         ],
-        "director_heading": "Research Director, National Projects on:",
+        "director_heading": "Research projects as Principal Investigator",
         "research_interests_heading": "Research Interests",
         "interests": [
             "Evidence-based medicine for integrative medicine (systematic review, meta-analysis, "
@@ -67,7 +67,7 @@ PROFESSOR = {
                 "Editorial Board Member: Integrative Medicine Research (SCIE)",
             ]),
         ],
-        "director_heading": "국가연구과제 연구책임",
+        "director_heading": "연구책임 과제",
         "research_interests_heading": "연구 관심 분야",
         "interests": [
             "통합의학의 근거 기반 의학 (체계적 문헌고찰, 메타분석, 네트워크 메타분석)",
@@ -218,6 +218,18 @@ DIRECTOR_PROJECTS = {
              "AgeTech-Based Intelligent Integrated Care Support System"),
             ("kyung-ok-go-post-covid",
              "Kyung-ok-go for Post-COVID Fatigue: Clinical Efficacy Study"),
+            ("anchor-ai-cognitive-screening",
+             "AI Prediction Model for Early Screening of Cognitive Impairment in Older Adults "
+             "Using Non-face-to-face Phone Calls (Year 2)"),
+            ("sarcopenia-pharmacopuncture-pragmatic-rct",
+             "Effectiveness of Korean Medicine for Healthy Ageing: A Pragmatic Randomized "
+             "Controlled Trial of Pharmacopuncture for Sarcopenia"),
+            ("on-device-ai-care-robot-cognitive-depression",
+             "On-device AI Care Robot for Ageing in Place: A Cognitive and Depression Prevention "
+             "Intervention Programme"),
+            ("insomnia-pharmacopuncture-retrospective-emr",
+             "Effectiveness and Safety of Pharmacopuncture for Insomnia: A Retrospective EMR "
+             "Analysis"),
         ],
         "completed": [
             ("advancing-a-multinational-driver-emotion-monitoring-system",
@@ -230,6 +242,23 @@ DIRECTOR_PROJECTS = {
             ("dementia-bpsd-evidence",
              "Evidence synthesis of Korean medicine treatments for non-cognitive symptoms of "
              "dementia"),
+            ("korean-medicine-cpg-priority",
+             "Priority Assessment for New Korean Medicine CPGs Development"),
+            ("home-visit-care-cognitive-impairment",
+             "Analysis of Health Improvement Evaluation in Korean Medicine Home-Visit Care for "
+             "Patients with Cognitive Impairment"),
+            ("emotion-garden",
+             "Development of \u201cEmotion Garden\u201d: An AI-Emotion Analysis-Based Healing Content "
+             "System Integrating Emotion Visualization and Sound"),
+            ("care-call-emotional-cognitive-service",
+             "Emotional and Cognitive Care-call Service for People at Risk of Depression and "
+             "Cognitive Decline"),
+            ("ipf-clinical-practice-guideline-cp",
+             "Clinician Survey and Critical Pathway Development for a Korean Medicine Clinical "
+             "Practice Guideline on Idiopathic Pulmonary Fibrosis"),
+            ("km-secondary-data-quality-reporting-guideline",
+             "Quality Appraisal Criteria and Systematic Reporting Guidance for Secondary Data "
+             "Analysis in Korean Medicine"),
         ],
     },
     "ko": {
@@ -244,6 +273,15 @@ DIRECTOR_PROJECTS = {
              "에이지테크 기반 지능형 통합돌봄 지원 시스템"),
             ("kyung-ok-go-post-covid",
              "경옥고의 코로나19 후유증 피로에 대한 임상적 유효성 연구"),
+            ("anchor-ai-cognitive-screening",
+             "비대면 통화 기반 고령자 인지장애 조기선별 AI 예측모델 개발 (2차년도)"),
+            ("sarcopenia-pharmacopuncture-pragmatic-rct",
+             "건강노화를 위한 한의치료 효용성: 근감소증 약침술 실용적 무작위 대조 임상시험"),
+            ("on-device-ai-care-robot-cognitive-depression",
+             "고령자 자립생활(AIP) 지원 온디바이스 AI 기반 돌봄로봇 인지·우울 예방 중재 "
+             "프로그램 개발"),
+            ("insomnia-pharmacopuncture-retrospective-emr",
+             "불면 환자 대상 약침 시술의 유효성·안전성 후향적 EMR 분석 연구"),
         ],
         "completed": [
             ("advancing-a-multinational-driver-emotion-monitoring-system",
@@ -251,6 +289,18 @@ DIRECTOR_PROJECTS = {
             ("ict-based-mental-health-system", "고위험군 의료인을 위한 ICT 기반 정신건강 시스템"),
             ("suicide-prevention-evidence", "자살 관련 한의학 치료의 근거 종합"),
             ("dementia-bpsd-evidence", "치매 비인지증상에 대한 한의학 치료의 근거 종합"),
+            ("korean-medicine-cpg-priority", "한의학 임상진료지침 개발 우선순위 평가"),
+            ("home-visit-care-cognitive-impairment",
+             "인지기능저하 환자의 한의 방문진료에 대한 건강개선 평가 분석"),
+            ("emotion-garden",
+             "\u2018감정 정원(Emotion Garden)\u2019: 감정 시각화와 소리를 통합한 AI 감정분석 기반 "
+             "치유 콘텐츠 시스템 개발"),
+            ("care-call-emotional-cognitive-service",
+             "우울·인지저하 위험군 대상 정서·인지 케어콜 서비스 개발 및 사업화"),
+            ("ipf-clinical-practice-guideline-cp",
+             "만성심폐질환(IPF) 한의임상진료지침 설문 및 표준임상경로(CP) 개발 연구"),
+            ("km-secondary-data-quality-reporting-guideline",
+             "한의계 2차 자료원 분석 연구의 질 평가 기준 설정 및 체계적 보고 지침 개발"),
         ],
     },
 }
