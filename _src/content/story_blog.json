@@ -27,6 +27,14 @@
             "ko": "대한한의학회 AI 디지털 한의학포럼(로얄호텔서울)에서 한의학 임상연구 분야의 AI 활용 현황과 과제를 발표하고 패널 토론에 참여했습니다."},
    "photo_note": "패널 토론 단체사진(본인 명패·얼굴 확인)"},
 
+  {"id": "224509158735", "posted": "2026-12-08", "month": "2026.11.", "images": [47],
+   "url": "https://blog.naver.com/beanalogue/224509158735", "state": "live",
+   "title": {"en": "Healthy cognitive ageing through traditional Korean medicine",
+             "ko": "한의학으로 본 건강한 인지 노화"},
+   "text": {"en": "At the webinar of the Active Aging Consortium in Asia Pacific (ACAP), Prof Kwon presented Busan's Korean medicine dementia prevention programme and its results — Korean medicine run as a publicly supported public health programme, a response to a super-aged society. It is a service programme, not a trial, so it has no control group; the work now is to make the most of its value as a cohort.",
+            "ko": "아시아태평양 액티브에이징 컨소시엄(ACAP) 웨비나에서 부산시 한의치매예방사업을 소개하고 결과를 공유했습니다. 한의학을 공적 지원과 함께 공중보건 프로그램으로 운영하는 초고령사회 대응 사례로, 연구가 아닌 보건사업이라 대조군은 없지만 코호트로서의 역할을 살려나가고 있습니다."},
+   "photo_note": "발표 화면 오른쪽에 줌 발표자 화면(본인 식별 가능)"},
+
   {"id": "224509150179", "posted": "2026-12-08", "month": "2026.11.", "images": [45],
    "url": "https://blog.naver.com/beanalogue/224509150179", "state": "live",
    "title": {"en": "Suicide risk assessment and acupuncture treatment for high-risk patients",
@@ -148,13 +156,6 @@
    "photo_note": "단상 발표 장면(본인 식별 가능)"}
  ],
  "pending": [
-  {"id": "224509158735", "posted": "2026-12-08", "month": "2026.11.",
-   "url": "https://blog.naver.com/beanalogue/224509158735",
-   "title": {"en": "Healthy cognitive ageing through traditional Korean medicine",
-             "ko": "한의학으로 본 건강한 인지 노화"},
-   "event": "2026.11.28. ACAP(아시아태평양 액티브에이징 컨소시엄) 웨비나(Zoom)",
-   "reason": "온라인 웨비나 — 포스터·화면 캡처만 있음, 현장 사진 없음"},
-
   {"id": "224470307915", "posted": "2026-11-09", "month": "2026.11.",
    "url": "https://blog.naver.com/beanalogue/224470307915",
    "title": {"en": "Digitalisation of Korean Medicine: where we are and what comes next",
