@@ -1,8 +1,48 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-09",
  "source": "https://rss.blog.naver.com/beanalogue.xml",
  "note": "Our Story timeline entries taken from the Naver blog. 'entries' are published (each has a photo with the professor in it); 'pending' are talks the blog recorded without a photo of the professor at the event — those are held here and asked about, never filled with a slide, a poster or a screen capture.",
  "entries": [
+  {"id": "224509183313", "posted": "2026-12-08", "month": "2026.12.", "images": [42],
+   "url": "https://blog.naver.com/beanalogue/224509183313", "state": "live",
+   "title": {"en": "Korean medicine–digital convergence research in clinical practice",
+             "ko": "한의약-디지털 융합 연구 사례(임상분야)"},
+   "text": {"en": "Presentation at the symposium on AI-based use of Korean medicine data and digital innovation, hosted by the National Institute for Korean Medicine Development at Wonkwang University's Gwangju Korean Medicine Hospital.",
+            "ko": "한국한의약진흥원이 원광대학교 광주한방병원에서 연 '인공지능 기반 한의약 데이터 활용 및 디지털 혁신 심포지엄'에서 임상 분야의 한의약-디지털 융합 연구 사례를 발표했습니다."},
+   "photo_note": "발표 장면(본인 식별 가능)"},
+
+  {"id": "224509174083", "posted": "2026-12-08", "month": "2026.12.", "images": [43],
+   "url": "https://blog.naver.com/beanalogue/224509174083", "state": "live",
+   "title": {"en": "AgeTech: intelligent support for care workers and integrated health management for older adults",
+             "ko": "에이지테크 기반 지능형 돌봄종사자 업무지원·노인 통합건강관리"},
+   "text": {"en": "Report on the AgeTech sub-project at the seventh-year review of Dong-eui University's Grand ICT Research Centre, BEXCO: voice-assistant work support for care workers linked to an integrated health-management system for older adults.",
+            "ko": "동의대 인공지능그랜드ICT연구센터 7차연도 성과보고회(벡스코)에서 9세부 에이지테크 과제 '지능형 돌봄종사자 업무지원 및 노인 통합건강관리 시스템 개발'의 성과를 발표했습니다."},
+   "photo_note": "발표 장면(본인 식별 가능, 원거리)"},
+
+  {"id": "224509166430", "posted": "2026-12-08", "month": "2026.11.", "images": [44],
+   "url": "https://blog.naver.com/beanalogue/224509166430", "state": "live",
+   "title": {"en": "AI in Korean medicine clinical research: the state of play and the tasks ahead",
+             "ko": "한의학 임상연구 분야에서의 AI 활용 현황 및 과제"},
+   "text": {"en": "Talk and panel discussion at the AI and Digital Korean Medicine Forum of the Association of Korean Medicine (Royal Hotel Seoul) on where AI stands in Korean medicine clinical research — its promise and its risks.",
+            "ko": "대한한의학회 AI 디지털 한의학포럼(로얄호텔서울)에서 한의학 임상연구 분야의 AI 활용 현황과 과제를 발표하고 패널 토론에 참여했습니다."},
+   "photo_note": "패널 토론 단체사진(본인 명패·얼굴 확인)"},
+
+  {"id": "224509150179", "posted": "2026-12-08", "month": "2026.11.", "images": [45],
+   "url": "https://blog.naver.com/beanalogue/224509150179", "state": "live",
+   "title": {"en": "Suicide risk assessment and acupuncture treatment for high-risk patients",
+             "ko": "자살 위험성 평가 및 고위험군의 침구치료"},
+   "text": {"en": "At the autumn conference of the Korean Acupuncture and Moxibustion Medicine Society (Kyung Hee Medical Center), Prof Kwon set out what Korean medicine can contribute to the national suicide problem, from risk assessment to the psychiatric meaning of the acupuncture procedure.",
+            "ko": "대한침구의학회 추계학술대회(경희의료원)에서 자살 위험성 평가와 고위험군의 침구치료를 주제로, 국가 자살위험 문제에 한의사가 기여할 수 있는 지점과 침치료 과정의 정신의학적 의미를 발표했습니다."},
+   "photo_note": "단상 발표 장면(본인 식별 가능)"},
+
+  {"id": "224509136710", "posted": "2026-12-08", "month": "2026.11.", "images": [46],
+   "url": "https://blog.naver.com/beanalogue/224509136710", "state": "live",
+   "title": {"en": "S&R Lab's research projects across education, clinical care and industry",
+             "ko": "동의대 S&R Lab 연구 프로젝트 공유: 교육·임상·산업계"},
+   "text": {"en": "In the Kyung Hee University graduate seminar 'Convergent Understanding of Basic Korean Medical Science 2', Prof Kwon introduced the projects S&R Lab has run, is running and plans to run.",
+            "ko": "경희대학교 대학원 '기초한의과학의 융합적 이해2' 세미나에서 S&R Lab이 진행해 온, 진행 중인, 앞으로 진행할 연구 프로젝트를 소개했습니다."},
+   "photo_note": "단상 발표 장면(본인 식별 가능)"},
+
   {"id": "224470302224", "posted": "2026-11-09", "month": "2026.11.", "images": [24],
    "url": "https://blog.naver.com/beanalogue/224470302224", "state": "live",
    "title": {"en": "Clinical research at Dong-eui Korean Medicine Hospital",
@@ -108,6 +148,13 @@
    "photo_note": "단상 발표 장면(본인 식별 가능)"}
  ],
  "pending": [
+  {"id": "224509158735", "posted": "2026-12-08", "month": "2026.11.",
+   "url": "https://blog.naver.com/beanalogue/224509158735",
+   "title": {"en": "Healthy cognitive ageing through traditional Korean medicine",
+             "ko": "한의학으로 본 건강한 인지 노화"},
+   "event": "2026.11.28. ACAP(아시아태평양 액티브에이징 컨소시엄) 웨비나(Zoom)",
+   "reason": "온라인 웨비나 — 포스터·화면 캡처만 있음, 현장 사진 없음"},
+
   {"id": "224470307915", "posted": "2026-11-09", "month": "2026.11.",
    "url": "https://blog.naver.com/beanalogue/224470307915",
    "title": {"en": "Digitalisation of Korean Medicine: where we are and what comes next",
