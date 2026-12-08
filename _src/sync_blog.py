@@ -36,6 +36,7 @@ import sys
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 FEED = "https://rss.blog.naver.com/beanalogue.xml"
@@ -63,10 +64,22 @@ def fetch(url: str, timeout: int = 60) -> bytes:
         return r.read()
 
 
+TAG = re.compile(r"</?(?:img|br|b|i|u|span|font|em|strong|p|div|a|blockquote)\b[^>]*>", re.I)
+
+
 def clean(text: str) -> str:
-    text = re.sub(r"<img[^>]*>", " ", text)
+    text = TAG.sub(" ", text)
     text = re.sub(r"<[^>]+>", " ", text)
     return re.sub(r"\s+", " ", html.unescape(text)).strip()
+
+
+def clean_title(text: str) -> str:
+    """Titles use CDATA and may carry a subtitle in angle brackets.
+
+    Only real HTML tags are removed, so ``2026.12.03. 한국한의약진흥원 <한의약-디지털
+    융합 연구 사례>`` keeps its subtitle instead of losing it to the tag regex.
+    """
+    return re.sub(r"\s+", " ", TAG.sub(" ", text)).strip()
 
 
 def parse_feed(xml_bytes: bytes) -> list[dict]:
@@ -83,15 +96,15 @@ def parse_feed(xml_bytes: bytes) -> list[dict]:
         images = re.findall(r'<img[^>]+src="([^"]+)"', description)
         published = (item.findtext("pubDate") or "").strip()
         try:
-            stamp = datetime.strptime(published[:25].strip(), "%a, %d %b %Y %H:%M:%S")
-            stamp = stamp.replace(tzinfo=timezone.utc).astimezone()
-        except ValueError:
+            # Naver sends "Tue, 08 Dec 2026 23:29:37 +0900"; keep the offset.
+            stamp = parsedate_to_datetime(published).astimezone()
+        except (TypeError, ValueError):
             stamp = None
         posts.append({
             "id": log_no,
             "kind": WATCH[category],
             "category": category,
-            "title": clean(item.findtext("title") or ""),
+            "title": clean_title(item.findtext("title") or ""),
             "published": stamp.strftime("%Y-%m-%d %H:%M") if stamp else published,
             "url": f"https://blog.naver.com/beanalogue/{log_no}",
             "summary": clean(description)[:300],
