@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-09",
  "source": "https://rss.blog.naver.com/beanalogue.xml",
- "note": "Our Story timeline entries taken from the Naver blog. 'entries' are published (each has a photo with the professor in it); 'pending' are talks the blog recorded without a photo of the professor at the event — those are held here and asked about, never filled with a slide, a poster or a screen capture.",
+ "note": "Our Story timeline entries taken from the Naver blog. 'entries' are published (each has a photo with the professor in it); 'pending' are talks the blog recorded without a photo of the professor at the event — those are held here and asked about, never filled with a slide or a poster (a screen capture only when the professor's own face is in it, as on 2026.11.28 ACAP).",
  "entries": [
   {"id": "224509183313", "posted": "2026-12-08", "month": "2026.12.", "images": [42],
    "url": "https://blog.naver.com/beanalogue/224509183313", "state": "live",
