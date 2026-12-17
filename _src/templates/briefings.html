@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block content %}
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">{{ c.eyebrow }}</p>
+    <h1>{{ c.heading }}</h1>
+    <p>{{ c.lede }}</p>
+  </div>
+</section>
+
+<section class="tight">
+  <div class="wrap"
+       data-brief-board
+       data-cats="{{ c.cat_all }}|{{ c.cat_mental }}|{{ c.cat_digital }}|{{ c.cat_policy }}"
+       data-status="{{ c.status }}"
+       data-empty="{{ c.empty }}"
+       data-points="{{ c.points }}"
+       data-detail="{{ c.detail }}"
+       data-source="{{ c.source }}"
+       data-origin="{{ c.origin }}"
+       data-prev="{{ c.prev }}"
+       data-next="{{ c.next }}"
+       data-page-label="{{ c.page_label }}">
+
+    <div class="brief-toolbar">
+      <div class="brief-search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+        <input type="search" data-brief-search placeholder="{{ c.search_placeholder }}"
+               aria-label="{{ c.search_placeholder }}" autocomplete="off">
+      </div>
+      <div class="brief-cats" data-brief-cats role="group" aria-label="{{ c.cats_label }}"></div>
+    </div>
+
+    <p class="brief-status" data-brief-status aria-live="polite">{{ t.loading }}</p>
+    <ul class="brief-list" data-brief-list></ul>
+    <nav class="brief-pager" data-brief-pager aria-label="{{ c.page_label }}"></nav>
+    <p class="brief-note" data-brief-note data-template="{{ c.note }}"></p>
+  </div>
+</section>
+
+{% endblock %}

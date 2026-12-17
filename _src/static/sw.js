@@ -1,7 +1,7 @@
 /* S&R Lab site — service worker (installable PWA)
  * Static shell is cached; HTML is network-first so edits land immediately;
  * data/*.json is network-first with a cached fallback for offline. */
-var VERSION = '2026-12-04a';
+var VERSION = '2026-12-17a';
 var CACHE = 'srlab-site-' + VERSION;
 var SHELL = [
   '/', '/ko/',
@@ -13,7 +13,8 @@ var SHELL = [
   '/icons/icon-512.png',
   '/icons/icon-180.png',
   '/data/papers.json',
-  '/data/videos.json'
+  '/data/videos.json',
+  '/data/briefings.json'
 ];
 
 self.addEventListener('install', function (e) {

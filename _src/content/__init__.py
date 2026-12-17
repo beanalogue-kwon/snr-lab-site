@@ -1,5 +1,5 @@
 """Assembles page definitions for the builder."""
-from . import home, people, press, projects, site, story
+from . import briefings, home, people, press, projects, site, story
 
 PAPERS = {
     "en": {
@@ -71,6 +71,10 @@ PAGES = [
      "title": {"en": PAPERS["en"]["title"], "ko": PAPERS["ko"]["title"]},
      "description": {"en": PAPERS["en"]["description"], "ko": PAPERS["ko"]["description"]},
      "en": PAPERS["en"], "ko": PAPERS["ko"]},
+    {"key": "briefings", "path": "/briefings/", "template": "briefings.html",
+     "title": {"en": briefings.EN["title"], "ko": briefings.KO["title"]},
+     "description": {"en": briefings.EN["description"], "ko": briefings.KO["description"]},
+     "en": briefings.EN, "ko": briefings.KO},
     {"key": "professor", "path": "/professor/", "template": "professor.html",
      "title": {"en": people.PROFESSOR["en"]["title"], "ko": people.PROFESSOR["ko"]["title"]},
      "description": {"en": people.PROFESSOR["en"]["description"],

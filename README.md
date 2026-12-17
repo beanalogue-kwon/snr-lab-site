@@ -45,6 +45,25 @@ photo of the professor presenting — those are asked about, never filled with a
 slide, a poster or a screen capture. `sync_blog.py --pending` prints the posts
 that are not curated yet.
 
+## Research trends & notices (`/briefings/`, `/ko/briefings/`)
+
+A board of what the lab watches: Korean medicine mental health, sleep and dementia;
+digital health and care robots; and policy and funding notices. `data/briefings.json`
+is the whole content — `js/site.js` renders it with a category filter, a title/summary
+search, 10 entries per page and an expandable detail card (summary, three key points,
+source, original link).
+
+Entries are collected with 모두의 AI (`bin/modu adot` / `ieum`) and merged only when the
+source URL, date, source name and three key points are present:
+
+```bash
+python3 _src/briefings/merge.py new-items.json --dry-run   # validate + report
+python3 _src/briefings/merge.py new-items.json             # merge into data/briefings.json
+```
+
+The page note names 모두의 AI as the summariser, so an entry without a checked public
+source must not be added — check the URL before merging.
+
 ## PWA
 
 `manifest.webmanifest` (`start_url` and `scope` = `/`) plus `sw.js` make the site
