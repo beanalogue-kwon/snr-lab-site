@@ -1,7 +1,7 @@
 /* S&R Lab site — service worker (installable PWA)
  * Static shell is cached; HTML is network-first so edits land immediately;
  * data/*.json is network-first with a cached fallback for offline. */
-var VERSION = '2026-12-17a';
+var VERSION = '2026-12-17b';
 var CACHE = 'srlab-site-' + VERSION;
 var SHELL = [
   '/', '/ko/',
@@ -57,6 +57,23 @@ self.addEventListener('fetch', function (e) {
         return res;
       }).catch(function () {
         return caches.match(req).then(function (hit) { return hit || caches.match('/'); });
+      })
+    );
+    return;
+  }
+
+  // data/*.json (paper count, videos) is network-first so the live numbers are
+  // never one cached copy behind; other assets keep the cached-first fast path.
+  if (url.pathname.indexOf('/data/') === 0) {
+    e.respondWith(
+      fetch(req).then(function (res) {
+        if (res && res.ok) {
+          var copy = res.clone();
+          caches.open(CACHE).then(function (c) { c.put(req, copy); });
+        }
+        return res;
+      }).catch(function () {
+        return caches.match(req);
       })
     );
     return;
