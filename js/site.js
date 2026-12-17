@@ -96,6 +96,12 @@
     });
     var note = document.querySelector('[data-stat-updated]');
     if (note && stats.updated) note.textContent = fmtDate(stats.updated);
+    // Any sentence quoting the paper count reads the same stats.total as the cards above.
+    if (map.total) {
+      Array.prototype.forEach.call(document.querySelectorAll('[data-paper-count]'), function (el) {
+        el.textContent = Number(map.total).toLocaleString();
+      });
+    }
   }
 
   function renderPapers(host, papers) {

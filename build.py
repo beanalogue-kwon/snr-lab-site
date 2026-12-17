@@ -49,6 +49,33 @@ def _asset_versions() -> dict:
     return out
 
 
+def _paper_count() -> int:
+    """Number of papers from the same data/papers.json the live counters read."""
+    path = ROOT / "data" / "papers.json"
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        print("warning: data/papers.json unreadable — paper count left at 0", file=sys.stderr)
+        return 0
+    total = (data.get("stats") or {}).get("total")
+    if isinstance(total, int) and total > 0:
+        return total
+    return len(data.get("papers") or [])
+
+
+def _fill_paper_count(obj, count: int):
+    """Replace the {paper_count} token in every content string."""
+    if isinstance(obj, str):
+        return obj.replace("{paper_count}", str(count))
+    if isinstance(obj, dict):
+        return {k: _fill_paper_count(v, count) for k, v in obj.items()}
+    if isinstance(obj, list):
+        return [_fill_paper_count(v, count) for v in obj]
+    if isinstance(obj, tuple):
+        return tuple(_fill_paper_count(v, count) for v in obj)
+    return obj
+
+
 def asset(page: str, n: int) -> str:
     """Site-relative URL of an archived Google Sites image."""
     name = _asset_map[page].get(n)
@@ -75,16 +102,19 @@ def build() -> None:
     env.globals["nav"] = content.NAV
     env.globals["build_year"] = datetime.now().year
     env.globals["v"] = _asset_versions()
+    paper_count = _paper_count()
+    env.globals["paper_count"] = paper_count
 
     pages = content.PAGES
 
     # --- one output directory per page, per language -----------------------
     for p in pages:
         for lang in ("en", "ko"):
+            pp = _fill_paper_count(p, paper_count)
             ctx = dict(
-                p=p,
+                p=pp,
                 lang=lang,
-                c=p[lang],
+                c=pp[lang],
                 t=content.UI[lang],
                 other_lang="ko" if lang == "en" else "en",
                 canonical=p["path"] if lang == "en" else "/ko" + p["path"],

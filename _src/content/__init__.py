@@ -4,7 +4,7 @@ from . import briefings, home, people, press, projects, site, story
 PAPERS = {
     "en": {
         "title": "Researches — S&R Lab",
-        "description": "Publications of S&R Lab: 237 peer-reviewed papers with search, filters and "
+        "description": "Publications of S&R Lab: {paper_count} peer-reviewed papers with search, filters and "
         "one-minute video summaries.",
         "heading": "Researches",
         "eyebrow": "Publications",
@@ -14,12 +14,12 @@ PAPERS = {
         "open_app": "Open the publications app",
         "recent_note": "The full database lives in the publications app — papers.beanalogue.com.",
         "cta_title": "Looking for one paper?",
-        "cta_text": "The app has all 237 records with abstracts, DOI links, index type and video "
-        "summaries.",
+        "cta_before": "The app has all ",
+        "cta_after": " records with abstracts, DOI links, index type and video summaries.",
     },
     "ko": {
         "title": "연구 — S&R Lab",
-        "description": "S&R Lab의 논문 237편. 검색·필터·1분 해설 영상까지.",
+        "description": "S&R Lab의 논문 {paper_count}편. 검색·필터·1분 해설 영상까지.",
         "heading": "연구",
         "eyebrow": "논문",
         "lede": "연구실의 모든 논문을 매일 갱신해 보여 드립니다. 검색하고, 색인과 역할로 걸러 보고, "
@@ -28,7 +28,8 @@ PAPERS = {
         "open_app": "논문 앱 열기",
         "recent_note": "전체 목록은 논문 앱(papers.beanalogue.com)에 있습니다.",
         "cta_title": "특정 논문을 찾고 계신가요?",
-        "cta_text": "앱에서 초록, DOI, 색인 구분, 해설 영상까지 237편 전체를 볼 수 있습니다.",
+        "cta_before": "앱에서 초록, DOI, 색인 구분, 해설 영상까지 ",
+        "cta_after": "편 전체를 볼 수 있습니다.",
     },
 }
 

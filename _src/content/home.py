@@ -3,7 +3,7 @@
 EN = {
     "title": "S&R Lab — Stress & Resilience Lab, Dong-eui University",
     "description": "Stress & Resilience Lab at Dong-eui University: Korean medicine, "
-    "neuropsychiatry and digital health — NurseMind, Hwa-free, and 237 publications.",
+    "neuropsychiatry and digital health — NurseMind, Hwa-free, and {paper_count} publications.",
     "hero_eyebrow": "Dong-eui University · College of Korean Medicine",
     "hero_title": "Stress & Resilience Lab",
     "hero_sub": "at Dong-eui University",
@@ -111,7 +111,7 @@ EN = {
 KO = {
     "title": "S&R Lab — 스트레스·회복탄력성 연구실, 동의대학교",
     "description": "동의대학교 스트레스·회복탄력성 연구실. 한의학·신경정신의학·디지털 헬스가 만나는 "
-    "연구, NurseMind·Hwa-free, 논문 237편.",
+    "연구, NurseMind·Hwa-free, 논문 {paper_count}편.",
     "hero_eyebrow": "동의대학교 한의과대학",
     "hero_title": "스트레스·회복탄력성 연구실",
     "hero_sub": "Stress & Resilience Lab, Dong-eui University",

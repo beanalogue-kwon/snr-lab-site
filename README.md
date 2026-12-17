@@ -17,7 +17,10 @@ images.
 
 ## Editing content
 
-Content lives in `_src/content/*.py` (English and Korean side by side).
+Content lives in `_src/content/*.py` (English and Korean side by side). Never type the
+paper count into content: write `{paper_count}` and `build.py` fills it from
+`data/papers.json` (`stats.total`) — the same number the live stats read — and
+`js/site.js` refreshes the visible sentence from that file on load.
 
 ```bash
 python3 build.py                     # rebuild all pages
