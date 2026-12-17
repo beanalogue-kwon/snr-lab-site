@@ -535,6 +535,7 @@ body.booted #boot{opacity:0;pointer-events:none}
 .brief-hit{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:600;color:var(--teal)}
 .brief-hit svg{width:13px;height:13px;transition:transform .18s ease}
 .brief-head[aria-expanded="true"] .brief-hit svg{transform:rotate(180deg)}
+.brief-head[aria-expanded="true"] .brief-excerpt{display:none}
 .brief-panel{padding:2px 0 22px;min-width:0}
 .brief-panel[hidden]{display:none}
 .brief-summary{font-size:15.5px;line-height:1.75;color:#33423f;overflow-wrap:anywhere;word-break:keep-all}

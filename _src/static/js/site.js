@@ -243,7 +243,8 @@
                 return '<li>' + esc(p) + '</li>';
               }).join('') + '</ul>' +
               '<div class="brief-foot">' +
-                '<span class="src">' + esc(board.getAttribute('data-source') || '') + ': ' + esc(it.source) + '</span>' +
+                '<span class="src">' + esc(board.getAttribute('data-source') || '') + ': ' + esc(it.source) +
+                  ' \u00b7 <time datetime="' + esc(it.date) + '">' + esc(dotDate(it.date)) + '</time></span>' +
                 (url ? '<a class="brief-link" href="' + esc(url) + '" target="_blank" rel="noopener">' +
                   esc(board.getAttribute('data-origin') || '') + ' \u2197</a>' : '') +
               '</div>' +
