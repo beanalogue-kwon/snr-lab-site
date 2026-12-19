@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-19",
  "generator": "bin/modu (KT 이음큐브 ieum / SKT 에이닷올 adot)",
- "count": 15,
+ "count": 23,
  "categories": [
   {
    "key": "mental",
@@ -20,6 +20,222 @@
   }
  ],
  "items": [
+  {
+   "id": "instinct-prescription-book-2026-12-19",
+   "date": "2026-12-19",
+   "cat": "mental",
+   "source": "세계일보",
+   "url": "https://www.segye.com/newsView/20261218512434",
+   "title": {
+    "ko": "내 몸의 특성을 알면 건강이 보인다…노의준의 ‘인생처방’",
+    "en": "'The Instinct Prescription': a Korean medicine doctor's guide to individualised herbal formulas"
+   },
+   "summary": {
+    "ko": "한의사 노의준 원장이 동의보감에 실린 4,000여 개 처방 가운데 360개를 골라 '인생처방'이라 이름 붙이고, 개인의 체질과 상태에 맞는 처방을 찾는 방법을 담은 건강서 '노의준의 인생처방'을 펴냈다. 체온·섭취와 배설·정신 상태(TEM)와 면역·해독·균형·안정(IDEA)을 종합해 64가지 유형으로 구분하며, 불안·우울·불면·공황장애 등 정신적 어려움을 겪은 환자 사례도 실었다. 책은 개별 환자의 치료 경험이 모든 환자에게 같은 효과를 보장하지는 않아 별도의 의학적 효능 검증이 필요하다고 덧붙였다.",
+    "en": "Korean medicine practitioner Noh Ui-jun has published 'Noh Ui-jun's Instinct Prescription', a health book that selects 360 of the some 4,000 formulas in Donguibogam and names them 'instinct prescriptions', showing how to find the formula that suits an individual's constitution and condition. It classifies people into 64 types by temperature, eating and excretion and mental state (TEM) together with immunity, detox, equilibrium and anxiety relief (IDEA), and includes patients who struggled with anxiety, depression, insomnia and panic disorder. The book notes that one patient's treatment experience does not guarantee the same effect for everyone and that medical efficacy needs separate verification."
+   },
+   "points": {
+    "ko": [
+     "한의사 노의준 원장이 동의보감 4,000여 처방 중 360개를 엄선해 '인생처방'으로 정리",
+     "체온·배설·정신(TEM)과 면역·해독·균형·안정(IDEA)으로 64가지 체질 유형 구분",
+     "불안·우울·불면·공황장애 환자 사례 수록, 개별 치료 경험의 보편성은 별도 검증 필요"
+    ],
+    "en": [
+     "Korean medicine practitioner Noh Ui-jun selects 360 of Donguibogam's 4,000 formulas as 'instinct prescriptions'",
+     "Sorts 64 body types by temperature, excretion and mental state (TEM) plus immunity, detox, equilibrium and anxiety relief (IDEA)",
+     "Includes anxiety, depression, insomnia and panic disorder cases; notes efficacy needs separate verification"
+    ]
+   }
+  },
+  {
+   "id": "uae-km-license-2026-12-18",
+   "date": "2026-12-18",
+   "cat": "policy",
+   "source": "뉴스1",
+   "url": "https://www.news1.kr/bio/welfare-medical/6390744",
+   "title": {
+    "ko": "UAE 의료제도에 진입한 한의약…첫 한의사 면허 나왔다",
+    "en": "Korean medicine enters the UAE health system with its first practitioner licence"
+   },
+   "summary": {
+    "ko": "한국한의약진흥원은 12월 17일 아랍에미리트(UAE)에서 한국 한의사 면허가 처음 발급됐다고 밝혔다. 보건복지부와 진흥원이 2023년 UAE 정부에 면허 신설을 제안했고, UAE는 2025년 3월 의료인 자격요건(PQR)에 '한국 한의사(Traditional Korean Medicine Practitioner)' 면허 기준을 신설했다. 진흥원은 현지 보건당국과 시술 범위 확대, 보험 적용 개선, 표준임상진료지침 개발 등을 논의하는 실무협의체를 구성할 방침이다.",
+    "en": "The National Institute for Korean Medicine Development said on 17 December that the first licence for a Korean medicine practitioner had been issued in the United Arab Emirates. The health ministry and the institute proposed the new licence to the UAE government in 2023, and in March 2025 the UAE added a 'Traditional Korean Medicine Practitioner' licence to its professional qualification requirements. The institute plans a working group with local health authorities on expanding the scope of practice, improving insurance coverage and developing standard clinical practice guidelines."
+   },
+   "points": {
+    "ko": [
+     "한국한의약진흥원, UAE에서 한국 한의사 면허 첫 발급(12월 17일 발표)",
+     "복지부·진흥원 2023년 면허 신설 제안, UAE는 2025년 3월 의료인 자격요건에 '한국 한의사' 기준 신설",
+     "시술 범위·보험 적용·표준임상진료지침 등 후속 과제 논의 위한 실무협의체 구성 예정"
+    ],
+    "en": [
+     "NIKOM announces first Korean medicine practitioner licence issued in the UAE (17 December)",
+     "Ministry and NIKOM proposed the licence in 2023; UAE added the 'Korean medicine practitioner' criterion in March 2025",
+     "Working group planned on scope of practice, insurance coverage and standard clinical guidelines"
+    ]
+   }
+  },
+  {
+   "id": "solitary-dementia-drama-2026-12-18",
+   "date": "2026-12-18",
+   "cat": "mental",
+   "source": "한겨레",
+   "url": "https://www.hani.co.kr/arti/society/rights/1292683.html",
+   "title": {
+    "ko": "“잊어도 살아집니다”…치매 100만명 시대, 혼자 사는 사람들의 이야기",
+    "en": "Living alone with dementia: Korea's million-patient era and a three-part short drama"
+   },
+   "summary": {
+    "ko": "보건복지부가 12월 17일 유튜브에 3부작 숏드라마 '잊어도 살아지는 날들'을 공개했다. 1인 가구 출판기획자가 60대에 경도인지장애 진단을 받고 지역 치매안심센터의 돌봄과 지인의 도움으로 일상을 이어가는 이야기로, 치매안심센터와 치매안심재산관리서비스 등 정부 사업도 보여준다. 복지부는 65세 이상 추정 치매 환자가 올해 100만 명을 넘어 2030년 121만 명, 2050년 226만 명에 이를 것으로 전망했다.",
+    "en": "The Ministry of Health and Welfare released a three-part short drama, 'Days We Live Even If We Forget', on YouTube on 17 December. It follows a publishing planner living alone who is diagnosed with mild cognitive impairment in her 60s and keeps up her daily life with help from a local dementia relief centre and friends, and it also shows government schemes such as dementia relief centres and the dementia-safe property management service. The ministry projects that people aged 65 and over with dementia will exceed one million this year, reaching 1.21 million by 2030 and 2.26 million by 2050."
+   },
+   "points": {
+    "ko": [
+     "복지부, 1인 가구 치매 소재 3부작 숏드라마 '잊어도 살아지는 날들'을 12월 17일 유튜브에 공개",
+     "경도인지장애부터 경증 치매까지의 진행 과정과 치매안심센터·치매안심재산관리서비스 등 정부 지원 사업 소개",
+     "65세 이상 추정 치매 환자 올해 100만 명 넘어 2030년 121만 명·2050년 226만 명 전망"
+    ],
+    "en": [
+     "Ministry releases three-part short drama 'Days We Live Even If We Forget' on YouTube on 17 December",
+     "Depicts progression from mild cognitive impairment to mild dementia and government services such as dementia relief centres",
+     "Estimated dementia patients aged 65+ exceed 1 million this year, projected at 1.21 million by 2030 and 2.26 million by 2050"
+    ]
+   }
+  },
+  {
+   "id": "mfds-clinical-trial-gmp-2026-12-18",
+   "date": "2026-12-18",
+   "cat": "policy",
+   "source": "식품의약품안전처",
+   "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50617",
+   "title": {
+    "ko": "[보도참고] 식약처, 임상시험용의약품 제조·품질관리기준(GMP) 국제조화 추진",
+    "en": "MFDS aligns clinical trial medicine GMP with international standards"
+   },
+   "summary": {
+    "ko": "식품의약품안전처가 임상시험용의약품 제조·품질관리기준(GMP)의 국제조화를 위해 「의약품 제조 및 품질관리에 관한 규정」을 12월 18일 개정 고시했다. 의약품실사상호협력기구(PIC/S)의 최신 임상시험용의약품 GMP 개정사항을 반영해 일탈 기록·조사 등 의약품품질시스템 세부기준을 명확히 하고, 개발 단계를 고려한 공정 밸리데이션과 참조검체 보관 요건을 합리화했다. 식약처는 이번 개정이 국내 임상시험용의약품의 품질 확보와 국제 경쟁력 강화에 도움이 될 것으로 기대했다.",
+    "en": "The Ministry of Food and Drug Safety revised its regulations on good manufacturing practice for medicinal products on 18 December to align clinical trial medicine GMP with international standards. Reflecting the latest PIC/S amendments, the revision clarifies detailed criteria such as recording and investigating deviations under the pharmaceutical quality system and rationalises process validation considering the development stage and the storage of reference samples. The ministry expects the revision to help secure the quality of domestic clinical trial medicines and strengthen international competitiveness."
+   },
+   "points": {
+    "ko": [
+     "식약처, 「의약품 제조 및 품질관리에 관한 규정」 12월 18일 개정 고시",
+     "PIC/S 최신 임상시험용의약품 GMP 반영 — 일탈 관리 등 세부기준 명확화, 개발단계 고려한 공정 밸리데이션",
+     "참조검체를 생산국 또는 양국 관리방안이 마련된 상대국에서 보관하도록 합리화"
+    ],
+    "en": [
+     "MFDS revises the regulation on good manufacturing practice for medicinal products on 18 December",
+     "Reflects latest PIC/S clinical trial GMP: clearer deviation management and development-stage process validation",
+     "Allows reference samples to be stored in the producing country or a partner country with agreed arrangements"
+    ]
+   }
+  },
+  {
+   "id": "jeonbuk-welfare-health-2026-12-18",
+   "date": "2026-12-18",
+   "cat": "policy",
+   "source": "이투데이",
+   "url": "https://www.etoday.co.kr/news/view/2662474",
+   "title": {
+    "ko": "국립의전원 설립 확정·노인일자리 역대 최대…전북도, 복지·보건 성과 발표",
+    "en": "Jeonbuk unveils welfare and health results: national medical school and record senior jobs"
+   },
+   "summary": {
+    "ko": "전북특별자치도가 12월 17일 '2026년 복지·보건분야 주요성과와 2027년 추진계획'을 발표했다. 국립의학전문대학원 남원 설립이 확정돼 내년도 국가 예산에 43억 원이 반영됐고, 한의약 육성지역계획은 3년 연속 최우수 기관에 선정됐다. 노인일자리는 역대 최대인 8만 9,633개를 확보했으며, 3월부터 14개 시군에서 의료·요양 통합돌봄을 시행해 어르신 7,471명에게 서비스를 연계했다.",
+    "en": "Jeonbuk Special Self-Governing Province announced its 2026 welfare and health results and 2027 plans on 17 December. A national graduate medical school was confirmed for Namwon with 4.3 billion won in next year's national budget, and the province was named the best institution for its Korean medicine development plan for a third straight year. It secured a record 89,633 senior jobs, and since March has linked 7,471 older adults to medical and long-term care through integrated care in 14 cities and counties."
+   },
+   "points": {
+    "ko": [
+     "전북도, 12월 17일 복지·보건분야 성과와 2027년 추진계획 발표",
+     "국립의전원 남원 설립 확정·내년 국가예산 43억 원 반영, 한의약 육성지역계획 3년 연속 최우수",
+     "노인일자리 역대 최대 8만 9,633개, 14개 시군 통합돌봄으로 어르신 7,471명 연계"
+    ],
+    "en": [
+     "Jeonbuk announces welfare and health results and 2027 plans on 17 December",
+     "National graduate medical school confirmed for Namwon with 4.3 billion won; Korean medicine plan ranked best for third year",
+     "Record 89,633 senior jobs; integrated care links 7,471 older adults across 14 cities and counties"
+    ]
+   }
+  },
+  {
+   "id": "galaxy-watch-sleep-apnea-2026-12-18",
+   "date": "2026-12-18",
+   "cat": "mental",
+   "source": "헤럴드경제",
+   "url": "https://biz.heraldcorp.com/article/10974132",
+   "title": {
+    "ko": "갤럭시 워치 건강 지킴이 되나?… ‘수면 무호흡 기능’, 병원 표준검사와 94% 일치",
+    "en": "Galaxy Watch sleep apnea detection matches hospital standard test 94% of the time"
+   },
+   "summary": {
+    "ko": "삼성전자가 미국 스탠퍼드 의과대학과 공동으로 진행한 갤럭시 워치 수면 무호흡 감지 기능 임상 연구에서 병원 표준 검사인 수면 다원 검사와 94% 일치하는 결과를 얻었다고 12월 18일 밝혔다. 2024년 12월부터 약 12개월간 152명을 대상으로 1,850시간 분량의 수면 데이터를 분석했으며, 중증도~중증 수면 무호흡증 확진 참가자의 94%에서 같은 이상 징후가 감지됐다. 이 기능은 84개국에서 지원되고 진단 이력이 없는 만 18세 이상이 대상이며, 전문 의료 진단과 상담을 대체하지 않는다.",
+    "en": "Samsung Electronics said on 18 December that a joint clinical study with Stanford University School of Medicine found its Galaxy Watch sleep apnea detection matched attended polysomnography, the hospital standard, 94% of the time. The study analysed 1,850 hours of sleep data from 152 participants over about 12 months from December 2024, detecting the same abnormal signs in 94% of participants confirmed with moderate-to-severe sleep apnea. The feature is available in 84 countries for adults 18 and over with no prior diagnosis and does not replace professional medical diagnosis or consultation."
+   },
+   "points": {
+    "ko": [
+     "삼성전자·스탠퍼드 의대 공동 연구, 갤럭시 워치 수면 무호흡 감지가 수면 다원 검사와 94% 일치",
+     "152명·1,850시간 수면 데이터 분석, 중증도~중증 확진 참가자 94%에서 이상 징후 감지",
+     "84개국 지원·만 18세 이상 대상, 전문 의료 진단과 상담을 대체하지 않아"
+    ],
+    "en": [
+     "Samsung-Stanford study: Galaxy Watch sleep apnea detection matches polysomnography 94% of the time",
+     "1,850 hours of sleep data from 152 participants; signs detected in 94% of confirmed moderate-to-severe cases",
+     "Available in 84 countries for adults 18+; does not replace professional diagnosis or consultation"
+    ]
+   }
+  },
+  {
+   "id": "daegu-digital-health-2026-12-18",
+   "date": "2026-12-18",
+   "cat": "digital",
+   "source": "서울경제",
+   "url": "https://www.sedaily.com/article/20128349",
+   "title": {
+    "ko": "[2026 지역경제리더]FDA 허가·CES 혁신상까지…디지털헬스 선도도시 도약 이끈다",
+    "en": "From FDA clearance to a CES award: Daegu's push to lead in digital health"
+   },
+   "summary": {
+    "ko": "대구디지털혁신진흥원(DIP)이 과기정통부와 대구시 지원으로 2024년부터 3년간 총 300억 원 규모로 추진한 'AI 기반 뇌발달질환 디지털의료기기 실증지원사업' 성과를 소개했다. 엘브이아이에스코리아의 뇌파 분석 솔루션 '뉴로매치'가 미국 FDA 510(k) 심사를 통과하고 에디슨 어워즈 은상을 받았으며, 인더텍의 시선추적 기반 인지훈련 '아이어스 포커스'는 CES 2026 디지털헬스 부문 혁신상을 수상했다. 원소프트다임은 동국제강 포항공장 근로자 62명을 대상으로 웨어러블 수면 모니터링을 실증해 평균 수면시간이 5시간 28분에서 6시간 2분으로 늘고 만족도 87.72점을 기록했다.",
+    "en": "The Daegu Digital Innovation Promotion Agency (DIP) presented results from a three-year, 30 billion won programme funded by the science ministry and Daegu city since 2024 to test AI-based digital medical devices for brain development disorders. An EEG analysis solution named NeuroMatch cleared the US FDA's 510(k) review and won a silver Edison Award, while a gaze-tracking cognitive training tool, Eyeus Focus, won a CES 2026 digital health innovation award. One participating company piloted wearable sleep monitoring with 62 workers at Dongkuk Steel's Pohang plant, raising average sleep from 5 hours 28 minutes to 6 hours 2 minutes with a satisfaction score of 87.72 out of 100."
+   },
+   "points": {
+    "ko": [
+     "대구 DIP, 과기정통부·대구시 지원으로 2024년부터 3년간 300억 원 규모 뇌발달질환 디지털의료기기 실증사업 추진",
+     "뉴로매치 FDA 510(k) 통과·에디슨 어워즈 은상, 아이어스 포커스 CES 2026 디지털헬스 혁신상",
+     "동국제강 포항공장 근로자 62명 웨어러블 수면 모니터링 실증, 평균 수면시간 34분 늘고 만족도 87.72점"
+    ],
+    "en": [
+     "Daegu DIP ran a three-year, 30 billion won AI digital medical device pilot for brain development disorders from 2024",
+     "NeuroMatch cleared FDA 510(k) and won a silver Edison Award; Eyeus Focus won a CES 2026 digital health innovation award",
+     "Wearable sleep monitoring for 62 Dongkuk Steel workers added 34 minutes of average sleep, satisfaction 87.72"
+    ]
+   }
+  },
+  {
+   "id": "angel-suit-h10-donation-2026-12-18",
+   "date": "2026-12-18",
+   "cat": "digital",
+   "source": "서울경제",
+   "url": "https://www.sedaily.com/article/20128396",
+   "title": {
+    "ko": "하나은행 충청하나그룹, 엔젤슈트 기탁…장애인 보행훈련과 일상 복귀 지원",
+    "en": "Hana Bank's Chungcheong group donates Angel Suit H10 for gait rehabilitation"
+   },
+   "summary": {
+    "ko": "하나은행 충청하나그룹이 12월 18일 대전시와 행복한우리복지관에 약 3,300만 원 상당의 웨어러블 보행재활로봇 '엔젤슈트 H10' 1대를 기탁했다. 이 로봇은 행복한우리복지관에서 장애인의 보행훈련과 일상 복귀를 위한 재활에 활용된다. 허태정 대전시장은 장애인이 다시 걷고 일상으로 복귀하는 데 힘이 되도록 재활과 돌봄서비스를 강화하겠다고 밝혔다.",
+    "en": "Hana Bank's Chungcheong group donated one Angel Suit H10 wearable gait rehabilitation robot, worth about 33 million won, to Daejeon city and the Happy Woori Welfare Centre on 18 December. The robot will be used at the centre for gait training and rehabilitation to help people with disabilities return to daily life. Mayor Heo Tae-jeong said the city would strengthen rehabilitation and care services so the robot helps residents walk again and return to their routines."
+   },
+   "points": {
+    "ko": [
+     "하나은행 충청하나그룹, 12월 18일 대전시·행복한우리복지관에 웨어러블 보행재활로봇 기탁",
+     "약 3,300만 원 상당 '엔젤슈트 H10' 1대, 장애인 보행훈련과 일상 복귀 재활에 활용",
+     "대전시, 재활과 돌봄서비스 강화 계획 밝혀"
+    ],
+    "en": [
+     "Hana Bank's Chungcheong group donates a wearable gait rehabilitation robot to Daejeon and Happy Woori Welfare Centre on 18 December",
+     "One Angel Suit H10 worth about 33 million won for gait training and return to daily life",
+     "Daejeon says it will strengthen rehabilitation and care services"
+    ]
+   }
+  },
   {
    "id": "withees-maninblock-care-robot-2026-12-17",
    "date": "2026-12-17",
