@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "generator": "bin/modu (KT 이음큐브 ieum / SKT 에이닷올 adot)",
- "count": 23,
+ "count": 25,
  "categories": [
   {
    "key": "mental",
@@ -44,6 +44,33 @@
      "Korean medicine practitioner Noh Ui-jun selects 360 of Donguibogam's 4,000 formulas as 'instinct prescriptions'",
      "Sorts 64 body types by temperature, excretion and mental state (TEM) plus immunity, detox, equilibrium and anxiety relief (IDEA)",
      "Includes anxiety, depression, insomnia and panic disorder cases; notes efficacy needs separate verification"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-19-sisamagazine-digital-healthcare-bill",
+   "date": "2026-12-19",
+   "cat": "policy",
+   "source": "시사매거진",
+   "url": "https://www.sisamagazine.co.kr/article/1000000001758",
+   "title": {
+    "ko": "내 진료 정보 전송 요구권 담은 디지털 헬스케어법안 발의…가명처리엔 기준과 심의",
+    "en": "Digital Healthcare Bill introduced with health data portability right and pseudonymization safeguards"
+   },
+   "summary": {
+    "ko": "안도걸 의원 등 12명이 12월 18일 보건의료정보 전송요구권과 특화 규제샌드박스를 담은 디지털 헬스케어법안(의안번호 2224109)을 제22대 국회에 발의했다. 가명처리 의료정보의 허용 범위·보관기간·제3자 제공 기준과 기관 심의위원회 심의 절차를 함께 규정하고, 전자의무기록시스템 표준화·인증 및 한국보건의료정보원 설립 근거도 포함했다.",
+    "en": "Rep. An Do-geol and 11 lawmakers introduced the Digital Healthcare Bill (Bill No. 2224109) on Dec 18, 2026, establishing the right to request transmission of personal health data and a dedicated regulatory sandbox. It also sets rules and institutional review requirements for pseudonymized health data, plus EMR standardization, certification, and a legal basis for the Korea Health Information Service."
+   },
+   "points": {
+    "ko": [
+     "안도걸 의원 등 12명, 2026-12-18 의안번호 2224109 제22대 국회 발의",
+     "본인 보건의료정보 전송요구권(제15~17조)과 디지털 헬스케어 특화 규제샌드박스(제18~25조) 신설",
+     "가명처리 범위·보관기간·제3자 제공 기준 및 기관 심의위원회 심의(제11~14조), EMR 표준화·인증(제26~27조)"
+    ],
+    "en": [
+     "Bill No. 2224109 introduced to the 22nd National Assembly on Dec 18, 2026 by 12 lawmakers",
+     "Introduces personal health data portability (Arts. 15–17) and a dedicated regulatory sandbox (Arts. 18–25)",
+     "Sets pseudonymization limits, retention, third-party sharing, and institutional review (Arts. 11–14) plus EMR standardization (Arts. 26–27)"
     ]
    }
   },
@@ -233,6 +260,33 @@
      "Hana Bank's Chungcheong group donates a wearable gait rehabilitation robot to Daejeon and Happy Woori Welfare Centre on 18 December",
      "One Angel Suit H10 worth about 33 million won for gait training and return to daily life",
      "Daejeon says it will strengthen rehabilitation and care services"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-18-etnews-hunesion-medical-ai-security",
+   "date": "2026-12-18",
+   "cat": "digital",
+   "source": "전자신문",
+   "url": "https://www.etnews.com/20261218000178",
+   "title": {
+    "ko": "휴네시온, AI 기반 의료 네트워크 위협탐지 플랫폼 개발…분당·강남차병원 실증",
+    "en": "Hunesion develops AI medical network threat detection platform piloted at CHA hospitals"
+   },
+   "summary": {
+    "ko": "휴네시온이 차의과학대·미소정보기술과 공동 개발한 AI 기반 의료 네트워크 위협탐지 플랫폼을 분당차병원·강남차병원에서 실증했다. 정형 데이터 특화 파운데이션 모델 'TabICL'로 의료기기·정보시스템 간 데이터 교환 접점의 보안 위협을 포착하고, 생성형 AI로 대응 방안을 안내하며 중소 의료기관 확대를 추진한다.",
+    "en": "Hunesion piloted an AI medical network threat detection platform co-developed with CHA University and Miso Info Tech at Bundang and Gangnam CHA hospitals. Using the tabular foundation model 'TabICL' to spot threats at medical device-system interfaces and generative AI for response guidance, the team plans expansion to small and mid-sized hospitals."
+   },
+   "points": {
+    "ko": [
+     "과기정통부·IITP 8년 'AIM' 연구과제 성과로 분당차병원·강남차병원 실증 완료",
+     "정형 데이터 특화 AI 모델 'TabICL'로 사전 규칙 의존도 축소, 생성형 AI 대응 가이드 제공",
+     "정보보호 구독 서비스 '시큐어365'와 연계해 중소 의료기관 보급 확대 추진"
+    ],
+    "en": [
+     "Piloted at Bundang and Gangnam CHA hospitals under an 8-year MSIT/IITP 'AIM' R&D grant",
+     "Uses tabular AI foundation model 'TabICL' and generative AI guidance to reduce static-rule reliance",
+     "Plans rollout to small and mid-sized hospitals via subscription security service 'Secure365'"
     ]
    }
   },
