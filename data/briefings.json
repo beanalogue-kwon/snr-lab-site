@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "generator": "bin/modu (KT 이음큐브 ieum / SKT 에이닷올 adot)",
- "count": 25,
+ "count": 33,
  "categories": [
   {
    "key": "mental",
@@ -20,6 +20,141 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-21-segye-telemedicine-first-visit-exception",
+   "date": "2026-12-21",
+   "cat": "policy",
+   "source": "세계일보",
+   "url": "https://www.segye.com/newsView/20261220508405",
+   "title": {
+    "ko": "초진 예외 처방 확대… 의료계 “환자 안전 무시”",
+    "en": "First-visit telemedicine prescribing widened; doctors say patient safety ignored"
+   },
+   "summary": {
+    "ko": "12월 24일부터 비대면진료가 정식 의료제도로 시행되는 가운데, 보건복지부가 중소벤처기업부·원격의료산업협의회 의견을 받아 초진 예외 처방을 당초 ‘환자별 평생 1회 30일 이내’에서 ‘연 1회’로 확대하고 의료인별 월평균 500건(한의사·치과의사 130건) 처방 상한 조항을 삭제했다. 의료기관별 비대면진료 비율도 ‘월 30% 이내’에서 ‘반기 30% 이내’로 유연화됐다. 대한의사협회는 환자 안전이 산업 논리에 밀렸다며 반발했고, 공공 전산시스템은 2028년에나 구축될 예정이어서 초기 혼란이 우려된다.",
+    "en": "With telemedicine becoming a formal medical service on Dec 24, the Ministry of Health and Welfare—reflecting input from the Ministry of SMEs and Startups and the remote healthcare industry council—widened the first-visit exception from 'once per patient for life, up to 30 days' to 'once a year', and deleted the monthly per-clinician prescription cap (500 cases; 130 for Korean medicine and dental doctors). The per-institution telemedicine ratio limit was eased from 30% monthly to 30% per half-year. The Korean Medical Association protests that patient safety gave way to industry interests, and a public verification system will not be built until 2028."
+   },
+   "points": {
+    "ko": [
+     "비대면진료 12/24 정식 시행…초진 예외 처방 ‘평생 1회 30일’→‘연 1회’로 확대",
+     "의료인별 월 500건(한의사·치과의사 130건) 상한 삭제, 기관별 비율 ‘월 30%’→‘반기 30%’ 완화",
+     "의협 “환자 안전이 산업 논리에 밀렸다” 반발…공공 전산시스템 2028년 예정, 6개월 계도기간"
+    ],
+    "en": [
+     "Telemedicine becomes formal on Dec 24; first-visit exception widened from once per lifetime (30 days) to once a year",
+     "Per-clinician monthly cap (500; 130 for Korean medicine and dental doctors) removed; institution ratio eased to 30% per half-year",
+     "KMA says patient safety was sacrificed to industry; public system not until 2028, with a 6-month grace period"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-21-news1-gangwon-tertiary-hospital-bed-cuts",
+   "date": "2026-12-21",
+   "cat": "policy",
+   "source": "뉴스1",
+   "url": "https://www.news1.kr/local/kangwon/6392885",
+   "title": {
+    "ko": "강원 동해안 상급종합병원 '0곳' 위기…\"지역의료 살린다더니\" 우려 빗발",
+    "en": "Gangwon's east coast faces zero tertiary general hospitals as bed-cut plan draws outcry"
+   },
+   "summary": {
+    "ko": "보건복지부가 12월 14일 제6기 상급종합병원(2027~2029년) 지정평가 기준인 강원권 소요병상 수를 1,530병상에서 1,362병상으로 168병상(약 11%) 줄이는 고시 개정안을 행정예고했다. 전국 평균(4.7%)의 두 배가 넘는 감축률로, 강릉아산병원이 지정에서 탈락하면 강원 동해안에 상급종합병원이 한 곳도 남지 않게 된다. 강원도의회·강릉시의회·보건의료노조 등은 감축안 철회를 촉구하며 응급의료 취약 지역의 의료 안전망이 흔들린다고 우려했다.",
+    "en": "The Ministry of Health and Welfare pre-announced on Dec 14 an amendment cutting the Gangwon region's required beds for the 6th tertiary general hospital designation cycle (2027–2029) from 1,530 to 1,362—a 11% (168-bed) reduction, more than double the 4.7% national average. If Gangneung Asan Hospital loses its designation, the east coast will have no tertiary general hospital at all. The Gangwon provincial and Gangneung city councils and the Korean Health and Medical Workers' Union are demanding the cut be withdrawn, warning the emergency-care safety net is at risk."
+   },
+   "points": {
+    "ko": [
+     "복지부 12/14 행정예고: 제6기 상급종합병원 지정평가 강원권 소요병상 1,530→1,362병상(11%·168병상 감축)",
+     "전국 평균 4.7%의 2배가 넘는 최대 감축률…강릉아산병원 탈락 시 동해안 상급종합병원 0곳",
+     "강원도의회·강릉시의회·보건의료노조, 감축안 철회 촉구…영동권 9개 시·군 중 8곳이 응급의료취약지"
+    ],
+    "en": [
+     "MOHW pre-announced Dec 14 a cut in Gangwon's required tertiary hospital beds for 2027–2029 from 1,530 to 1,362 (11%, 168 beds)",
+     "Largest reduction—over double the 4.7% national average; if Gangneung Asan Hospital drops out, the east coast has none",
+     "Councils and health workers' union demand withdrawal; 8 of 9 east-coast districts are emergency-care deserts"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-20-seoul-mental-health-crisis-response",
+   "date": "2026-12-20",
+   "cat": "mental",
+   "source": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/health-medical/2026/12/20/20261220500043",
+   "title": {
+    "ko": "“치료받을 환자 방치하는 시스템 바꿔야”…정신건강 위기 대응, 국가 책임 강화 시급",
+    "en": "Mental health crisis response needs national responsibility—calls to overhaul system leaving patients untreated"
+   },
+   "summary": {
+    "ko": "대한신경정신의학회가 12월 18일 기자간담회를 열고 정신건강 위기 대응을 국가 책임으로 재정비하고 정신건강복지법을 개정해야 한다고 촉구했다. 회원 의사 229명 설문에서 전체 진료 경력 중 폭언 경험 98.7%, 신체적 폭행 경험 73.8%로 진료 안전이 위협받고 있었고, 83.2%는 폭력 경험 이후 방어적으로 진료한다고 답했다. 학회는 비자의입원 요건·보호의무자 제도 개선과 사법입원 도입, 경찰 참여 공적 이송체계와 지역사회 사후관리 강화를 제안했다.",
+    "en": "The Korean Neuropsychiatric Association held a press conference on Dec 18, calling for a national overhaul of mental health crisis response and revision of the Mental Health Welfare Act. In a survey of 229 member doctors, 98.7% had experienced verbal abuse and 73.8% physical assault over their careers, and 83.2% said they now practice defensively. The association proposed revising involuntary admission criteria and the guardian-consent system, introducing judicial admission, and building police-involved public patient transport and community follow-up."
+   },
+   "points": {
+    "ko": [
+     "대한신경정신의학회 12/18 기자간담회…정신건강복지법 개정·국가 위기 대응체계 구축 촉구",
+     "회원 229명 설문: 평생 폭언 경험 98.7%·신체 폭행 73.8%, 최근 1년 폭언 88.2%·폭행 20.5%",
+     "비자의입원 요건·보호의무자 2명 동의 개편, 사법입원 도입, 경찰 참여 공적 이송체계 제안"
+    ],
+    "en": [
+     "Korean Neuropsychiatric Association held a Dec 18 briefing urging revision of the Mental Health Welfare Act and a national crisis-response system",
+     "Survey of 229 members: 98.7% experienced verbal abuse and 73.8% physical assault; past-year 88.2% and 20.5%",
+     "Proposes revising involuntary admission criteria and two-guardian consent rule, introducing judicial admission and police-involved public transport"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-20-etnews-digital-therapeutics-patents",
+   "date": "2026-12-20",
+   "cat": "digital",
+   "source": "전자신문",
+   "url": "https://www.etnews.com/20261218000195",
+   "title": {
+    "ko": "지식재산처, 불면증 앱·VR 재활 'K-디지털치료제' 특허로 세계시장 정조준",
+    "en": "KIPO targets global digital therapeutics market with insomnia app, VR rehab patents"
+   },
+   "summary": {
+    "ko": "지식재산처가 IP5(한·미·중·유럽·일본) 디지털치료제 특허출원을 분석한 결과, 2015~2024년 10년간 총 831건 중 한국은 209건(25.2%)으로 미국(321건)에 이어 2위였고 2023년(47건)·2024년(52건) 2년 연속 연간 출원 1위를 기록했다. 에스알파테라퓨틱스가 43건으로 세계 최다 출원 기업에 올랐고 상위 10개 기업 중 한국 기업이 4곳이며, 한국 출원의 58.9%가 다국가 출원이었다. 지식재산처는 디지털헬스케어 특허심사 가이드를 보완하고 중소기업의 해외 권리화를 지원하겠다고 밝혔다.",
+    "en": "KIPO's analysis of IP5 (Korea, US, China, Europe, Japan) digital therapeutics filings from 2015 to 2024—831 in total—shows Korea ranked second with 209 filings (25.2%) behind the US (321), and led annual filings for two straight years in 2023 (47) and 2024 (52). Alpha Therapeutics topped the company ranking with 43 filings, four of the top 10 filers were Korean, and 58.9% of Korean filings were multi-jurisdiction. KIPO said it will update digital healthcare patent examination guidance and support overseas IP rights for SMEs."
+   },
+   "points": {
+    "ko": [
+     "지식재산처 IP5 분석: 2015~2024년 디지털치료제 특허 831건, 한국 209건(25.2%)으로 미국(321건)에 이어 2위",
+     "2023년 47건·2024년 52건으로 2년 연속 연간 1위…에스알파테라퓨틱스 43건으로 세계 최다 출원",
+     "한국 출원 중 다국가 출원 비중 58.9%(IP5 평균 46.6%)…특허심사 가이드 보완·해외 권리화 지원"
+    ],
+    "en": [
+     "KIPO IP5 analysis: 831 digital therapeutics filings in 2015–2024; Korea 209 (25.2%), second to the US (321)",
+     "Korea led annual filings for two years running (47 in 2023, 52 in 2024); Alpha Therapeutics ranked first with 43",
+     "58.9% of Korean filings were multi-jurisdiction (IP5 average 46.6%); KIPO to update guidance and back overseas IP"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-20-etnews-daegu-ax-innovation-head",
+   "date": "2026-12-20",
+   "cat": "digital",
+   "source": "전자신문",
+   "url": "https://www.etnews.com/20261220000091",
+   "title": {
+    "ko": "4207억 '대구 AX 혁신사업' 초대 단장에 박철순 전 KAIT 사무국장",
+    "en": "Park Chul-soon, ex-KAIT secretary-general, named first head of Daegu's 420.7bn-won AX innovation project"
+   },
+   "summary": {
+    "ko": "대구디지털혁신진흥원(DIP) 부설 지역거점AX혁신기술개발사업단이 초대 단장으로 박철순 전 한국정보통신진흥협회(KAIT) 사무국장을 12월 21일 자로 임용했다. 이 사업은 과기정통부·산업통상부·보건복지부와 대구시가 함께 올해부터 2030년까지 5년간 총 4,207억원을 투입해 로봇 11개·바이오헬스케어 10개 등 21개 핵심 과제에 AI를 접목하는 국가 R&D 프로젝트다. 박 단장은 취임 100일 안에 과제관리시스템을 정비하고 대구시·대학병원·기업이 참여하는 '대구 AX 협의체'를 출범시킬 계획이다.",
+    "en": "The Regional AX Innovation Technology Development Institute under the Daegu Digital Innovation Promotion Agency (DIP) appointed Park Chul-soon, former secretary-general of the Korea Association of ICT Promotion (KAIT), as its first director effective Dec 21. The project pools the Ministry of Science and ICT, Ministry of Trade, Industry and Energy, Ministry of Health and Welfare and Daegu City to invest 420.7 billion won over five years (2026–2030) in 21 AI-convergence tasks—11 in robotics and 10 in bio-healthcare. Park plans to set up a project management system and launch a 'Daegu AX consultative body' of the city, university hospitals and companies within 100 days."
+   },
+   "points": {
+    "ko": [
+     "DIP 부설 지역거점AX혁신기술개발사업단 초대 단장에 박철순 전 KAIT 사무국장, 12/21 자 임용",
+     "과기정통부·산업통상부·보건복지부·대구시 공동, 올해~2030년 5년간 4,207억원 투입",
+     "로봇 11개·바이오헬스케어 10개 등 21개 핵심 과제…취임 100일 내 '대구 AX 협의체' 출범"
+    ],
+    "en": [
+     "Park Chul-soon, former KAIT secretary-general, appointed first head of DIP's regional AX innovation R&D institute effective Dec 21",
+     "Joint project of MSIT, MOTIE, MOHW and Daegu City with 420.7 billion won over five years (2026–2030)",
+     "21 core tasks—11 in robotics, 10 in bio-healthcare; plans a 'Daegu AX council' within 100 days"
+    ]
+   }
+  },
   {
    "id": "instinct-prescription-book-2026-12-19",
    "date": "2026-12-19",
@@ -71,6 +206,87 @@
      "Bill No. 2224109 introduced to the 22nd National Assembly on Dec 18, 2026 by 12 lawmakers",
      "Introduces personal health data portability (Arts. 15–17) and a dedicated regulatory sandbox (Arts. 18–25)",
      "Sets pseudonymization limits, retention, third-party sharing, and institutional review (Arts. 11–14) plus EMR standardization (Arts. 26–27)"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-19-seoul-dementia-acute-kidney-injury",
+   "date": "2026-12-19",
+   "cat": "mental",
+   "source": "서울신문",
+   "url": "https://www.seoul.co.kr/news/life/health-news/2026/12/17/20261217500292",
+   "title": {
+    "ko": "인지기능만 챙기다 콩팥 놓친다…치매 환자가 꼭 경계할 급성 질환 [헬스픽]",
+    "en": "Watching cognition, missing the kidneys: the acute condition dementia patients must guard against"
+   },
+   "summary": {
+    "ko": "스웨덴 카롤린스카연구소 연구팀이 스웨덴 의료등록자료 84만 6,610명(치매 진단자 21만 9,278명·대조군 62만 7,332명)을 분석한 결과, 치매 진단 약 3년 전부터 급성 신손상 위험이 9% 높아지기 시작해 진단 직후 2주에 약 2배로 정점을 찍었고 이후에도 장기간 높게 유지됐다. 혈관성 치매·루이소체 치매·파킨슨병 치매에서 두드러졌으며, 연구진은 치매 관리에서 인지기능뿐 아니라 신장 기능과 복용 약물·탈수 점검을 함께 강조했다. 관찰연구로 인과관계는 단정할 수 없으며 국제학술지 ‘노화와 노인의학’에 게재됐다.",
+    "en": "A Karolinska Institutet study analyzing 846,610 Swedish health records (219,278 dementia patients and 627,332 controls) found acute kidney injury risk was 9% higher from about three years before dementia diagnosis, peaked at roughly twofold in the first two weeks after diagnosis, and stayed elevated long term. The link was most pronounced in vascular, Lewy body and Parkinson's dementia; the authors urge checking kidney function, medications and dehydration alongside cognition. As an observational study it cannot establish causation; published in an international journal on aging and geriatrics."
+   },
+   "points": {
+    "ko": [
+     "카롤린스카연구소, 스웨덴 의료기록 84만 6,610명 분석(치매 21만 9,278명 대 비치매 62만 7,332명)",
+     "진단 약 3년 전부터 급성 신손상 위험 9%↑, 진단 직후 2주에 약 2배로 정점…이후에도 장기간 높은 수준",
+     "혈관성·루이소체·파킨슨병 치매에서 두드러져…관찰연구로 인과 단정 못 해, ‘노화와 노인의학’ 게재"
+    ],
+    "en": [
+     "Karolinska Institutet analyzed 846,610 Swedish health records (219,278 dementia cases vs 627,332 controls)",
+     "Acute kidney injury risk rose 9% from ~3 years pre-diagnosis and peaked at ~2× in the two weeks after diagnosis, remaining elevated",
+     "Strongest in vascular, Lewy body and Parkinson's dementia; observational study, published in an international aging/geriatrics journal"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-19-segye-inositol-infertility-false-ads",
+   "date": "2026-12-19",
+   "cat": "policy",
+   "source": "세계일보",
+   "url": "https://www.segye.com/newsView/20261218511151",
+   "title": {
+    "ko": "‘이노시톨’ 난임에 효과 없는데…오은영 박사 광고로 80억 매출 올린 업체 적발",
+    "en": "Inositol has no proven infertility benefit: firm got 8.6bn won in sales via celebrity-doctor ads"
+   },
+   "summary": {
+    "ko": "식품의약품안전처가 12월 18일 일반식품을 난임·불임 개선이나 난소 질환에 효과가 있는 것처럼 부당 광고한 업체 38개소를 적발했다. 적발 제품은 38만 6,000개·판매액 약 167억원 규모로, 의사 출신 유명 방송인을 광고 모델로 내세워 미오이노시톨을 광고한 한 업체는 한 제품으로 약 86억원의 매출을 올렸다. 식약처는 지방정부에 행정처분을 요청하고 경찰에 고발했으며, 전문가는 이노시톨의 난임 개선 효능이 입증된 바 없는 단순 식품첨가물이라고 밝혔다.",
+    "en": "The Ministry of Food and Drug Safety said Dec 18 it caught 38 businesses falsely advertising ordinary foods as improving infertility or ovarian conditions, with 386,000 products and about 16.7 billion won in sales. One firm that featured a celebrity doctor in its ads made about 8.6 billion won from a single myo-inositol product. MFDS requested administrative penalties from local governments and filed police complaints; experts said inositol is a simple food additive with no proven infertility benefit."
+   },
+   "points": {
+    "ko": [
+     "식약처 12/18, 일반식품을 난임·불임·난소질환에 효과 있는 것처럼 광고한 38개소 적발",
+     "제품 38만 6,000개·판매액 약 167억원…유명 방송인 광고 업체는 한 제품으로 약 86억원 매출",
+     "행정처분 요청·경찰 고발…“미오이노시톨은 단순 식품첨가물, 난임 효능 입증 안 돼”"
+    ],
+    "en": [
+     "MFDS said Dec 18 it caught 38 businesses advertising ordinary foods as treating infertility or ovarian conditions",
+     "386,000 products, about 16.7 billion won in sales; one firm with a celebrity-doctor ad made about 8.6 billion won on one product",
+     "Referred for administrative penalties and police complaints; experts say myo-inositol is a food additive with no proven infertility benefit"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-19-fnnews-boncho-yeodam-chiljeong-hwabyeong",
+   "date": "2026-12-19",
+   "cat": "mental",
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612141041520711",
+   "title": {
+    "ko": "[한동하의 본초여담] 뜨거운 죽을 먹어도 얼음처럼 차가웠다",
+    "en": "[Han Dong-ha's Herbal Notes] She felt even hot porridge cold as ice"
+   },
+   "summary": {
+    "ko": "한동하 한의사가 고전 한의서 기록을 바탕으로 칠정(七情) 울결로 인한 화병 사례를 소개하는 ‘본초여담’ 칼럼이다. 첩을 들인 뒤 분노와 원망을 품은 부인이 땀을 흘리고 뜨거운 죽도 얼음처럼 차갑게 느끼는 증상을 보였으나 보중익기탕·삼기탕으로는 차도가 없었고, 현맥(弦脈)을 통해 간기 울결을 짚어낸 의원이 분심기음(分心氣飮)을 처방해 완치했다는 이야기다. 필자는 분심기음이 요즘에도 화병에 많이 처방된다고 밝히며, 심리적 스트레스가 자율신경계에 영향을 미쳐 발한·체온감각 변화·소화장애를 유발한다는 현대의학 설명도 덧붙였다.",
+    "en": "In this column, Korean medicine doctor Han Dong-ha recounts a classical case of hwabyeong (anger-induced illness) caused by stagnated seven emotions. A woman who bore anger and resentment after her husband took a concubine sweated heavily and felt hot porridge as cold as ice; tonifying formulas failed, but a physician who detected a wiry (hyun) pulse diagnosed liver-qi stagnation and cured her with Bunsimgi-eum. The author notes the formula is still widely prescribed for hwabyeong and adds the modern view that psychological stress disturbs the autonomic nervous system, causing sweating, altered temperature sensation and digestive trouble."
+   },
+   "points": {
+    "ko": [
+     "한동하 한의사 ‘본초여담’ 칼럼, 고전 치험례의 칠정 울결 화병 사례 소개",
+     "땀·냉감(뜨거운 죽도 차갑게 느낌)이 보중익기탕·삼기탕으로 낫지 않았으나, 현맥으로 간기 울결을 진단해 분심기음으로 완치",
+     "“분심기음은 요즘에도 화병에 많이 처방”…스트레스가 자율신경계 영향을 미쳐 발한·체온감각·소화장애 유발"
+    ],
+    "en": [
+     "Column by Korean medicine doctor Han Dong-ha reviewing a classical case of seven-emotion stagnation (hwabyeong)",
+     "Sweating and cold sensations failed tonifying formulas; a wiry pulse pointed to liver-qi stagnation, and Bunsimgi-eum relieved all symptoms",
+     "Notes Bunsimgi-eum is still commonly used for hwabyeong; modern medicine also links stress to autonomic symptoms"
     ]
    }
   },
