@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-22",
  "generator": "bin/modu (KT 이음큐브 ieum / SKT 에이닷올 adot)",
- "count": 42,
+ "count": 43,
  "categories": [
   {
    "key": "mental",
@@ -185,7 +185,7 @@
   {
    "id": "2026-12-21-munhwa-dongjak-home-visit-korean-medicine",
    "date": "2026-12-21",
-   "cat": "mental",
+   "cat": "policy",
    "source": "문화일보",
    "url": "https://www.munhwa.com/article/11640228",
    "title": {
@@ -260,6 +260,33 @@
      "Pilot brings caregiving costs under national insurance at 335 nursing hospitals from H1 next year, starting with highest/high medical-acuity tiers",
      "Over 60–70% of dementia inpatients fall in middle/low tiers, leaving patients with the heaviest care burden in a blind spot",
      "20–30% coinsurance means 360,000–790,000 won a month vs 600,000–900,000 won shared care locally; hospital association seeks 20% or lower"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-21-donga-inflammation-alzheimer-egcg",
+   "date": "2026-12-21",
+   "cat": "mental",
+   "source": "동아일보",
+   "url": "https://www.donga.com/news/Health/article/all/20261221/135238432/2",
+   "title": {
+    "ko": "몸속 염증, 알츠하이머병 진행 가속…녹차 속 ‘이 성분’이 억제? [노화설계]",
+    "en": "Body inflammation speeds Alzheimer's; a green tea compound may curb it"
+   },
+   "summary": {
+    "ko": "호주 퀸즐랜드대 연구진이 국제학술지 '신경염증 저널(Journal of Neuroinflammation)'에 발표한 연구에서, 체내 염증과 관련된 단백질 단편 SAA27이 알츠하이머병의 특징인 아밀로이드 베타의 응집·축적을 촉진할 수 있는 것으로 나타났다. 알츠하이머 환자 뇌 조직에서 플라크 내부·주변의 SAA 존재가 질병 단계 전반에 걸쳐 확인됐고, 실험실 연구에서 SAA27은 아밀로이드 베타 섬유 형성을 촉진하고 산화 스트레스와 염증 반응을 심화시켰다. 녹차 성분인 에피갈로카테킨 갈레이트(EGCG)는 아밀로이드 베타 섬유 형성을 억제하고 세포 스트레스·염증을 완화했으며, 제브라피시 유생에서 아밀로이드 축적과 시냅스 손상을 줄이고 저하된 운동 기능도 개선했다. 연구진은 세포·동물실험 단계여서 녹차를 마시는 것만으로 알츠하이머병을 예방하거나 치료할 수 있다는 뜻은 아니라고 강조했다.",
+    "en": "In a study published in the Journal of Neuroinflammation, University of Queensland researchers found that SAA27, a protein fragment linked to body inflammation, can promote the clumping and buildup of amyloid beta, a hallmark of Alzheimer's disease. SAA was found in and around amyloid beta plaques in brain tissue from Alzheimer's patients across disease stages, and in laboratory work SAA27 promoted amyloid beta fiber formation and worsened oxidative stress and inflammation. Epigallocatechin gallate (EGCG), a green tea compound, inhibited amyloid beta fiber formation and eased cellular stress and inflammation, and in zebrafish larvae reduced amyloid buildup and synapse damage and improved impaired movement. The researchers stressed the work is cell and animal research and does not mean that drinking green tea prevents or treats Alzheimer's."
+   },
+   "points": {
+    "ko": [
+     "호주 퀸즐랜드대 연구: 염증 관련 단백질 단편 SAA27이 아밀로이드 베타 응집·축적을 촉진(신경염증 저널)",
+     "알츠하이머 환자 뇌 조직의 플라크 내부·주변에서 SAA 확인…SAA27은 아밀로이드 섬유 형성과 염증·산화 스트레스 심화",
+     "녹차 성분 EGCG가 섬유 형성·염증 억제, 제브라피시에서 시냅스 손상·운동 저하 개선…세포·동물실험 단계라 녹차 음용 효과와는 별개"
+    ],
+    "en": [
+     "University of Queensland study: inflammation-related fragment SAA27 promotes amyloid beta clumping and buildup (Journal of Neuroinflammation)",
+     "SAA was found in and around plaques in Alzheimer's brains; SAA27 drove fiber formation and worsened inflammation and oxidative stress",
+     "Green tea's EGCG curbed fiber formation and inflammation and reduced synapse damage and movement deficits in zebrafish; cell and animal work only, not evidence that drinking green tea treats Alzheimer's"
     ]
    }
   },
