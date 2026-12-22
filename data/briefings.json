@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "generator": "bin/modu (KT 이음큐브 ieum / SKT 에이닷올 adot)",
- "count": 43,
+ "count": 47,
  "categories": [
   {
    "key": "mental",
@@ -44,6 +44,60 @@
      "University of Colorado study of older adults' stool: more Eubacterium sp. CAG:251 was linked to higher sleep efficiency (SLEEP, August)",
      "Those with the least were more likely to struggle to fall asleep, wake and stay awake, or feel excessively sleepy",
      "Causality is unknown; researchers suggest gut-microbe sleep therapies such as capsules or fermented foods"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-22-mohw-top30-tech",
+   "date": "2026-12-22",
+   "cat": "policy",
+   "source": "보건복지부",
+   "url": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1493166&tag=&nPage=1",
+   "title": {
+    "ko": "보건복지부, AI 맞춤의료·난치질환 치료 등 보건의료 대표유망기술 30개 선정",
+    "en": "MOHW Selects 30 Flagship Promising Healthcare Technologies Including AI Personalized Medicine"
+   },
+   "summary": {
+    "ko": "보건복지부는 12월 22일 제4차 보건의료기술정책심의위원회에서 시장창출·기술초격차·현장현안·난제극복 4대 전략 분야의 대표유망기술 30개를 확정하고, 2027년도 보건의료 R&D 통합 시행계획 및 CODA 데이터 통합관리 계획을 논의했다.",
+    "en": "At its 4th Health and Medical Technology Policy Deliberation Committee on December 22, MOHW confirmed 30 flagship promising healthcare technologies across four strategic pillars and reviewed the 2027 integrated R&D plan and CODA data management framework."
+   },
+   "points": {
+    "ko": [
+     "시장창출형 7개·기술초격차형 9개 등 4대 전략 분야별 6~9개씩 총 30개 대표기술 확정",
+     "과기정통부·산업통상부·질병청·식약처·보건산업진흥원 등 20명이 2027년 R&D 통합 시행계획 논의",
+     "보건의료기술 R&D에서 생산된 연구데이터는 CODA(보건의료연구자원정보센터)에 등록·통합 관리"
+    ],
+    "en": [
+     "Confirmed 30 flagship technologies (6–9 per pillar across four strategic areas, including 7 market-creation and 9 super-gap technologies).",
+     "Twenty representatives from MOHW, MSIT, MOTIE, KDCA, MFDS, KHIDI, and experts discussed the 2027 integrated R&D plan.",
+     "Research data generated from national healthcare R&D programs will be registered and managed in CODA."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-22-medipana-regen-rd",
+   "date": "2026-12-22",
+   "cat": "policy",
+   "source": "메디파나뉴스",
+   "url": "https://www.medipana.com/news/articleView.html?idxno=424768",
+   "title": {
+    "ko": "범부처재생의료기술개발사업단, 2027년 신규과제 58개·225억 원 공모 개시",
+    "en": "Korea Fund for Regenerative Medicine Launches 2027 Call for 58 New R&D Projects (KRW 22.5B)"
+   },
+   "summary": {
+    "ko": "범부처재생의료기술개발사업단은 2027년도 신규과제 58개(총 225억300만 원) 공모를 12월 21일부터 시작했다. 원천기술 21개·연계기술 28개·치료제 및 치료기술 9개로 나뉘며, 기능성 오가노이드 고도화와 허가용 임상시험(SIT) 진입 지원을 강화했다.",
+    "en": "The Korea Fund for Regenerative Medicine opened its 2027 call for 58 new R&D projects totaling KRW 22.503 billion starting December 21, spanning core, translational, and therapeutic tracks with stronger support for organoids and sponsor-initiated trials."
+   },
+   "points": {
+    "ko": [
+     "원천기술 개발 21개(63억4500만 원)·연계기술 28개(102억8400만 원)·치료제·치료기술 9개(58억7400만 원) 지원",
+     "기능성 오가노이드 고도화·생체 내(in vivo) 검증과 '재생의료 이어달리기' 후속 과제 포함",
+     "임상 1·2상 지원체계를 세분화하고 임상 2상 연구비 지원 단가를 상향"
+    ],
+    "en": [
+     "Funding covers 21 core (KRW 6.345B), 28 translational (KRW 10.284B), and 9 therapeutic development (KRW 5.874B) projects.",
+     "Prioritizes functional organoid advancement, in vivo validation, and follow-on relay translational projects.",
+     "Separates Phase 1 and Phase 2 support tracks and raises per-project funding ceilings for Phase 2 trials."
     ]
    }
   },
@@ -98,6 +152,60 @@
      "2027 health budget includes 246.7 billion won for 'AI basic healthcare for all' and 37.7 billion won for care AI including care robots",
      "Spotting risk is not the same as addressing it; visiting nurses, home-care teams and welfare officials still do the door-to-door work, so AI must be designed with them",
      "Evaluate by outcomes—narrower regional health gaps, less unmet need—not by the number of sites or users"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-22-etnews-deepnoid-m4cxr",
+   "date": "2026-12-22",
+   "cat": "digital",
+   "source": "전자신문",
+   "url": "https://www.etnews.com/20261222000190",
+   "title": {
+    "ko": "딥노이드, 생성형 AI ‘M4CXR’ 클라우드형 식약처 변경허가…중소병원 공급 확대",
+    "en": "DeepNoid Receives MFDS Approval for Cloud-Based Generative AI ‘M4CXR’"
+   },
+   "summary": {
+    "ko": "딥노이드는 흉부 엑스레이 판독 보조 생성형 AI 의료기기 'M4CXR'의 클라우드 운영 환경 추가 및 결과 출력 형식 확대(SR·SC·GSPS 3종)에 대해 식약처 변경허가를 받았다고 밝혔다. 병원 내 전용 서버 없이 PACS 연동으로 이용할 수 있다.",
+    "en": "DeepNoid received MFDS approval to add a cloud operating mode and expand output formats (SR, SC, GSPS) for its chest X-ray generative AI device M4CXR, enabling PACS integration without on-premise servers."
+   },
+   "points": {
+    "ko": [
+     "암호화 통신으로 병원 PACS와 외부 분석 서버를 연동해 전산 인력·공간이 부족한 중소병원 도입 부담 완화",
+     "예비 소견서 출력 형식을 기존 구조화 판독문(SR) 외 이미지 저장(SC)·원본 중첩(GSPS)까지 3종으로 확대",
+     "지난 6월 허가 후 부산대병원 등 의료기관 9곳(총 4,000여 병상)과 유상 공급계약 체결"
+    ],
+    "en": [
+     "Connects hospital PACS to external servers via encrypted transmission, lowering adoption barriers for smaller hospitals.",
+     "Expands preliminary report outputs from SR alone to three formats including SC images and GSPS overlays.",
+     "Signed paid supply contracts with nine hospitals totaling ~4,000 beds within six months of initial June approval."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-22-asiae-ai-sleepbot",
+   "date": "2026-12-22",
+   "cat": "mental",
+   "source": "아시아경제",
+   "url": "https://www.asiae.co.kr/news/view.htm?idxno=2026122212090206625",
+   "title": {
+    "ko": "AI가 수면 중 머리 위치 조절…대전대 천안한방병원 탐색 임상서 코골이 29% 감소",
+    "en": "AI Head-Positioning Sleep System Reduces Snoring by 29% in Cheonan KM Hospital Exploratory Trial"
+   },
+   "summary": {
+    "ko": "텐마인즈는 대전대 천안한방병원 IRB 승인을 받아 진행한 'AI 슬립봇 프로' 탐색적 임상에서 에어백으로 머리 위치·각도를 조절한 결과, 정자세 코골이 비율이 미작동 대비 평균 약 29%(개인별 최대 49%p) 감소했다고 발표했다.",
+    "en": "Tenminds reported that in an IRB-approved exploratory trial at Daejeon University Cheonan Korean Medicine Hospital, its AI Sleepbot Pro reduced supine snoring duration by an average of ~29% (up to 49 percentage points individually)."
+   },
+   "points": {
+    "ko": [
+     "동일 참여자가 작동·미작동 조건을 무작위 순서·눈가림으로 경험하고 수면다원검사(PSG)로 평가",
+     "두 조건을 완료한 13명 전원에게서 정자세 코골이 비율 감소, 각성지수·수면효율은 유의한 차이 없음",
+     "비접촉 수면 감지 임상에서도 총 수면시간·수면 중간 시점이 PSG 결과와 통계적으로 유의한 일치도 확인"
+    ],
+    "en": [
+     "Randomized crossover, participant-blinded evaluation measured by AASM-standard polysomnography (PSG).",
+     "All 13 completers showed reduced supine snoring with no statistically significant difference in arousal index or sleep efficiency.",
+     "A linked contactless-sensing study showed statistically significant agreement with PSG for total sleep time and sleep midpoint."
     ]
    }
   },
