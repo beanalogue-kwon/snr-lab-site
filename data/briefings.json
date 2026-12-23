@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "generator": "bin/modu (KT 이음큐브 ieum / SKT 에이닷올 adot)",
- "count": 47,
+ "count": 60,
  "categories": [
   {
    "key": "mental",
@@ -20,6 +20,330 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-24-sedaily-tertiary-hospitals-6th",
+   "date": "2026-12-24",
+   "cat": "policy",
+   "source": "서울경제",
+   "url": "https://www.sedaily.com/article/20130528",
+   "title": {
+    "ko": "상급종합병원 47곳 지정…분당차·의정부성모·제주대병원 등 5곳 신규 진입",
+    "en": "47 Tertiary Hospitals Designated for 2027-2029; Five New Entrants Including Bundang CHA and Jeju National University Hospital"
+   },
+   "summary": {
+    "ko": "보건복지부가 12월 24일 2027년 1월 1일부터 2029년 12월 31일까지 제6기 상급종합병원으로 47개 의료기관을 지정한다고 밝혔다. 63개 기관이 신청해 분당차병원, 의정부성모병원, 순천향대천안병원, 해운대백병원, 제주대병원 등 5곳이 새로 지정돼 경기북부와 제주에 처음으로 상급종합병원이 들어선다. 복지부는 진료권역을 기존 11개에서 14개로 세분화하고, 입원환자 중 전문진료질병군 환자 비율의 절대평가 기준을 34% 이상에서 38% 이상으로 높였으며, 외래 경증환자 비율 기준은 7% 이하에서 5% 이하로 낮췄다. 소아 응급환자 분담률 등 중증·응급의료 기여도를 평가하는 지표도 신설했다.",
+    "en": "The Ministry of Health and Welfare said on Dec. 24 that it designated 47 tertiary general hospitals for the sixth term from Jan. 1, 2027 to Dec. 31, 2029. Of 63 applicants, five were newly designated -- Bundang CHA Hospital, Uijeongbu St. Mary's Hospital, Soonchunhyang University Cheonan Hospital, Haeundae Paik Hospital and Jeju National University Hospital -- bringing a tertiary hospital to northern Gyeonggi and Jeju for the first time. The ministry subdivided care regions from 11 to 14, raised the absolute threshold for the share of specialized disease-group inpatients from 34% to 38%, lowered the outpatient mild-case cap from 7% to 5%, and added metrics for contribution to serious and emergency care such as the share of pediatric emergency patients handled."
+   },
+   "points": {
+    "ko": [
+     "보건복지부, 2027~2029년 제6기 상급종합병원 47곳 지정(12/24 발표), 신청 63곳 중 5곳 신규",
+     "신규: 분당차병원·의정부성모병원·순천향대천안병원·해운대백병원·제주대병원…경기북부·제주에 첫 상급종합병원",
+     "진료권역 11→14개, 전문진료질병군 입원환자 비율 기준 34%→38%, 외래 경증환자 7%→5% 이하, 응급의료 기여도 지표 신설"
+    ],
+    "en": [
+     "MOHW designated 47 tertiary general hospitals for 2027-2029 (announced Dec. 24); 5 newly designated out of 63 applicants",
+     "New entrants: Bundang CHA, Uijeongbu St. Mary's, Soonchunhyang Cheonan, Haeundae Paik and Jeju National University Hospital -- first tertiary hospitals in northern Gyeonggi and Jeju",
+     "Care regions 11→14; specialized disease-group inpatient threshold 34%→38%; mild outpatient cap 7%→5%; new emergency-care contribution metrics"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-24-fnnews-telemedicine-formal-start",
+   "date": "2026-12-24",
+   "cat": "policy",
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612240503115092",
+   "title": {
+    "ko": "병원 안 가고 집에서…오늘부터 비대면진료 정식 시행",
+    "en": "Korea Formally Launches Telemedicine From Dec. 24"
+   },
+   "summary": {
+    "ko": "개정 의료법 시행에 따라 12월 24일부터 비대면진료가 정식 시행된다. 최근 6개월 이내 해당 의원에서 같은 증상으로 대면진료를 받은 재진 환자는 지역·처방일수 제한 없이 이용할 수 있고, 초진 환자는 주민등록상 거주지 또는 실거주지와 같은 시·도에 있는 의원을 이용해야 하며 처방은 7일 이내가 원칙이다. 다만 진료·처방 이력이 확인되고 기존 치료 지속이 필요하면 환자별 연 1회 30일 이내 처방이 허용된다. 마약·향정신성의약품, 오·남용 우려 의약품, 비만치료제, 사후피임약은 처방이 금지되고 피부·안·이비인후·정신질환 등은 화상진료가 의무화된다. 의료기관별 비대면진료 비율은 반기 30% 이내로 제한되며, 6개월 계도기간이 운영된다.",
+    "en": "With the amended Medical Act taking effect, telemedicine is formally implemented from Dec. 24. Returning patients who had an in-person visit for the same symptoms at the same clinic within the last six months can use telemedicine without regional or prescription-length limits. First-time patients must use a clinic in the same city or province as their registered or actual residence, with prescriptions limited to 7 days in principle, or up to 30 days once a year if treatment records are confirmed. Prescribing narcotics, psychotropic drugs, drugs at risk of misuse, obesity treatments and emergency contraceptives is banned, and video visits are mandatory for skin, eye, ENT and mental health conditions. Telemedicine is capped at 30% of a clinic's volume per half-year, and a six-month grace period will be operated."
+   },
+   "points": {
+    "ko": [
+     "개정 의료법 시행…12월 24일부터 비대면진료 정식 시행(2020년 한시 허용 이후 7년 만)",
+     "초진은 주소지 같은 시·도 의원에서 7일 이내 처방 원칙(진료 이력 확인 시 연 1회 30일 허용), 최근 6개월 내 같은 증상 대면진료 재진은 제한 없음",
+     "마약류·비만치료제 등 처방 금지, 피부·안·이비인후·정신질환은 화상진료 의무, 의료기관별 반기 30% 이내·6개월 계도기간"
+    ],
+    "en": [
+     "Telemedicine formally begins Dec. 24 under the amended Medical Act, after temporary permission since 2020",
+     "First-time patients: clinic in same city/province, 7-day prescription in principle (30 days once a year with records); returning patients within 6 months: no limit",
+     "Narcotics and obesity drugs banned; video required for skin, eye, ENT and mental health conditions; 30% half-year cap per clinic and a 6-month grace period"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-sedaily-emt-epinephrine-ampoule",
+   "date": "2026-12-23",
+   "cat": "policy",
+   "source": "서울경제",
+   "url": "https://www.sedaily.com/article/20130453",
+   "title": {
+    "ko": "1급 응급구조사 처치 권한 확대…알레르기 쇼크에 앰플 주사 허용 추진",
+    "en": "First-Class Paramedics to Be Allowed Epinephrine Ampoule Injections for Anaphylaxis"
+   },
+   "summary": {
+    "ko": "보건복지부가 12월 23일 서울 중구 T타워에서 정은경 장관 주재로 제6차 중앙응급의료위원회를 열고 응급구조사 업무범위 조정안과 중증외상 진료체계 개편 추진 방안 등을 논의했다. 위원회는 아나필락시스(급성 알레르기) 쇼크 환자에 대해 1급 응급구조사가 기존 에피네프린 자동주입펜 외에 앰플을 이용한 근육주사도 할 수 있도록 '응급의료에 관한 법률 시행규칙'에서 정한 업무범위를 조정하기로 했다. 앰플 주사가 허용되면 환자 체중에 따른 투약 용량 조절이 가능해진다. 위원회는 투약 오류 예방을 위한 교육·훈련과 표준 투여 지침 마련 등 환자안전 관리방안도 병행하기로 했다.",
+    "en": "The Ministry of Health and Welfare held the 6th Central Emergency Medical Committee on Dec. 23 in Seoul, chaired by Minister Jeong Eun-kyung, to discuss adjusting the scope of practice for emergency medical technicians and a plan to reorganize the severe trauma care system. The committee decided to adjust the scope under the Enforcement Rule of the Emergency Medical Service Act so that first-class emergency medical technicians can give intramuscular epinephrine injections from ampoules, in addition to auto-injectors, to patients in anaphylactic shock. Ampoules allow dosing adjusted to the patient's weight. The committee also agreed to prepare training and standardized administration guidelines to prevent medication errors."
+   },
+   "points": {
+    "ko": [
+     "보건복지부 제6차 중앙응급의료위원회(12/23), 1급 응급구조사가 아나필락시스 쇼크 환자에게 에피네프린 앰플 근육주사도 가능하도록 업무범위 조정",
+     "기존 자동주입펜 외 앰플 허용으로 환자 체중에 따른 용량 조절 가능…교육·훈련과 표준 투여 지침도 마련",
+     "위원회는 중증외상 진료체계 개편 추진 방안도 논의"
+    ],
+    "en": [
+     "MOHW's Central Emergency Medical Committee (Dec. 23) adjusted scope so first-class EMTs can give epinephrine ampoule intramuscular injections for anaphylactic shock",
+     "Ampoules allow weight-based dosing; training and standardized administration guidelines will also be prepared",
+     "The committee also discussed a plan to reorganize the severe trauma care system"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-sedaily-dip-brain-digital-health",
+   "date": "2026-12-23",
+   "cat": "digital",
+   "source": "서울경제",
+   "url": "https://www.sedaily.com/article/20130357",
+   "title": {
+    "ko": "DIP, '뇌질환 디지털헬스 성과보고회' 열어",
+    "en": "DIP Holds Performance Review for Brain Disease Digital Health Project"
+   },
+   "summary": {
+    "ko": "대구디지털혁신진흥원(DIP)이 12월 23일 경주 라한셀렉트에서 '지역 뇌질환 디지털헬스산업 활성화 워크숍 및 성과보고회'를 개최했다. 과학기술정보통신부와 대구시가 지원하는 'AI 기반 뇌발달질환 디지털의료기기 실증지원사업'의 3개년(2024~2026년) 성과를 공유하고 지역 디지털헬스산업의 발전 방향을 모색하기 위한 자리로, DIP·한국뇌연구원·한국전자통신연구원의 사업성과 공유, 지원기업 우수사례 발표, 디지털의료기기 제품·기술 전시가 진행됐다. DIP는 산·학·연·병 협력체계를 기반으로 디지털의료기기의 기술개발, 임상실증, 상용화 및 글로벌 시장 진출을 지원하겠다고 밝혔다.",
+    "en": "The Daegu Digital Innovation Promotion Agency (DIP) held a workshop and performance review on the regional brain disease digital health industry in Gyeongju on Dec. 23. The event shared the three-year results (2024-2026) of the AI-based digital medical device demonstration support project for brain developmental disorders, backed by the Ministry of Science and ICT and Daegu city, and explored directions for the local digital health industry. DIP, the Korea Brain Research Institute and ETRI presented project results, supported companies shared cases, and digital medical device products and technologies were exhibited. DIP said it will support technology development, clinical demonstration, commercialization and global market entry for digital medical devices based on an industry-academia-research-hospital cooperation framework."
+   },
+   "points": {
+    "ko": [
+     "DIP, 12월 23일 경주에서 '지역 뇌질환 디지털헬스산업 활성화 워크숍 및 성과보고회' 개최",
+     "과기정통부·대구시 지원 'AI 기반 뇌발달질환 디지털의료기기 실증지원사업' 3개년(2024~2026년) 성과 공유",
+     "DIP·한국뇌연구원·ETRI 성과 발표, 지원기업 사례, 디지털의료기기 전시…기술개발·임상실증·상용화·글로벌 진출 지원"
+    ],
+    "en": [
+     "DIP held a workshop and performance review for the regional brain disease digital health industry on Dec. 23 in Gyeongju",
+     "The event shared three-year (2024-2026) results of the AI-based brain developmental disorder digital medical device demonstration project backed by MSIT and Daegu city",
+     "DIP, Korea Brain Research Institute and ETRI presented results, with company cases and a digital medical device exhibition"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-nifds-mfds-rd-2027-round1",
+   "date": "2026-12-23",
+   "cat": "policy",
+   "source": "식품의약품안전처",
+   "url": "https://www.nifds.go.kr/brd/m_20/view.do?seq=12923",
+   "title": {
+    "ko": "2027년도 제1차 식품의약품안전처 출연연구개발사업 신규과제 통합 공고",
+    "en": "MFDS Announces First 2027 R&D Grant Call for New Projects"
+   },
+   "summary": {
+    "ko": "식품의약품안전처가 12월 23일 식품의약품안전처 공고 제2026-602호로 '2027년도 제1차 식품의약품안전처 출연연구개발사업' 신규과제 통합 공고를 냈다. 화장품 글로벌 규제대응 안전성평가 기술개발(3개 RFP), 국내 바이오의약품 원부자재 품질 인증 기반 구축(5개 RFP), AI·디지털기반 스마트식품안전관리 활성화 지원(1개 RFP) 등 3개 세부사업 9개 과제를 공고한다. 신청기간은 2026년 12월 24일 14시부터 2027년 1월 25일 14시까지이며 범부처통합연구지원시스템(IRIS)으로만 신청한다. 연구기간은 과제별로 2027년 4월 1일부터 2029년 12월 31일 또는 2031년 12월 31일까지이고, 1차년도 연구비는 9개월분이 적용된다.",
+    "en": "The Ministry of Food and Drug Safety issued the first 2027 call for new projects under its grant R&D program on Dec. 23 (Notice No. 2026-602). It covers nine RFP topics in three sub-programs: cosmetics global regulatory safety evaluation (3 RFPs), domestic biopharmaceutical raw and auxiliary material quality certification (5 RFPs), and AI/digital-based smart food safety management (1 RFP). Applications run from 14:00 on Dec. 24, 2026 to 14:00 on Jan. 25, 2027 and must be submitted through the integrated IRIS system. Projects run from Apr. 1, 2027 to Dec. 31, 2029 or Dec. 31, 2031 depending on the task, and first-year funding covers nine months."
+   },
+   "points": {
+    "ko": [
+     "식약처, 2027년도 제1차 출연연구개발사업 신규과제 통합 공고(12/23, 공고 제2026-602호)…3개 세부사업 9개 RFP",
+     "신청 2026년 12월 24일 14시 ~ 2027년 1월 25일 14시, IRIS 온라인 접수",
+     "세부사업: 화장품 글로벌 규제대응 안전성평가(3개), 바이오의약품 원부자재 품질 인증 기반 구축(5개), AI·디지털기반 스마트식품안전관리(1개)"
+    ],
+    "en": [
+     "MFDS announced the first 2027 R&D grant call with 9 RFPs in 3 sub-programs (Dec. 23, Notice No. 2026-602)",
+     "Applications: Dec. 24, 2026 14:00 - Jan. 25, 2027 14:00 via IRIS",
+     "Sub-programs: cosmetics regulatory safety evaluation (3 RFPs), biopharmaceutical materials quality certification (5 RFPs), AI/digital smart food safety (1 RFP)"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-mfds-bio-guidelines-16",
+   "date": "2026-12-23",
+   "cat": "policy",
+   "source": "식품의약품안전처",
+   "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50630",
+   "title": {
+    "ko": "[식약처 가이드라인] 식약처, 첨단 바이오 기술 발전에 발맞춰 규제 가이드라인 16종 공개",
+    "en": "[MFDS Guideline] MFDS Releases 16 Regulatory Guidelines for Advanced Bio-Pharmaceuticals"
+   },
+   "summary": {
+    "ko": "식품의약품안전처(식품의약품안전평가원)가 '첨단 신기술 기반 바이오의약품 가이드라인 개발 사업'을 통해 생물학적제제·유전자재조합의약품·세포유전자치료제 분야 규제 가이드라인 16종(제정 14종, 개정 2종)을 마련해 12월 23일 공개했다. 유전자재조합의약품 분야에는 초기 알츠하이머병 치료제의 임상시험 시 고려사항, 환자경험자료에 기반한 의약품 허가심사 등이 포함되고, 세포·유전자치료제 분야에는 소규모 환자를 대상으로 한 임상시험 설계 가이드라인, 희귀질환 대상 유전자치료제 개발 고려사항 등이 담겼다. 예방용 mRNA 백신 평가 가이드라인 등 2종은 개정됐으며, 식약처는 가이드라인 교육 동영상도 누리집에 게시했다.",
+    "en": "The Ministry of Food and Drug Safety (NIFDS) released 16 regulatory guidelines (14 new, 2 revised) for biologics, recombinant drugs and cell and gene therapies on Dec. 23 under its project to develop guidelines for advanced bio-pharmaceuticals. The recombinant-drug section includes considerations for clinical trials of early Alzheimer's disease treatments and review based on patient experience data, while the cell and gene therapy section includes a guideline on clinical trial design for small patient populations and considerations for developing gene therapies for rare diseases. Two guidelines, including one on preventive mRNA vaccine evaluation, were revised, and training videos were posted on the MFDS website."
+   },
+   "points": {
+    "ko": [
+     "식약처(식품의약품안전평가원), 생물학적제제·유전자재조합의약품·세포유전자치료제 분야 규제 가이드라인 16종(제정 14·개정 2) 공개(12/23)",
+     "초기 알츠하이머병 치료제 임상시험 고려사항, 소규모 환자 대상 임상시험 설계, 희귀질환 유전자치료제 개발 고려사항 등 포함",
+     "예방용 mRNA 백신 평가 가이드라인 등 개정…교육 동영상도 식약처 누리집에 게시"
+    ],
+    "en": [
+     "MFDS (NIFDS) released 16 regulatory guidelines (14 new, 2 revised) for biologics, recombinant drugs and cell and gene therapies (Dec. 23)",
+     "Includes considerations for early Alzheimer's disease treatment trials, clinical trial design for small populations and gene therapy development for rare diseases",
+     "Two guidelines, including preventive mRNA vaccine evaluation, were revised; training videos were posted on the MFDS website"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-healthchosun-huino-yuhan-memoq",
+   "date": "2026-12-23",
+   "cat": "digital",
+   "source": "헬스조선",
+   "url": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301860.html",
+   "title": {
+    "ko": "휴이노·유한양행, 제니스병원에 AI 환자 모니터링 솔루션 공급",
+    "en": "Huino and Yuhan Supply AI Patient Monitoring Solution to Zenith Hospital"
+   },
+   "summary": {
+    "ko": "휴이노와 유한양행이 울산 제니스병원에 인공지능(AI) 텔레메트리 솔루션 '메모큐'를 공급했다고 12월 23일 밝혔다. 제니스병원은 입원 병동과 회복실 등 총 119병상에 메모큐를 도입해 암 치료를 받거나 수술 후 회복 중인 환자의 생체신호를 지속적으로 관찰한다. 환자 가슴에 부착하는 초소형 웨어러블 기기 '메모패치 M'으로 심전도·산소포화도·호흡 등을 연속 측정해 무선으로 전송하고, 자체 AI 분석 알고리즘이 부정맥 등 이상 징후를 감지해 의료진에게 알린다. 오류 알람을 줄여 모니터링 부담을 낮추도록 설계됐다.",
+    "en": "Huino and Yuhan Corp. said on Dec. 23 that they supplied their AI telemetry solution MemoQ to Zenith Hospital in Ulsan. The hospital has begun operating MemoQ across 119 beds in inpatient wards and recovery rooms to continuously watch the vital signs of cancer patients and patients recovering from surgery. A small wearable patch, MemoPatch M, attached to the chest continuously measures ECG, oxygen saturation and respiration and transmits the data wirelessly; the company's AI algorithm detects abnormal signs such as arrhythmias and alerts medical staff. The system is designed to cut false alarms and ease the monitoring burden on clinicians."
+   },
+   "points": {
+    "ko": [
+     "휴이노·유한양행, 울산 제니스병원에 AI 텔레메트리 '메모큐' 공급…입원 병동·회복실 등 119병상에서 운영 시작(12/23)",
+     "초소형 웨어러블 '메모패치 M'으로 심전도·산소포화도·호흡을 연속 측정, AI가 부정맥 등 이상 징후를 감지해 알림",
+     "오류 알람을 줄여 의료진 모니터링 부담을 낮추도록 설계…울산 지역 도입 사례 확대"
+    ],
+    "en": [
+     "Huino and Yuhan supplied AI telemetry solution MemoQ to Zenith Hospital in Ulsan (Dec. 23), now operating in 119 beds",
+     "Wearable 'MemoPatch M' continuously measures ECG, SpO2 and respiration, with AI detecting arrhythmias and other abnormal signs",
+     "Designed to reduce false alarms and clinician monitoring burden; the companies plan to expand adoptions"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-etoday-kolon-risol-hm2",
+   "date": "2026-12-23",
+   "cat": "mental",
+   "source": "이투데이",
+   "url": "https://www.etoday.co.kr/news/view/2664388",
+   "title": {
+    "ko": "코오롱제약, 리솔 우울증 전자약 국내 판촉…디지털 헬스케어 진출",
+    "en": "Kolon Pharma to Market Rissol's Depression Electroceutical HM-2 in Korea, Entering Digital Healthcare"
+   },
+   "summary": {
+    "ko": "코오롱제약이 뇌신경 전자약 기업 리솔과 우울증 치료 전자약 'HM-2'의 국내 판촉영업 계약을 12월 23일 체결했다. HM-2는 1mA 미만의 미세전류로 뇌파동조 기술을 경두개 전기자극 방식에 적용한 비침습 전자약이다. 분당서울대병원 정신건강의학과 윤인영 교수팀이 스트레스를 겪는 참가자 62명을 대상으로 진행한 연구자 임상에서 두개전기자극군의 우울 증상 점수가 유의하게 개선됐으며, 결과는 세계기분장애학회 공식 학술지 'Journal of Affective Disorders'에 실렸다. 리솔은 현재 만 19~65세 경증·중등증 주요우울장애 환자를 대상으로 다기관·무작위배정·이중눈가림·위자극 대조 확증 임상을 6주간 진행 중이다. 양사는 임상 완료와 식약처 허가를 거쳐 내년 국내 출시를 목표로 하며, 리솔은 개발·인허가·공급을, 코오롱제약은 종합병원·병의원 영업망을 기반으로 한 판촉·마케팅을 맡는다.",
+    "en": "Kolon Pharma said on Dec. 23 that it signed a domestic sales and marketing agreement with brain-neurology electroceutical company Rissol for HM-2, a depression treatment device. HM-2 is a non-invasive device that applies Rissol's brainwave-entrainment technology through transcranial electrical stimulation using microcurrent below 1 mA. In an investigator-initiated trial led by Prof. Yoon In-young at Seoul National University Bundang Hospital in 62 stressed participants, the stimulated group showed a significant improvement in depression scores; the results were published in the Journal of Affective Disorders. Rissol is now running a six-week multicenter, randomized, double-blind, sham-controlled confirmatory trial in adults aged 19-65 with mild to moderate major depressive disorder. The two companies aim to launch the product in Korea next year after MFDS approval; Rissol will handle development, licensing and supply, and Kolon Pharma promotion and marketing through its hospital and clinic network."
+   },
+   "points": {
+    "ko": [
+     "코오롱제약, 리솔과 우울증 치료 전자약 'HM-2' 국내 판촉영업 계약 체결(12/23), 디지털 헬스케어 진출",
+     "HM-2는 1mA 미만 미세전류 경두개 전기자극(뇌파동조) 기기…스트레스 참가자 62명 연구자 임상에서 우울 점수 유의 개선(Journal of Affective Disorders 게재)",
+     "경증·중등증 주요우울장애 환자 대상 다기관·이중눈가림 확증 임상 진행 중, 식약처 허가 후 내년 국내 출시 목표"
+    ],
+    "en": [
+     "Kolon Pharma signed a domestic sales agreement with Rissol for the depression electroceutical HM-2 (Dec. 23), entering digital healthcare",
+     "HM-2 uses sub-1 mA transcranial electrical stimulation (brainwave entrainment); an investigator trial in 62 stressed participants showed significant depression-score improvement (Journal of Affective Disorders)",
+     "A multicenter, double-blind confirmatory trial in mild-to-moderate major depression is under way; Korean launch targeted for next year after MFDS approval"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-etnews-sig-senihug-aiot-monitoring",
+   "date": "2026-12-23",
+   "cat": "digital",
+   "source": "전자신문",
+   "url": "https://www.etnews.com/20261223000045",
+   "title": {
+    "ko": "시그코퍼레이션, 서초·성북참요양병원서 AIoT 생체신호 모니터링 실증",
+    "en": "SIG Corporation to Pilot AIoT Vital-Sign Monitoring at Seocho and Seongbuk Referral Hospitals"
+   },
+   "summary": {
+    "ko": "AIoT 기반 헬스케어 기업 시그코퍼레이션이 의료법인 참예원의료재단 산하 서초참요양병원과 성북참요양병원에서 비접촉식 생체신호 모니터링 솔루션 '시니허그(SeniHug)'의 현장 실증을 추진한다. 시니허그는 침대 매트리스 아래 설치하는 센서 패드로 웨어러블 착용 없이 수면 중 심박수·호흡수·움직임을 측정하고, 야간 순회 이후 다음 점검까지 환자 상태 변화를 지켜 이상 징후가 있으면 담당 간호사에게 알림을 보낸다. 심박변이도(HRV) 분석으로 스트레스·불안감·우울감에 관한 건강관리 참고 지표도 제공한다. 앞서 현대건설과 협력한 시니어 레지던스 실증 과제는 12월 22일 한국엔젤투자협회 최종평가에서 최고 등급인 '우수'를 받았다.",
+    "en": "AIoT healthcare company SIG Corporation will run a field pilot of its non-contact vital-sign monitoring solution SeniHug at Seocho and Seongbuk Referral Hospitals under the Chamyewon Medical Foundation. SeniHug is a sensor pad placed under the mattress that, without any wearable, measures heart rate, respiration and movement during sleep; after night rounds it keeps tracking changes and alerts the nurse in charge when abnormal signs appear. Heart-rate variability (HRV) analysis also provides reference indicators for stress, anxiety and depression. The company's earlier senior-residence pilot with Hyundai Engineering was rated 'excellent', the top grade, in a Dec. 22 final evaluation by the Korea Angel Investment Association."
+   },
+   "points": {
+    "ko": [
+     "시그코퍼레이션, 서초·성북참요양병원에서 비접촉식 생체신호 모니터링 '시니허그' 현장 실증 추진",
+     "침대 매트리스 아래 센서 패드로 수면 중 심박수·호흡수·움직임을 측정해 야간 상태 변화 관찰·교대 인수인계 지원",
+     "심박변이도(HRV) 분석으로 스트레스·불안·우울 참고 지표 제공…현대건설 시니어 레지던스 실증은 12월 22일 최고 등급 '우수'"
+    ],
+    "en": [
+     "SIG Corporation will pilot its non-contact vital-sign monitoring solution SeniHug at Seocho and Seongbuk Referral Hospitals",
+     "An under-mattress sensor pad measures heart rate, respiration and movement during sleep, supporting night monitoring and shift handovers",
+     "HRV analysis gives reference indicators for stress, anxiety and depression; an earlier Hyundai Engineering senior-residence pilot was rated 'excellent' on Dec. 22"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-etnews-digital-drug-combination-review",
+   "date": "2026-12-23",
+   "cat": "policy",
+   "source": "전자신문",
+   "url": "https://www.etnews.com/20261223000214",
+   "title": {
+    "ko": "디지털융합의약품, 인허가 체계 가동…식약처 통합심사·규정 정비",
+    "en": "Korea Launches Regulatory System for Digital-Combination Medicines"
+   },
+   "summary": {
+    "ko": "식품의약품안전처가 최근 '디지털융합의약품 심사 업무절차서'를 발간해 즉시 적용에 들어갔다. 의료기기·의약품·바이오의약품 심사자로 공동심사팀을 구성해 분야별 독립 심사와 조합 공동심사를 함께 진행하는 방식이다. 식약처는 후속 조치로 임상시험 가이드라인을 마련하고 내년 1월 관련 규정을 정비할 예정이다. 디지털융합의약품은 의약품에 복약 관리 앱, 웨어러블 기기, 디지털치료기기 등을 결합한 제품이다. 한미약품은 비만 신약 '에페(에페글레나타이드)'에 디지털 의료기기를 결합해 2028년 허가를 목표로 절차를 밟고 있고, 대웅제약은 씨어스·이모코그 등과 협업해 웨어러블 심전도기기, 실시간 입원환자 모니터링, 경도인지장애 디지털치료기기, 인지기능 조기 선별 솔루션 등을 공급하고 있다.",
+    "en": "The Ministry of Food and Drug Safety has published and immediately applied a 'digital-combination medicine review procedure'. Joint review teams made up of medical device, drug and biopharmaceutical reviewers conduct field-specific independent reviews alongside combined reviews. As follow-up, the ministry will prepare clinical trial guidelines and revise related rules in January next year. Digital-combination medicines combine conventional drugs with adherence apps, wearables or digital therapeutics. Hanmi Pharmaceutical is pursuing 2028 approval of its obesity drug 'Efe' (efpeglenatide) combined with a digital medical device, while Daewoong Pharmaceutical, working with partners such as Seers and Emocog, is supplying wearable ECG devices, real-time inpatient monitoring, a digital therapeutic for mild cognitive impairment and an early cognitive screening solution."
+   },
+   "points": {
+    "ko": [
+     "식약처, '디지털융합의약품 심사 업무절차서' 발간·즉시 적용…의료기기·의약품·바이오의약품 심사자 공동심사팀 구성",
+     "후속으로 임상시험 가이드라인 마련, 내년 1월 관련 규정 정비…규제샌드박스 도입도 논의",
+     "한미약품은 비만 신약 '에페'에 디지털 의료기기 결합해 2028년 허가 목표, 대웅제약은 웨어러블 심전도·경도인지장애 디지털치료기기 등 공급"
+    ],
+    "en": [
+     "MFDS published and applied the 'digital-combination medicine review procedure', with joint review teams spanning devices, drugs and biologics",
+     "Clinical trial guidelines and rule revisions are planned for January 2027; a regulatory sandbox is also under discussion",
+     "Hanmi's obesity drug 'Efe' targets 2028 approval with a digital device; Daewoong supplies wearable ECG and a mild cognitive impairment digital therapeutic"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-bucheon-ai-smart-home-integrated-care",
+   "date": "2026-12-23",
+   "cat": "digital",
+   "source": "생생부천",
+   "url": "https://news.bucheon.go.kr/home/kor/M337742440/board.do?act=detail&deleteAt=N&idx=cb00d1a0008a85e71a41b8741facbffe5362477aa60765390b8ed5813d654dc5&pageIndex=1&searchValue1=0",
+   "title": {
+    "ko": "부천시, 의료·요양 통합돌봄 '지능형 홈 서비스 실증사업' 업무협약",
+    "en": "Bucheon Signs MOU for AI Smart-Home Demonstration in Integrated Care"
+   },
+   "summary": {
+    "ko": "부천시가 12월 22일 시청에서 ㈜디케이아이테크놀로지와 인공지능(AI) 기반 통합돌봄 '지능형 홈 서비스 실증사업'의 구축·운영을 위한 업무협약을 체결했다. 정보통신산업진흥원(NIPA) 공모사업으로 디케이아이테크놀로지가 주관하며, 2027년 1월부터 12월까지 관내 통합돌봄 대상 50가구를 대상으로 진행된다. 주요 서비스는 정신건강 관리(자살 예방), 화재 사전 차단, 긴급 상황 대응, 생활 편의 향상, 에너지 절감 등 5개 분야다. 부천시는 대상자 발굴·추천과 행정 지원을, 회사는 AI 기반 지능형 홈 서비스 구축·운영과 기술 지원을 맡는다.",
+    "en": "Bucheon City signed an MOU with DK I Technology on Dec. 22 to build and operate an AI-based 'intelligent home service' demonstration project for integrated care. The project is a National IT Industry Promotion Agency (NIPA) competition program led by DK I Technology and will run from January to December 2027 for 50 integrated-care households. Its five service areas are mental health management (suicide prevention), fire prevention, emergency response, convenience of daily living and energy saving. The city will identify and recommend participants and provide administrative support, while the company will build and operate the AI home service and provide technical support."
+   },
+   "points": {
+    "ko": [
+     "부천시, 12월 22일 ㈜디케이아이테크놀로지와 AI 통합돌봄 '지능형 홈 서비스 실증사업' 업무협약",
+     "NIPA 공모사업·디케이아이테크놀로지 주관…2027년 1~12월 통합돌봄 대상 50가구 대상",
+     "정신건강 관리(자살 예방), 화재 사전 차단, 긴급 상황 대응, 생활 편의, 에너지 절감 등 5개 분야 서비스"
+    ],
+    "en": [
+     "Bucheon City signed an MOU with DK I Technology on Dec. 22 for an AI smart-home demonstration project in integrated care",
+     "A NIPA competition program led by DK I Technology, running Jan-Dec 2027 for 50 integrated-care households",
+     "Five service areas: mental health (suicide prevention), fire prevention, emergency response, daily convenience and energy saving"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-asiae-jeonnam-ai-care-robot-island",
+   "date": "2026-12-23",
+   "cat": "digital",
+   "source": "아시아경제",
+   "url": "https://www.asiae.co.kr/news/view.htm?idxno=2026122318012605198",
+   "title": {
+    "ko": "전남사회서비스원, '취약지 공모사업' 복지부장관상",
+    "en": "Jeonnam Social Service Agency Wins Minister's Award for Smart Care on Remote Islands"
+   },
+   "summary": {
+    "ko": "전남지역사회서비스지원단 김기남 단장이 12월 23일 서울드래곤시티 그랜드머큐어호텔에서 열린 '2026년 지역자율형 사회서비스 투자사업 성과보고대회'에서 보건복지부 장관상을 수상했다. 김 단장은 고흥 시산도, 완도 소안도, 진도 상조도, 신안 장산도 등 4개 도서지역을 대상으로 인공지능(AI) 돌봄로봇 '효돌'과 비대면 진료, 영양식 지원 등 주민들의 일상생활에 필요한 복합사회서비스를 연계한 성과를 인정받았다. 의료기관·복지시설 이용이 어려운 섬 주민들에게 정보통신기술을 활용한 돌봄서비스를 제공하고 지역 복지·의료기관과의 협력체계를 구축한 점이 평가됐다.",
+    "en": "Kim Ki-nam, head of the Jeonnam Regional Social Service Support Center of the Jeonnam Social Service Agency, received the Minister of Health and Welfare Award on Dec. 23 at the 2026 Regional Social Service Investment Project performance conference held in Seoul. He was recognized for a public-private smart care project in four island areas -- Sisan Island in Goheung, Soan Island in Wando, Sangjo Island in Jindo and Jangsan Island in Sinan -- that linked the AI care robot 'Hyodol', telemedicine and nutrition support as part of a combined social service. The award cited the use of information and communications technology to deliver care to island residents with poor access to medical and welfare facilities, and the cooperation system built with local welfare and medical institutions."
+   },
+   "points": {
+    "ko": [
+     "전남사회서비스원 김기남 단장, 12월 23일 '2026년 지역자율형 사회서비스 투자사업 성과보고대회'에서 보건복지부 장관상 수상",
+     "고흥 시산도·완도 소안도·진도 상조도·신안 장산도 등 4개 도서지역에 AI 돌봄로봇 '효돌', 비대면 진료, 영양식 지원을 연계",
+     "의료·돌봄 접근성이 낮은 섬 주민 대상 ICT 활용 돌봄서비스 모델 구축 성과 인정"
+    ],
+    "en": [
+     "Kim Ki-nam of the Jeonnam Social Service Agency won the MOHW Minister's Award on Dec. 23 at the 2026 regional social service investment project conference",
+     "The project linked AI care robot 'Hyodol', telemedicine and nutrition support on four islands: Sisan (Goheung), Soan (Wando), Sangjo (Jindo) and Jangsan (Sinan)",
+     "Recognized for building an ICT-based care service model for island residents with limited access to medical and care services"
+    ]
+   }
+  },
   {
    "id": "2026-12-22-yonhapnewstv-gut-bacteria-sleep",
    "date": "2026-12-22",
@@ -44,6 +368,33 @@
      "University of Colorado study of older adults' stool: more Eubacterium sp. CAG:251 was linked to higher sleep efficiency (SLEEP, August)",
      "Those with the least were more likely to struggle to fall asleep, wake and stay awake, or feel excessively sleepy",
      "Causality is unknown; researchers suggest gut-microbe sleep therapies such as capsules or fermented foods"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-22-nifds-dtx-tic-disorder-guideline",
+   "date": "2026-12-22",
+   "cat": "policy",
+   "source": "식품의약품안전평가원",
+   "url": "https://www.nifds.go.kr/brd/m_15/view.do?seq=13371",
+   "title": {
+    "ko": "[식약처 가이드라인] 디지털의료기기(치료용 소프트웨어)의 임상시험 설계 시 고려사항(민원인 안내서): 틱장애",
+    "en": "[MFDS Guideline] Considerations for Clinical Trial Design of Digital Medical Devices (Therapeutic Software): Tic Disorders"
+   },
+   "summary": {
+    "ko": "식품의약품안전평가원(의료인공지능소프트웨어과)이 12월 22일 틱장애 개선을 목적으로 하는 디지털의료기기(치료용 소프트웨어)의 임상시험 설계 안내서(안내서-1576-01)를 제정·배포했다. 다기관, 무작위배정, 대조군 비교, 이중눈가림, 우월성 평가의 전향적 설계를 권고하고, 시험군과 대조군을 1:1로 배정하는 평행군 및 모의기기 대조군 설정을 제시한다. 일차 유효성 평가변수 예시로 기저치 대비 YGTSS-TTSS 점수 변화량을 들었고, 이차 변수로 YGTSS-기능손상점수, 전구감각(PUTS), 치료반응(TS-CGI) 등을 제시했다. 중재기간 예시는 10주±7일, 추적관찰은 12주±7일이며, 선정·제외기준, 순응도 평가, 안전성 평가, 소아·청소년 대상 보호자 동의 등의 고려사항을 담았다.",
+    "en": "The National Institute of Food and Drug Safety Evaluation (Medical AI Software Division) issued on Dec. 22 a new guidance (Guide 1576-01) on clinical trial design for digital medical devices (therapeutic software) intended to improve tic disorders. It recommends a prospective, multicenter, randomized, controlled, double-blind superiority design with a 1:1 parallel-group sham-device control. As an example primary endpoint it gives the change in YGTSS-TTSS score from baseline, with YGTSS-Impairment, premonitory urge (PUTS) and treatment response (TS-CGI) as secondary measures. The example schedule uses a 10-week (±7 days) intervention and a 12-week (±7 days) follow-up, and it covers inclusion/exclusion criteria, adherence assessment, safety assessment, and considerations for pediatric and adolescent participants and guardian consent."
+   },
+   "points": {
+    "ko": [
+     "식약처 식품의약품안전평가원, 틱장애 개선 목적 디지털의료기기(치료용 소프트웨어) 임상시험 설계 안내서(안내서-1576-01) 제정·배포(12/22)",
+     "다기관·무작위배정·이중눈가림·우월성 평가의 전향적 설계, 1:1 평행군 및 모의기기 대조군…일차 평가변수 예시는 YGTSS-TTSS 점수 변화량",
+     "중재기간 예시 10주±7일, 추적관찰 12주±7일…소아·청소년 대상 보호자 동의·눈가림 고려사항 포함"
+    ],
+    "en": [
+     "NIFDS issued a new guidance (No. 1576-01) on clinical trial design for digital therapeutic software for tic disorders (Dec. 22)",
+     "Prospective, multicenter, randomized, double-blind superiority design with 1:1 sham-device control; example primary endpoint is the change in YGTSS-TTSS score",
+     "Example schedule: 10 weeks (±7 days) intervention and 12 weeks (±7 days) follow-up; includes pediatric and guardian consent considerations"
     ]
    }
   },
