@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "generator": "bin/modu (KT 이음큐브 ieum / SKT 에이닷올 adot)",
-  "count": 60,
+  "count": 63,
   "categories": [
     {
       "key": "mental",
@@ -20,6 +20,60 @@
     }
   ],
   "items": [
+    {
+      "id": "sportschosun-2026-12-25-osa-htn",
+      "date": "2026-12-25",
+      "cat": "mental",
+      "source": "스포츠조선",
+      "url": "https://www.sportschosun.com/life/2026-12-25/202612250100145130010889",
+      "title": {
+        "ko": "혈압약 먹어도 안 떨어지는 혈압…'수면무호흡' 의심해봐야",
+        "en": "Resistant Hypertension Despite Medication May Point to Sleep Apnea"
+      },
+      "summary": {
+        "ko": "여러 혈압약을 복용해도 조절되지 않는 고혈압 환자에서 심한 코골이·수면 중 호흡 중단·주간 졸림이 동반되면 수면무호흡을 점검해야 한다는 임상 주의 내용을 다뤘다.",
+        "en": "Reports clinical advice that patients with uncontrolled hypertension despite multiple medications should be evaluated for obstructive sleep apnea when snoring, breathing pauses, or daytime sleepiness coexist."
+      },
+      "points": {
+        "ko": [
+          "수면 중 반복적인 호흡 차단은 산소 부족과 교감신경 활성 반응을 유발해 혈압 상승을 지속시킨다.",
+          "비만은 수면무호흡과 고혈압 모두에 직접 영향을 미쳐 수면·체중 통합 관리가 필요하다.",
+          "환자 본인이 수면 중 증상을 놓치기 쉬워 가족이 관찰한 코골이·무호흡 양상이 진료 단서가 된다."
+        ],
+        "en": [
+          "Repeated nocturnal airway obstruction triggers hypoxia and sympathetic surges that sustain elevated blood pressure.",
+          "Obesity directly drives both sleep apnea and hypertension, requiring integrated sleep and weight management.",
+          "Family observations of snoring and breathing pauses provide key diagnostic clues since patients may not notice them."
+        ]
+      }
+    },
+    {
+      "id": "chosunbiz-2026-12-24-lumenthera-ai",
+      "date": "2026-12-24",
+      "cat": "digital",
+      "source": "조선비즈",
+      "url": "https://biz.chosun.com/it-science/ict/2026/12/24/LFLTPURAQ5FUZG3WNYX3CXXTFU",
+      "title": {
+        "ko": "세일즈포스, 루멘테라에 '태블로' 공급…데이터 활용 고도화 지원",
+        "en": "Salesforce Supplies Tableau to Lumenthera to Advance Healthcare Data Analytics"
+      },
+      "summary": {
+        "ko": "디지털 헬스케어 기업 루멘테라가 태블로를 도입하고 국내 약국 약 74%(1만9,000곳 이상)와 연결된 B2B 플랫폼 '플랫팜' 기반 AI 영업 지원 시제품을 개발했다.",
+        "en": "Digital healthcare firm Lumenthera adopted Tableau and built an AI-based sales-support prototype on its B2B platform Platpharm, connecting over 19,000 Korean pharmacies (about 74% nationwide)."
+      },
+      "points": {
+        "ko": [
+          "루멘테라는 데이터 분석 플랫폼 '태블로(Tableau)'를 도입해 AI 기반 'AI 플랫팜 세일즈' 시제품을 개발했다.",
+          "운영 중인 의약품 B2B 플랫폼 '플랫팜'에는 국내 약국 약 74%(1만9,000곳 이상)와 94개 파트너사가 입점해 있다.",
+          "디지털 헬스케어·제약 유통 데이터 분석과 AI 영업 지원 결합 사례다."
+        ],
+        "en": [
+          "Lumenthera adopted Tableau to build a prototype AI sales-support service called AI Platpharm Sales.",
+          "Its pharmaceutical B2B platform Platpharm links more than 19,000 Korean pharmacies (about 74%) and 94 partners.",
+          "Highlights the integration of data analytics and AI assistance in healthcare distribution."
+        ]
+      }
+    },
     {
       "id": "2026-12-24-sedaily-tertiary-hospitals-6th",
       "date": "2026-12-24",
@@ -368,6 +422,33 @@
           "Kim Ki-nam of the Jeonnam Social Service Agency won the MOHW Minister's Award on Dec. 23 at the 2026 regional social service investment project conference",
           "The project linked AI care robot 'Hyodol', telemedicine and nutrition support on four islands: Sisan (Goheung), Soan (Wando), Sangjo (Jindo) and Jangsan (Sinan)",
           "Recognized for building an ICT-based care service model for island residents with limited access to medical and care services"
+        ]
+      }
+    },
+    {
+      "id": "mfds-2026-12-22-dtx-tic",
+      "date": "2026-12-22",
+      "cat": "policy",
+      "source": "식품의약품안전처",
+      "url": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16056",
+      "title": {
+        "ko": "[식약처 가이드라인] 디지털의료기기(치료용 소프트웨어)의 임상시험 설계 시 고려사항: 틱장애",
+        "en": "[MFDS Guideline] Considerations for Clinical Trial Design of Digital Medical Devices (Therapeutic Software): Tic Disorder"
+      },
+      "summary": {
+        "ko": "식품의약품안전처가 틱장애 대상 디지털의료기기(치료용 소프트웨어, DTx) 임상시험 설계 시 고려사항을 담은 민원인 안내서를 제정·배포했다.",
+        "en": "The Ministry of Food and Drug Safety (MFDS) released a guidance document outlining clinical trial design considerations for therapeutic software digital medical devices targeting tic disorder."
+      },
+      "points": {
+        "ko": [
+          "대상 질환은 틱장애로, 치료용 소프트웨어형 디지털의료기기(DTx) 임상시험 설계 기준을 안내한다.",
+          "민원인 안내서 형태로 식약처 공무원지침서·민원인안내서 게시판에 2026년 12월 22일 등록됐다.",
+          "디지털의료기기·정신·신경 분야 DTx 임상 프로토콜 및 허가 준비 시 참고할 공식 기준이다."
+        ],
+        "en": [
+          "Covers clinical trial design criteria for digital therapeutics (DTx) software targeting tic disorder.",
+          "Published as a regulatory guidance document on the MFDS guidance board on December 22, 2026.",
+          "Serves as an official reference for protocol design and regulatory approval of neuropsychiatric DTx."
         ]
       }
     },
@@ -1556,87 +1637,6 @@
           "Rural Development Administration and Ajou University tested the extract in mice",
           "Sleep latency -15% (2.7 min), sleep duration +70% (127 min)",
           "About 797,000 insomnia patients in 2025, up 19.2% from 2021"
-        ]
-      }
-    },
-    {
-      "id": "comisa-insomnia-apnea-2026-11-26",
-      "date": "2026-11-26",
-      "cat": "mental",
-      "source": "스포츠조선",
-      "url": "https://www.sportschosun.com/life/2026-11-26/202611260100165520015256",
-      "title": {
-        "ko": "불면증 환자 30~35%, 수면무호흡증 동반…통합 치료 권고",
-        "en": "30-35% of insomnia patients also have sleep apnoea, prompting calls for combined care"
-      },
-      "summary": {
-        "ko": "하나이비인후과병원 분석에서 불면증 환자의 30~35%가 수면무호흡증을 함께 겪는 것으로 나타났다. 두 질환이 서로 증상을 악화시키는 악순환을 만들어 한쪽만 치료하면 위험이 커질 수 있다. 불면증 인지행동치료(CBT-I)와 양압기 병행 같은 통합 치료가 권장된다.",
-        "en": "An analysis by Hana ENT Hospital found that 30-35% of insomnia patients also have sleep apnoea (COMISA). The two conditions can worsen each other, so treating only one may raise risk. Combined care, such as cognitive behavioural therapy for insomnia (CBT-I) alongside positive airway pressure, is recommended."
-      },
-      "points": {
-        "ko": [
-          "하나이비인후과병원 분석, 불면증 환자 30~35%가 수면무호흡증 동반(COMISA)",
-          "두 질환이 서로를 악화시키는 악순환, 한쪽만 치료하면 위험 커질 수 있어",
-          "CBT-I와 양압기 병행 등 통합 치료 권고"
-        ],
-        "en": [
-          "30-35% of insomnia patients also have sleep apnoea (COMISA)",
-          "Each condition can worsen the other; treating one alone may raise risk",
-          "CBT-I plus positive airway pressure recommended as combined care"
-        ]
-      }
-    },
-    {
-      "id": "mfds-ai-device-2026-11-16",
-      "date": "2026-11-16",
-      "cat": "digital",
-      "source": "전자신문",
-      "url": "https://www.etnews.com/20261116000274",
-      "title": {
-        "ko": "식약처, AI 의료기기 허가 넘어 시장 진입까지 규제·수가 연계 논의",
-        "en": "MFDS discusses linking approval and reimbursement for AI medical devices"
-      },
-      "summary": {
-        "ko": "식약처가 '혁신의료기기 정책 포럼 2026'을 열고 AI 의료기기의 허가부터 건강보험 적용, 사이버보안까지 시장 진입 전 과정을 잇는 방안을 논의했다. 통합심사와 특례, 심사 사례를 공유하며 신속한 제품화와 국민 치료 기회 확대를 목표로 한다.",
-        "en": "The Ministry of Food and Drug Safety held its 2026 Innovative Medical Device Policy Forum to discuss connecting the whole path to market for AI devices, from approval to health-insurance coverage and cybersecurity. Integrated review, special cases and review experience were shared, with the aim of faster commercialisation and wider access to treatment."
-      },
-      "points": {
-        "ko": [
-          "'혁신의료기기 정책 포럼 2026'에서 AI 의료기기 시장 진입 전 과정 논의",
-          "허가→건강보험 적용→사이버보안까지 통합심사·특례·심사 사례 공유",
-          "신속한 제품화와 국민 치료 기회 확대가 목표"
-        ],
-        "en": [
-          "Forum covered the full route to market for AI devices",
-          "Approval, reimbursement and cybersecurity discussed with integrated review and special cases",
-          "Aims at faster commercialisation and wider patient access"
-        ]
-      }
-    },
-    {
-      "id": "korea-china-traditional-medicine-ai-2026-11-05",
-      "date": "2026-11-05",
-      "cat": "policy",
-      "source": "이투데이",
-      "url": "https://www.etoday.co.kr/news/view/2644487",
-      "title": {
-        "ko": "한·중 전통의학 공동연구 확대…AI·데이터 협력도 강화",
-        "en": "Korea and China widen traditional-medicine research, adding AI and data cooperation"
-      },
-      "summary": {
-        "ko": "보건복지부와 중국 국가중의약관리국이 제19차 전통의학협력조정위원회에서 합의의사록을 서명했다. 전통의학 학술·연구 협력과 인력 교류에 더해 AI·데이터 기반 의료기술 협력체계를 새로 추진한다. 2027년 중국에서 제20차 회의를 열어 이행 상황을 점검한다.",
-        "en": "The Ministry of Health and Welfare and China's National Administration of Traditional Chinese Medicine signed agreed minutes at the 19th Traditional Medicine Cooperation Committee. Beyond academic and research cooperation and staff exchanges, the two sides will build a new cooperation framework for AI- and data-based medical technology. The 20th meeting, in China in 2027, will review progress."
-      },
-      "points": {
-        "ko": [
-          "복지부·중국 국가중의약관리국, 제19차 전통의학협력조정위원회에서 합의의사록 서명",
-          "학술·연구·인력 교류에 더해 AI·데이터 기반 의료기술 협력체계 신규 추진",
-          "2027년 중국에서 제20차 회의, 이행 상황 점검"
-        ],
-        "en": [
-          "Ministries signed agreed minutes at the 19th cooperation committee",
-          "AI- and data-based medical technology added to academic, research and staff exchanges",
-          "20th meeting in China in 2027 to review implementation"
         ]
       }
     }
