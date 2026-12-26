@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "generator": "bin/modu (KT 이음큐브 ieum / SKT 에이닷올 adot)",
-  "count": 63,
+  "count": 60,
   "categories": [
     {
       "key": "mental",
@@ -20,6 +20,60 @@
     }
   ],
   "items": [
+    {
+      "id": "2026-12-26-smtech-k-bio-digital-health-frontier",
+      "date": "2026-12-26",
+      "cat": "policy",
+      "source": "중소기업기술정보진흥원(TIPA)",
+      "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do?buclYy=&ancmId=S02886&buclCd=S9J03&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+      "title": {
+        "ko": "2027년 신성장 분야 혁신기업 육성 「제약바이오-디지털헬스 의료기기」 참여기업 모집공고 (마감 12/30)",
+        "en": "2027 New Growth Innovative Enterprise Program: Bio-Pharma & Digital Health Medical Devices (Deadline Dec 30)"
+      },
+      "summary": {
+        "ko": "중소기업기술정보진흥원(TIPA)이 K-제약바이오 프론티어(디지털헬스 의료기기) 참여기업을 2026년 12월 30일(수) 18:00까지 모집한다. 성장성·잠재력을 보유한 중소기업을 선정해 성장 디렉터 배정 전문 컨설팅 및 중기부·관계부처 지원사업 우대 혜택을 제공한다.",
+        "en": "TIPA is recruiting SMEs for the 2027 K-BioPharma Frontier (Digital Health Medical Devices) program through December 30, 2026 (18:00). Selected firms receive dedicated growth-director consulting and preferential treatment in related government support programs."
+      },
+      "points": {
+        "ko": [
+          "접수기간: 2026-12-07 ~ 2026-12-30(수) 18:00 (SMTECH 온라인 접수)",
+          "지원대상: 성장성·잠재력을 보유한 「중소기업기본법」상 중소기업",
+          "지원내용: 성장 디렉터 배정 컨설팅 및 중기부·관계부처 지원사업 우대"
+        ],
+        "en": [
+          "Application period: Dec 7 – Dec 30, 2026 (18:00) via SMTECH online portal",
+          "Eligibility: SMEs under the Framework Act on Small and Medium Enterprises with growth potential",
+          "Support: Dedicated growth director consulting and priority benefits in government programs"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-26-khidi-digital-medical-device-center",
+      "date": "2026-12-26",
+      "cat": "policy",
+      "source": "한국보건산업진흥원(KHIDI)",
+      "url": "https://www.khidi.or.kr/board/view?pageNum=1&rowCnt=10&no1=942&linkId=48958177&menuId=MENU01108&maxIndex=00489581779998&minIndex=00489510839998&schType=0&schText=&schStartDate=&schEndDate=&boardStyle=&categoryId=&continent=&country=",
+      "title": {
+        "ko": "디지털 의료기기 실증지원센터 전담기관 운영 모집 재공고 (~2027/01/15)",
+        "en": "Re-announcement: Recruiting Operating Agencies for Digital Medical Device Demonstration Support Centers (~Jan 15, 2027)"
+      },
+      "summary": {
+        "ko": "한국보건산업진흥원이 지방자치단체와 공공기관 등 컨소시엄을 대상으로 디지털 의료기기 실증·근거창출·사업화 전 과정을 지원하는 실증지원센터 전담기관 운영기관을 재공모한다. 접수기간은 2027년 1월 15일까지다.",
+        "en": "KHIDI re-announced recruitment of consortiums (local governments and public institutions) to operate Digital Medical Device Demonstration Support Centers covering full-cycle clinical demonstration and commercialization through January 15, 2027."
+      },
+      "points": {
+        "ko": [
+          "접수기간: 2026-12-16 ~ 2027-01-15 (지방자치단체 공문 제출)",
+          "지원대상: 지자체(광역·기초)와 공공기관·전문기관 등으로 구성된 컨소시엄",
+          "선정일정: 2027년 2월 초 평가·선정, 3월 중 협약 체결 및 선금 지급"
+        ],
+        "en": [
+          "Application period: Dec 16, 2026 – Jan 15, 2027 (official document submission by local government)",
+          "Eligibility: Consortiums of local governments and public/specialized institutions",
+          "Timeline: Evaluation and selection in early Feb 2027; agreement and advance payment in Mar 2027"
+        ]
+      }
+    },
     {
       "id": "sportschosun-2026-12-25-osa-htn",
       "date": "2026-12-25",
@@ -1583,60 +1637,6 @@
           "583 filings (45.8%) put Korea first in care-related age-tech patents",
           "AI, IoT, sensors and robots for health, safety and independence; Korea, China, Japan lead",
           "Global care-assist robot market projected at about USD 9.8bn by 2033"
-        ]
-      }
-    },
-    {
-      "id": "senior-centers-cognitive-gap-2026-12-02",
-      "date": "2026-12-02",
-      "cat": "mental",
-      "source": "세계일보",
-      "url": "https://www.segye.com/newsView/20261202503133",
-      "title": {
-        "ko": "경로당 많은 동네일수록 고립 노인의 기억력 저하 격차 작았다",
-        "en": "Where senior centres are plentiful, the cognitive gap for isolated older adults shrinks"
-      },
-      "summary": {
-        "ko": "국립중앙의료원 공동 연구팀이 65~84세 노인 13만 547명을 분석한 결과, 노인여가복지시설이 많은 지역일수록 사회적 고립에 따른 주관적 인지저하 격차가 작았다. 고립 노인의 인지저하 경험률은 35.7%로 비고립층(28.8%)보다 6.9%p 높았지만, 시설이 많은 지역에서는 격차가 1.2%p까지 줄었다. 농촌 지역에서 이런 효과가 더 뚜렷했다.",
-        "en": "A National Medical Center research team analysed 130,547 people aged 65-84 and found that the gap in subjective cognitive decline between socially isolated and non-isolated older adults was smaller where more senior leisure and welfare facilities exist. Isolated adults reported cognitive decline at 35.7% versus 28.8% for others, a 6.9-point gap that narrowed to 1.2 points in facility-rich areas; the effect was clearer in rural regions."
-      },
-      "points": {
-        "ko": [
-          "국립중앙의료원 공동 연구팀, 65~84세 노인 13만 547명 분석",
-          "고립 노인 주관적 인지저하 35.7% vs 비고립 28.8%, 시설 많은 지역은 격차 1.2%p",
-          "노인여가복지시설의 완충 효과는 농촌에서 더 뚜렷"
-        ],
-        "en": [
-          "130,547 people aged 65-84 analysed by a National Medical Center team",
-          "Subjective cognitive decline 35.7% vs 28.8%; gap down to 1.2 points where facilities are numerous",
-          "The buffering effect of senior facilities was stronger in rural areas"
-        ]
-      }
-    },
-    {
-      "id": "girincho-sleep-2026-11-27",
-      "date": "2026-11-27",
-      "cat": "mental",
-      "source": "서울경제",
-      "url": "https://www.sedaily.com/article/20120075",
-      "title": {
-        "ko": "기린초 추출물, 수면 유도 15% 단축·수면 시간 70% 증가",
-        "en": "Rhodiola kirilowii extract cuts sleep latency 15% and lengthens sleep 70% in mice"
-      },
-      "summary": {
-        "ko": "농촌진흥청과 아주대 연구진이 기린초 추출물의 수면 유도 효과를 생쥐 실험에서 확인했다. 기린초 투여군은 수면 유도 시간이 15%(2.7분) 줄고 수면 시간이 70%(127분) 늘었다. 건강보험심사평가원 통계로 2025년 불면증 진료 환자는 약 79.7만 명으로 2021년보다 19.2% 늘었다.",
-        "en": "Researchers from the Rural Development Administration and Ajou University confirmed a sleep-inducing effect of Rhodiola kirilowii extract in mice. Treated animals fell asleep 15% faster (2.7 minutes) and slept 70% longer (127 minutes). Insomnia patients treated in 2025 numbered about 797,000, up 19.2% from 2021, according to Health Insurance Review and Assessment Service data."
-      },
-      "points": {
-        "ko": [
-          "농촌진흥청·아주대, 기린초 추출물의 수면 유도 효과를 생쥐 실험에서 확인",
-          "수면 유도 시간 15%(2.7분) 단축, 수면 시간 70%(127분) 증가",
-          "2025년 불면증 진료 환자 약 79.7만 명, 2021년 대비 19.2% 증가"
-        ],
-        "en": [
-          "Rural Development Administration and Ajou University tested the extract in mice",
-          "Sleep latency -15% (2.7 min), sleep duration +70% (127 min)",
-          "About 797,000 insomnia patients in 2025, up 19.2% from 2021"
         ]
       }
     }
