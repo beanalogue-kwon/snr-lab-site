@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "generator": "bin/modu (KT 이음큐브 ieum / SKT 에이닷올 adot)",
   "count": 60,
   "categories": [
@@ -20,6 +20,33 @@
     }
   ],
   "items": [
+    {
+      "id": "2026-12-29-sedaily-wearable-hospital",
+      "date": "2026-12-29",
+      "cat": "digital",
+      "source": "서울경제",
+      "url": "https://www.sedaily.com/article/20131875",
+      "title": {
+        "ko": "손목시계가 수면질환 잡고 신발은 낙상 위험 읽어…'입는 병원'의 탄생",
+        "en": "A Watch That Catches Sleep Apnea and Shoes That Read Fall Risk: The Rise of the 'Hospital You Wear'"
+      },
+      "summary": {
+        "ko": "AI와 결합한 웨어러블 기기가 단순 건강 기록을 넘어 질병 예측과 재활·경과 관찰을 수행하는 '입는 병원' 시대로 접어들고 있다는 기사다. 삼성전자 갤럭시 워치의 수면 무호흡증 감지 기능은 미국 스탠퍼드 의과대학과의 임상에서 병원 수면다원검사의 94% 이상 수준을 보였고, LG전자는 의료용 디스플레이를 통해 재택 환자 원격 모니터링 플랫폼으로 사업을 확장하고 있다. CES 2027 혁신상에서는 슈올즈의 낙상·치매 위험 감지 AI 신발(최고혁신상), HL클레무브의 보행 보조기 '워케인', 세라젬 AI 침대, 서지너스의 1분 단위 웨어러블 체온계, 알고케어의 표정·목소리 기반 우울증 신호 영양제 조제기 등이 선정됐다. 캐나다 마이언트는 원단에 전극을 심은 스마트 의류 '스키인 2'로, 로레알은 30초 피부 노화 분석 기술로 각각 혁신상을 받았다.",
+        "en": "Wearable devices combined with AI are moving beyond simple health tracking toward predicting disease and monitoring rehabilitation, giving rise to the 'hospital you wear'. Samsung's Galaxy Watch sleep apnea detection matched more than 94% of in-hospital polysomnography in a clinical study with Stanford University School of Medicine, and LG Electronics is expanding into remote home-patient monitoring via medical displays. At the CES 2027 Innovation Awards, winners included Shoelz's AI shoes that detect fall and dementia risk (Best of Innovation), HL Klemove's walking aid 'Weken', Ceragem's AI bed, Surginus's wearable thermometer measuring temperature every minute, and Algocare's supplement dispenser that reads depression signals from facial expressions and voice. Canada's Myant won for its smart garment 'SKIIN 2' with electrodes woven into fabric, and L'Oreal for 30-second skin aging analysis."
+      },
+      "points": {
+        "ko": [
+          "삼성 갤럭시 워치 수면무호흡 감지, 스탠퍼드 임상서 병원 수면다원검사 대비 94% 이상 수준",
+          "CES 2027 혁신상에 낙상·치매 위험 감지 AI 신발(최고혁신상), 보행 보조기, AI 침대, 웨어러블 체온계 등 등장",
+          "LG전자는 재택 환자 원격 모니터링으로 확장…웨어러블이 '기록'에서 '예측·관찰'로 이동"
+        ],
+        "en": [
+          "Galaxy Watch sleep apnea detection reached 94%+ of hospital polysomnography accuracy in a Stanford clinical study",
+          "CES 2027 Innovation Awards feature fall- and dementia-risk-detecting AI shoes (Best of Innovation), walking aids, AI beds and wearable thermometers",
+          "LG Electronics expands into remote home-patient monitoring as wearables shift from recording to predicting and monitoring"
+        ]
+      }
+    },
     {
       "id": "2026-12-28-segye-youth-mental-health",
       "date": "2026-12-28",
@@ -44,6 +71,249 @@
           "Youth depression in Seoul and Gyeonggi is worsening faster than elsewhere, driven by exam competition, fear of mistakes and suspicion of AI cheating",
           "Teen suicide rate hit 8.6 per 100,000 in 2025 (+7.5% y/y, highest on record); intentional self-harm hospitalizations ages 13-18 are 2.5x the level of 10 years ago",
           "Parental consent limits for minors and 2-3 year pediatric psychiatry waits block care linkage; district-level data and a rapid urgent-care pathway are called for"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-mohw-shared-decoction-room-reform",
+      "date": "2026-12-28",
+      "cat": "policy",
+      "source": "보건복지부",
+      "url": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&act=view&list_no=1493340",
+      "title": {
+        "ko": "인증 없는 약침제 한의원 공동이용 제한, 한약 공동이용탕전실 8년 만에 대대적 제도개선 추진",
+        "en": "MOHW Moves to Mandate Certification of Shared Herbal Decoction Rooms, Restrict Uncertified Pharmacopuncture Sharing"
+      },
+      "summary": {
+        "ko": "보건복지부가 12월 28일 보도자료를 내고 한방 의료기관의 공동이용탕전실 제도개선 방안을 마련해 추진한다고 밝혔다. 인증제가 자율참여로 운영돼 전체 공동이용탕전실 129개소 중 인증시설이 26개소(20.2%, 2026년 12월 기준)에 그친 데 따른 조치다. 주요 내용은 ① 약침제 공동이용탕전실 인증 의무화(일정 시설기준을 갖춘 탕전실에서 조제한 약침제만 의료기관 간 공동이용 허용, 경과기간 부여) ② 인증 등급 다양화·맞춤형 자문·사후평가 완화 및 우수기관 포상 ③ 약침제·환제 중심의 품질관리와 QR을 통한 첩약정보 제공 ④ 사전조제 등 운영·관리 기준 마련 ⑤ 법적 근거 마련 추진이다. 경희대학교 산학협력단 연구(2026년 6~12월)와 한의학계 의견 수렴을 토대로 마련했다.",
+        "en": "The Ministry of Health and Welfare said in a Dec. 28 press release that it will push a comprehensive reform of shared herbal decoction rooms used by Korean medicine clinics. The move follows slow uptake of the voluntary certification system, with only 26 of 129 shared rooms certified (20.2% as of December 2026). The plan would (1) make certification mandatory for shared rooms producing pharmacopuncture, allowing sharing only of pharmacopuncture prepared in rooms meeting facility standards, with a transition period; (2) diversify certification grades and offer tailored consulting, relaxed follow-up criteria and rewards for top facilities; (3) shift quality control toward pharmacopuncture and pill preparations and provide prescription information via QR codes; (4) set rules on pre-preparation; and (5) establish a legal basis. It draws on a Kyung Hee University study (June-December 2026) and input from the Korean medicine community."
+      },
+      "points": {
+        "ko": [
+          "복지부, 공동이용탕전실 제도개선 방안 발표…약침제 공동이용탕전실 인증 의무화 추진(12/28 보도자료)",
+          "전체 129개소 중 인증시설 26개소(20.2%)에 그쳐…인증 등급 다양화·맞춤형 자문·우수기관 포상으로 참여 유도",
+          "약침제·환제 중심 품질관리 강화, QR 첩약정보 제공, 사전조제 기준 및 법적 근거 마련 추진"
+        ],
+        "en": [
+          "MOHW announces reform of shared herbal decoction rooms, moving to mandate certification for pharmacopuncture-producing rooms (Dec. 28)",
+          "Only 26 of 129 rooms (20.2%) certified; graded certification, tailored consulting and rewards planned to boost participation",
+          "Stronger quality control for pharmacopuncture and pills, QR prescription information, rules on pre-preparation and a legal basis"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-mohw-irb-certified-166",
+      "date": "2026-12-28",
+      "cat": "policy",
+      "source": "보건복지부",
+      "url": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&act=view&list_no=1493350",
+      "title": {
+        "ko": "기관생명윤리위원회(IRB) 인증 기관 166개소로 확대…연구대상자 보호 강화",
+        "en": "Korea Expands Certified IRB Institutions to 166 to Strengthen Research Participant Protection"
+      },
+      "summary": {
+        "ko": "보건복지부와 국가생명윤리정책원이 2026년 기관생명윤리위원회(IRB) 평가·인증 결과 11개 기관이 신규 인증을 받아 인증기관이 2025년 156개소에서 166개소로 늘었다고 12월 28일 밝혔다. 유효기간 3년이 도래한 60개소는 재인증했으며, 유형별로는 의료기관 104개소(62.7%)·대학 56개소(33.7%)·연구기관 등 6개소(3.6%)다. 인증기관은 다른 IRB 업무를 위탁받을 수 있고, 급성기 병원은 의료기관 인증평가 '임상연구관리' 기준에서 '상'을 받으며, 보건의료기술 연구개발사업 신규과제 주관기관 신청 시 0.5점 가점이 주어진다. 복지부는 2027년 맞춤 컨설팅 시범사업을 5개에서 10개 내외로 확대한다.",
+        "en": "The Ministry of Health and Welfare and the National Institute for Bioethics Policy said on Dec. 28 that 11 institutions newly received IRB certification in the 2026 evaluation, raising the number of certified IRBs from 156 in 2025 to 166. Sixty institutions whose three-year certification expired were recertified; by type, there are 104 medical institutions (62.7%), 56 universities (33.7%) and 6 research institutes (3.6%). Certified IRBs may take on other institutions' IRB work, receive the top grade in the clinical research management criterion of hospital accreditation, and get a 0.5-point bonus when applying as a host institution for new health technology R&D projects. MOHW will expand its 2027 tailored consulting pilot from 5 to about 10 institutions."
+      },
+      "points": {
+        "ko": [
+          "복지부·국가생명윤리정책원, 2026년 IRB 평가·인증 결과 발표…신규 11개소 인증으로 총 166개소(2025년 156개소)",
+          "재인증 60개소…의료기관 104개소·대학 56개소·연구기관 등 6개소",
+          "인증기관은 타 기관 IRB 업무 위탁 가능, 보건의료기술 R&D 신규과제 주관기관 신청 시 0.5점 가점"
+        ],
+        "en": [
+          "MOHW and NIBP announce 2026 IRB evaluation results: 11 new certifications bring the total to 166 (from 156 in 2025)",
+          "60 institutions recertified; 104 medical institutions, 56 universities, 6 research institutes",
+          "Certified IRBs can take on other institutions' reviews and get a 0.5-point bonus as host of new health technology R&D projects"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-mfds-rwe-guideline",
+      "date": "2026-12-28",
+      "cat": "policy",
+      "source": "식품의약품안전처",
+      "url": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16065",
+      "title": {
+        "ko": "[식약처 가이드라인] 의료기기의 실사용증거(RWE) 적용에 대한 가이드라인",
+        "en": "[MFDS Guideline] Guideline on the Application of Real-World Evidence (RWE) for Medical Devices"
+      },
+      "summary": {
+        "ko": "식약처가 '의료기기 허가·신고·심사 등에 관한 규정' 개정(2026년 4월 28일)으로 실사용증거(RWE) 적용 범위가 확대됨에 따라 실사용정보(RWD)와 RWE 요건을 구체화한 민원인 안내서(안내서-0934-03)를 개정·배포했다(고시일 12월 23일, 등록일 12월 28일). 안내서는 전자의무기록(EMR)·전자건강기록(EHR), 건강보험 청구데이터, 레지스트리, 건강 모니터링 의료기기 데이터, 환자보고결과(PRO) 등 RWD의 범위와 관련성·신뢰성 평가 기준, 연구설계와 연구계획서·결과보고서 문서화 방법을 제시한다. RWE는 의료기기의 안전성·유효성 입증을 위한 주요 근거, 보완 근거 또는 외부대조군으로 활용할 수 있으며, 목적별 역할과 제출자료 요건·불확실성 해결방안을 함께 제시해야 한다.",
+        "en": "MFDS revised its guidance on real-world evidence for medical devices (No. 0934-03; announced Dec. 23, posted Dec. 28) after a revision of the Medical Device Permitting, Notification and Review Regulation (Apr. 28, 2026) broadened the scope of RWE. The document specifies the scope of real-world data (EMR/EHR, health insurance claims, registries, health-monitoring device data, patient-reported outcomes) and criteria for assessing relevance and reliability, and describes study design and documentation through protocols and reports. RWE may serve as primary evidence, supportive evidence or an external control for safety and efficacy; its role by purpose, data submission requirements and plans to address uncertainty must be presented together."
+      },
+      "points": {
+        "ko": [
+          "식약처, '의료기기의 실사용증거(RWE) 적용에 대한 가이드라인' 개정(안내서-0934-03, 2026.12.23 고시·12.28 등록)",
+          "규정 개정('26.4.28)으로 확대된 RWE 적용 범위에 맞춰 RWD·RWE 요건 구체화",
+          "RWD 관련성·신뢰성 평가, 연구설계와 계획서·보고서 문서화, 주요 근거·보완 근거·외부대조군 활용 기준 제시"
+        ],
+        "en": [
+          "MFDS revises the guideline on real-world evidence for medical devices (No. 0934-03; announced Dec. 23, posted Dec. 28, 2026)",
+          "Specifies RWD and RWE requirements following the broader scope under the Apr. 28, 2026 regulation revision",
+          "Covers relevance and reliability assessment, study design and protocol/report documentation, and use as primary, supportive evidence or external control"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-mfds-obesity-digital-device-trials",
+      "date": "2026-12-28",
+      "cat": "policy",
+      "source": "식품의약품안전처",
+      "url": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16064",
+      "title": {
+        "ko": "[식약처 가이드라인] 비만치료제 병용 디지털의료기기의 임상시험 설계 시 고려사항",
+        "en": "[MFDS Guideline] Considerations for Clinical Trial Design of Digital Medical Devices Used with Anti-Obesity Drugs"
+      },
+      "summary": {
+        "ko": "식약처가 기허가 비만치료제(GLP-1 계열 등)와 병용해 체중감소 효과 개선을 목표로 하는 디지털의료기기의 임상시험 설계 시 고려사항을 담은 민원인 안내서(안내서-1582-01)를 12월 28일 제정·배포했다. 안내서는 일차 유효성 평가변수로 체중변화율을 고려하되 대조군(대조기기 sham 병용군 또는 비만치료제 단독군)과의 군 간 차이 및 임상적 유의성(MCID 등)을 함께 평가하도록 하고, GLP-1 계열 의약품의 증량·유지 단계를 고려한 치료 기간 설정, 층화 무작위배정과 눈가림, FAS/PPS/SS 분석군, 이상사례·디지털의료기기 이상반응(ADE) 안전성 평가, 결측치 다중대체 등을 제시한다. 식약처 지능형융합의료기기과가 담당했다.",
+        "en": "MFDS issued on Dec. 28 a guidance document (No. 1582-01) on clinical trial design for digital medical devices used together with approved anti-obesity drugs (such as GLP-1 agents) to improve weight loss. It suggests weight change rate as the primary efficacy endpoint, evaluated together with the between-group difference versus a control (sham-device add-on or drug alone) and clinical significance such as MCID. It also covers treatment duration reflecting GLP-1 titration and maintenance phases, stratified randomization and blinding, FAS/PPS/SS analysis sets, safety assessment of adverse events and adverse device effects (ADE), and multiple imputation for missing data. The guideline was prepared by MFDS's Intelligent Convergence Medical Devices Division."
+      },
+      "points": {
+        "ko": [
+          "식약처, '비만치료제 병용 디지털의료기기의 임상시험 설계 시 고려사항' 민원인 안내서 제정(안내서-1582-01, 2026.12.28)",
+          "일차 평가변수는 체중변화율…대조기기(sham) 병용군 또는 비만치료제 단독군과의 군 간 차이·임상적 유의성(MCID) 종합 평가",
+          "GLP-1 계열 증량·유지 단계를 반영한 치료 기간, 무작위배정·눈가림, 이상사례·기기 이상반응(ADE) 안전성 평가 제시"
+        ],
+        "en": [
+          "MFDS issues guidance on clinical trial design of digital medical devices combined with anti-obesity drugs (No. 1582-01, Dec. 28, 2026)",
+          "Primary endpoint: weight change rate, assessed with between-group difference vs. sham add-on or drug alone and clinical significance (MCID)",
+          "Covers GLP-1 titration and maintenance-based treatment duration, randomization and blinding, and adverse event/device effect (ADE) safety assessment"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-khidi-innovative-device-pilot-2027",
+      "date": "2026-12-28",
+      "cat": "policy",
+      "source": "한국보건산업진흥원",
+      "url": "https://www.khidi.or.kr/board/view?pageNum=1&rowCnt=10&no1=943&linkId=48958550&menuId=MENU01108&maxIndex=00489585509998&minIndex=00489519469998&schType=0&schText=&schStartDate=&schEndDate=&boardStyle=&categoryId=&continent=&country=",
+      "title": {
+        "ko": "2027년도 혁신의료기기 시범보급 지원사업 참여기관 모집 공고 (마감 2027-02-05 13:00)",
+        "en": "KHIDI Calls for Participants in 2027 Innovative Medical Device Pilot Distribution Program (Due Feb 5, 2027)"
+      },
+      "summary": {
+        "ko": "한국보건산업진흥원이 공고 제2026-316호로 2027년도 혁신의료기기 시범보급 지원사업 참여기관을 12월 28일 공고했다. 자유공모형으로, 혁신의료기기를 사용하는 의료기관(주관기관)과 혁신의료기기를 제공하는 제조기업(참여기업)으로 구성된 컨소시엄이 지원 대상이다. 모집 기간은 2026년 12월 28일부터 2027년 2월 5일 13시까지이며, 공고문과 신청서·운영지침은 진흥원 사업공고 게시판에서 내려받을 수 있다.",
+        "en": "The Korea Health Industry Development Institute (KHIDI) announced on Dec. 28 (Notice No. 2026-316) the call for participants in the 2027 Innovative Medical Device Pilot Distribution Program. Under an open call, eligible applicants are consortiums of a host medical institution that uses an innovative medical device and a participating manufacturer that supplies it. Applications are accepted from Dec. 28, 2026 until 13:00 on Feb. 5, 2027, with the notice, application forms and operation guidelines available on KHIDI's business announcement board."
+      },
+      "points": {
+        "ko": [
+          "한국보건산업진흥원, '2027년도 혁신의료기기 시범보급 지원사업' 참여기관 모집 공고(공고 제2026-316호, 2026.12.28)",
+          "자유공모형…혁신의료기기 사용 의료기관(주관기관) + 제조기업(참여기업) 컨소시엄 지원",
+          "마감 2027년 2월 5일(금) 13:00"
+        ],
+        "en": [
+          "KHIDI announces 2027 Innovative Medical Device Pilot Distribution Program (Notice No. 2026-316, Dec. 28, 2026)",
+          "Open call: consortiums of a host medical institution using the device and a participating manufacturer",
+          "Deadline: Feb. 5, 2027 (Fri), 13:00"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-khan-jejuair-families-mental-health",
+      "date": "2026-12-28",
+      "cat": "mental",
+      "source": "경향신문",
+      "url": "https://www.khan.co.kr/article/202612280600005",
+      "title": {
+        "ko": "[제주항공 참사2년] \"재개항 걸림돌\" 공격받는 유족들…아물지 않은 상처에 국가가 '2차 가해'",
+        "en": "Jeju Air Disaster Two Years On: Bereaved Families Blamed as 'Obstacle' and Facing Secondary Harm"
+      },
+      "summary": {
+        "ko": "제주항공 여객기 참사 2주기를 앞두고 무안공항 재개항을 둘러싼 갈등 속에서 유족들이 '재개항 걸림돌'이라는 비난에 시달리고 있다는 현장 취재가 12월 28일 보도됐다. 전라남도광역정신건강복지센터가 유족 268명을 대상으로 지난해 12월부터 올해 3월까지 실시한 '12·29 여객기 참사 유가족 코호트 연구 보고서'에 따르면, 배우자·부모·자녀를 잃은 유족 100명 중 63명(63%)이 '유가족이라는 사실을 숨기고 싶다'고 답했고 82%는 '다른 사람을 만나는 데 어려움을 느낀다', 73%는 사회활동이 줄었다고 했다. 우울·불안·외상후스트레스·애도 등 정신건강 고위험군 비율은 참사 12~15개월 시점에 일부 감소했지만 여전히 높은 수준이며, 적절한 지원 주체로 정부를 꼽은 유족은 전체 268명 중 4명(1.5%)에 그쳤다. 내년 피해구제 예산은 올해 13억원에서 7억원으로 47.1% 축소됐다.",
+        "en": "A Dec. 28 report from the scene describes bereaved families of the Jeju Air crash being blamed as an 'obstacle' to reopening Muan Airport ahead of the second anniversary. According to the Jeollanam-do Community Mental Health Center's cohort study of 268 bereaved family members conducted from December last year to March this year, 63 of 100 who lost a spouse, parent or child said they want to hide that they are a victim's family, 82% find it difficult to meet other people, and 73% said their social activities have decreased. Rates of high-risk mental health indicators such as depression, anxiety and PTSD fell somewhat at 12-15 months but remained high, and only 4 of 268 (1.5%) named the government as a source of adequate support. Next year's victim relief budget was cut 47.1% from 1.3 billion to 700 million won."
+      },
+      "points": {
+        "ko": [
+          "제주항공 참사 2주기…무안공항 재개항 갈등 속 유족들 '2차 가해' 호소",
+          "유족 코호트 연구: 배우자·부모·자녀 잃은 유족 82%가 대인관계 어려움, 63%는 유족임을 숨기고 싶어 해",
+          "우울·불안·PTSD 고위험군 비율 시간이 지나도 높은 수준…정부 지원 적절했다는 유족은 1.5%뿐"
+        ],
+        "en": [
+          "Two years after the Jeju Air crash, bereaved families say they face 'secondary harm' amid the Muan Airport reopening dispute",
+          "Cohort study: 82% of those who lost a spouse, parent or child find meeting people difficult; 63% want to hide their status",
+          "Rates of high-risk depression, anxiety and PTSD remain high over time; only 1.5% of families named the government's support as adequate"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-etoday-medical-ai-reimbursement",
+      "date": "2026-12-28",
+      "cat": "digital",
+      "source": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2666056",
+      "title": {
+        "ko": "수가체계에 발목 잡힌 의료AI…\"건보 정식 등재·유연한 보상 필요\"",
+        "en": "Medical AI Held Back by Fee Schedule: Calls for Formal Health Insurance Listing and Flexible Reimbursement"
+      },
+      "summary": {
+        "ko": "12월 28일 서울 여의도 국회의원회관에서 이인영·남인순 의원이 공동 주최하고 한국의료기기산업협회가 주관해 '의료 AI의 지속가능한 발전과 국민 의료혁신을 위한 건강보험 정식등재 방안' 토론회가 열렸다. 국내 의료AI 기업들이 기술 개발과 인허가를 넘어 상용화 단계에 진입했지만 건강보험 정식 등재와 수가 보상체계가 없어 안정적 수익 창출에 어려움을 겪는다는 지적이 나왔다. 연세대 신재용 교수는 '수가 진입은 쉽게 하고 퇴출은 신속하게, 보상은 유연하게' 하는 구조를 제안했고, 뷰노 이예하 대표는 임상적 유효성과 경제성을 입증한 기술에 합당한 가치를 인정하고 명확하고 객관적인 평가 기준을 마련할 것을 요구했다. 보건복지부 공인식 건강보험지불혁신추진단장은 의료AI 특성을 반영한 정식 등재 제도 설계와 의료기관의 임상적 성과를 보상하는 체계를 두 축으로 논의를 진행 중이라고 밝혔다.",
+        "en": "On Dec. 28, a forum on formal health insurance listing for medical AI was held at the National Assembly Members' Hall in Yeouido, co-hosted by lawmakers Lee In-young and Nam In-soon and organized by the Korea Medical Devices Industry Association. Participants noted that Korean medical AI firms have moved past development and licensing into commercialization but lack a formal national health insurance listing and fee schedule for stable revenue. Yonsei University professor Shin Jae-yong proposed 'easy entry, fast exit, flexible reimbursement', while VUNO CEO Lee Ye-ha called for valuing technologies that prove clinical and cost effectiveness and for clear, objective evaluation criteria. The Ministry of Health and Welfare's Hong In-sik, head of the health insurance payment innovation team, said the ministry is discussing two tracks: a listing system reflecting medical AI's characteristics, and a payment system rewarding clinical and patient-centered outcomes."
+      },
+      "points": {
+        "ko": [
+          "국회 토론회서 \"의료AI, 혁신의료기술 선진입 넘어 건보 정식 등재가 관건\" 지적(12/28)",
+          "학계·업계 \"수가 진입은 쉽게, 퇴출은 신속하게, 보상은 유연하게\"…임상적 유효성·비용효과성 개별 평가 요구",
+          "복지부 \"의료AI 특성 반영 정식 등재 제도 설계 + 성과 기반 보상체계, 두 축으로 검토 중\""
+        ],
+        "en": [
+          "Forum in the National Assembly notes that medical AI's next hurdle after innovative technology entry is formal health insurance listing (Dec. 28)",
+          "Academia and industry call for easy entry, fast exit and flexible reimbursement, with value assessed on clinical and cost effectiveness",
+          "MOHW says it is reviewing two tracks: a medical-AI-specific listing system and outcome-based payment"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-etoday-kma-seven-bad-laws",
+      "date": "2026-12-28",
+      "cat": "policy",
+      "source": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2665842",
+      "title": {
+        "ko": "김택우 의협회장 \"7대 의료악법 저지 총력…입법폭주 멈춰야\" [신년사]",
+        "en": "KMA President Vows All-Out Fight Against 'Seven Medical Bad Laws' in New Year Address"
+      },
+      "summary": {
+        "ko": "대한의사협회 김택우 회장이 12월 28일 신년사에서 한의사 엑스레이 허용법, 성분명 처방 강제화법, 비급여 통제법, 건보공단 특사경법, 검체검사 위·수탁 제도, 비대면진료 허용법, 면허취소법을 '7대 의료악법'으로 규정하고 저지 투쟁을 선포했다. 오는 1월 17일 서울 대한문 앞에서 '입법폭주 7대 악법 저지 전국의사총궐기대회'를 열 예정이며 정부와 국회에 일방적 입법 중단을 촉구했다. 또한 인공지능과 새 제도의 기준은 의사가 먼저 세우겠다고 밝혔다.",
+        "en": "In a New Year address on Dec. 28, Korean Medical Association President Kim Taek-woo branded seven bills and policies as 'medical bad laws' — a bill allowing Korean medicine doctors to use X-rays, mandatory ingredient-name prescribing, non-covered service controls, a special judicial police unit at the National Health Insurance Service, the lab test consignment system, a bill permitting telemedicine, and a license revocation act — and declared an all-out fight against them. The KMA will hold a national doctors' rally in front of Daehanmun in Seoul on Jan. 17 and urged the government and National Assembly to stop one-sided legislation. He also said doctors will set the standards for AI and new systems first."
+      },
+      "points": {
+        "ko": [
+          "대한의사협회 김택우 회장, 신년사에서 한의사 엑스레이 허용법·비대면진료 허용법 등 '7대 의료악법' 저지 선포(12/28)",
+          "성분명 처방 강제화법, 비급여 통제법, 건보공단 특사경법, 검체검사 위·수탁 제도, 면허취소법도 포함",
+          "1월 17일 서울 대한문 앞 전국의사총궐기대회 예고…\"AI 등 새 제도 기준은 의사가 먼저 제시\""
+        ],
+        "en": [
+          "KMA President Kim Taek-woo declares a fight against 'seven medical bad laws', including the Korean-medicine X-ray bill and telemedicine bill (Dec. 28)",
+          "Also includes mandatory ingredient-name prescribing, non-covered service controls, NHIS special police, lab test consignment and license revocation",
+          "National doctors' rally at Daehanmun in Seoul on Jan. 17; he says doctors will set the standards for AI and new systems first"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-asiae-alzon-plus-fda-bdd",
+      "date": "2026-12-28",
+      "cat": "mental",
+      "source": "아시아경제",
+      "url": "https://www.asiae.co.kr/news/view.htm?idxno=2026122810371472836",
+      "title": {
+        "ko": "타임X AI \"'알츠온 플러스' 美 메디케어 급여 기대…FDA 혁신의료기기 지정 확보\"",
+        "en": "TimX AI's AlzOn+ Eyes Medicare Coverage After FDA Breakthrough Device Designation"
+      },
+      "summary": {
+        "ko": "타임X AI가 알츠하이머병 혈액검사 키트 '알츠온 플러스(AlzOn+)'의 미국 시장 진출에 속도를 낸다고 12월 28일 밝혔다. 미국 상원이 12월 20일(현지시간) FDA와 메디케어·메디케이드 서비스센터(CMS)가 추진해 온 혁신의료기기 신속 급여 제도(RAPID)를 법제화하는 법안을 통과하면서, 요건을 충족한 혁신의료기기는 FDA 시판허가 뒤 이르면 60~90일 안에 보험급여 여부가 결정될 수 있게 됐다. 알츠온 플러스는 지난 8월 FDA 의료기기·방사선보건센터(CDRH)로부터 혁신의료기기(BDD) 지정을 받았고, 적응증은 알츠하이머병과 다른 원인 치매의 감별을 돕는 50세 이상 성인 대상 진단 보조다. 멀티머검출시스템(MDS)으로 혈액 내 베타아밀로이드 응집 경향을 측정하며, 회사는 FDA 시판허가와 미국 현지법인 설립, CLIA 검사실 협력, 전향적 임상시험을 검토하고 있다.",
+        "en": "TimX AI said on Dec. 28 that it is accelerating the U.S. launch of AlzOn+, its blood test kit for Alzheimer's disease. The U.S. Senate passed on Dec. 20 (local time) a bill codifying RAPID, the rapid Medicare coverage pathway developed by the FDA and CMS, which could let qualifying breakthrough devices receive a Medicare coverage decision as soon as 60-90 days after FDA marketing authorization. AlzOn+ received FDA Breakthrough Device Designation from CDRH in August; its indication is a diagnostic aid for adults aged 50 and older to help distinguish Alzheimer's disease from other causes of dementia. It measures beta-amyloid aggregation tendency in blood using the company's Multi-mer Detection System (MDS), and the company is reviewing FDA marketing authorization, a U.S. subsidiary, partnerships with CLIA-certified labs and prospective clinical trials."
+      },
+      "points": {
+        "ko": [
+          "타임X AI, 알츠하이머 혈액검사 '알츠온 플러스' 미국 메디케어 급여 연계 기대",
+          "美 상원, FDA-CMS 혁신의료기기 신속급여(RAPID) 법제화…시판허가 후 60~90일 내 급여 결정 가능",
+          "지난 8월 FDA 혁신의료기기(BDD) 지정 확보…50세 이상 성인 대상 알츠하이머 vs 기타 치매 감별 보조"
+        ],
+        "en": [
+          "TimX AI's Alzheimer's blood test AlzOn+ eyes U.S. Medicare coverage",
+          "U.S. Senate codifies RAPID rapid coverage pathway, enabling a coverage decision 60-90 days after FDA authorization",
+          "AlzOn+ received FDA Breakthrough Device Designation in August as a diagnostic aid for distinguishing Alzheimer's from other dementias in adults 50+"
         ]
       }
     },
@@ -1367,276 +1637,6 @@
           "Bill No. 2224109 introduced to the 22nd National Assembly on Dec 18, 2026 by 12 lawmakers",
           "Introduces personal health data portability (Arts. 15–17) and a dedicated regulatory sandbox (Arts. 18–25)",
           "Sets pseudonymization limits, retention, third-party sharing, and institutional review (Arts. 11–14) plus EMR standardization (Arts. 26–27)"
-        ]
-      }
-    },
-    {
-      "id": "2026-12-19-seoul-dementia-acute-kidney-injury",
-      "date": "2026-12-19",
-      "cat": "mental",
-      "source": "서울신문",
-      "url": "https://www.seoul.co.kr/news/life/health-news/2026/12/17/20261217500292",
-      "title": {
-        "ko": "인지기능만 챙기다 콩팥 놓친다…치매 환자가 꼭 경계할 급성 질환 [헬스픽]",
-        "en": "Watching cognition, missing the kidneys: the acute condition dementia patients must guard against"
-      },
-      "summary": {
-        "ko": "스웨덴 카롤린스카연구소 연구팀이 스웨덴 의료등록자료 84만 6,610명(치매 진단자 21만 9,278명·대조군 62만 7,332명)을 분석한 결과, 치매 진단 약 3년 전부터 급성 신손상 위험이 9% 높아지기 시작해 진단 직후 2주에 약 2배로 정점을 찍었고 이후에도 장기간 높게 유지됐다. 혈관성 치매·루이소체 치매·파킨슨병 치매에서 두드러졌으며, 연구진은 치매 관리에서 인지기능뿐 아니라 신장 기능과 복용 약물·탈수 점검을 함께 강조했다. 관찰연구로 인과관계는 단정할 수 없으며 국제학술지 ‘노화와 노인의학’에 게재됐다.",
-        "en": "A Karolinska Institutet study analyzing 846,610 Swedish health records (219,278 dementia patients and 627,332 controls) found acute kidney injury risk was 9% higher from about three years before dementia diagnosis, peaked at roughly twofold in the first two weeks after diagnosis, and stayed elevated long term. The link was most pronounced in vascular, Lewy body and Parkinson's dementia; the authors urge checking kidney function, medications and dehydration alongside cognition. As an observational study it cannot establish causation; published in an international journal on aging and geriatrics."
-      },
-      "points": {
-        "ko": [
-          "카롤린스카연구소, 스웨덴 의료기록 84만 6,610명 분석(치매 21만 9,278명 대 비치매 62만 7,332명)",
-          "진단 약 3년 전부터 급성 신손상 위험 9%↑, 진단 직후 2주에 약 2배로 정점…이후에도 장기간 높은 수준",
-          "혈관성·루이소체·파킨슨병 치매에서 두드러져…관찰연구로 인과 단정 못 해, ‘노화와 노인의학’ 게재"
-        ],
-        "en": [
-          "Karolinska Institutet analyzed 846,610 Swedish health records (219,278 dementia cases vs 627,332 controls)",
-          "Acute kidney injury risk rose 9% from ~3 years pre-diagnosis and peaked at ~2× in the two weeks after diagnosis, remaining elevated",
-          "Strongest in vascular, Lewy body and Parkinson's dementia; observational study, published in an international aging/geriatrics journal"
-        ]
-      }
-    },
-    {
-      "id": "2026-12-19-segye-inositol-infertility-false-ads",
-      "date": "2026-12-19",
-      "cat": "policy",
-      "source": "세계일보",
-      "url": "https://www.segye.com/newsView/20261218511151",
-      "title": {
-        "ko": "‘이노시톨’ 난임에 효과 없는데…오은영 박사 광고로 80억 매출 올린 업체 적발",
-        "en": "Inositol has no proven infertility benefit: firm got 8.6bn won in sales via celebrity-doctor ads"
-      },
-      "summary": {
-        "ko": "식품의약품안전처가 12월 18일 일반식품을 난임·불임 개선이나 난소 질환에 효과가 있는 것처럼 부당 광고한 업체 38개소를 적발했다. 적발 제품은 38만 6,000개·판매액 약 167억원 규모로, 의사 출신 유명 방송인을 광고 모델로 내세워 미오이노시톨을 광고한 한 업체는 한 제품으로 약 86억원의 매출을 올렸다. 식약처는 지방정부에 행정처분을 요청하고 경찰에 고발했으며, 전문가는 이노시톨의 난임 개선 효능이 입증된 바 없는 단순 식품첨가물이라고 밝혔다.",
-        "en": "The Ministry of Food and Drug Safety said Dec 18 it caught 38 businesses falsely advertising ordinary foods as improving infertility or ovarian conditions, with 386,000 products and about 16.7 billion won in sales. One firm that featured a celebrity doctor in its ads made about 8.6 billion won from a single myo-inositol product. MFDS requested administrative penalties from local governments and filed police complaints; experts said inositol is a simple food additive with no proven infertility benefit."
-      },
-      "points": {
-        "ko": [
-          "식약처 12/18, 일반식품을 난임·불임·난소질환에 효과 있는 것처럼 광고한 38개소 적발",
-          "제품 38만 6,000개·판매액 약 167억원…유명 방송인 광고 업체는 한 제품으로 약 86억원 매출",
-          "행정처분 요청·경찰 고발…“미오이노시톨은 단순 식품첨가물, 난임 효능 입증 안 돼”"
-        ],
-        "en": [
-          "MFDS said Dec 18 it caught 38 businesses advertising ordinary foods as treating infertility or ovarian conditions",
-          "386,000 products, about 16.7 billion won in sales; one firm with a celebrity-doctor ad made about 8.6 billion won on one product",
-          "Referred for administrative penalties and police complaints; experts say myo-inositol is a food additive with no proven infertility benefit"
-        ]
-      }
-    },
-    {
-      "id": "2026-12-19-fnnews-boncho-yeodam-chiljeong-hwabyeong",
-      "date": "2026-12-19",
-      "cat": "mental",
-      "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612141041520711",
-      "title": {
-        "ko": "[한동하의 본초여담] 뜨거운 죽을 먹어도 얼음처럼 차가웠다",
-        "en": "[Han Dong-ha's Herbal Notes] She felt even hot porridge cold as ice"
-      },
-      "summary": {
-        "ko": "한동하 한의사가 고전 한의서 기록을 바탕으로 칠정(七情) 울결로 인한 화병 사례를 소개하는 ‘본초여담’ 칼럼이다. 첩을 들인 뒤 분노와 원망을 품은 부인이 땀을 흘리고 뜨거운 죽도 얼음처럼 차갑게 느끼는 증상을 보였으나 보중익기탕·삼기탕으로는 차도가 없었고, 현맥(弦脈)을 통해 간기 울결을 짚어낸 의원이 분심기음(分心氣飮)을 처방해 완치했다는 이야기다. 필자는 분심기음이 요즘에도 화병에 많이 처방된다고 밝히며, 심리적 스트레스가 자율신경계에 영향을 미쳐 발한·체온감각 변화·소화장애를 유발한다는 현대의학 설명도 덧붙였다.",
-        "en": "In this column, Korean medicine doctor Han Dong-ha recounts a classical case of hwabyeong (anger-induced illness) caused by stagnated seven emotions. A woman who bore anger and resentment after her husband took a concubine sweated heavily and felt hot porridge as cold as ice; tonifying formulas failed, but a physician who detected a wiry (hyun) pulse diagnosed liver-qi stagnation and cured her with Bunsimgi-eum. The author notes the formula is still widely prescribed for hwabyeong and adds the modern view that psychological stress disturbs the autonomic nervous system, causing sweating, altered temperature sensation and digestive trouble."
-      },
-      "points": {
-        "ko": [
-          "한동하 한의사 ‘본초여담’ 칼럼, 고전 치험례의 칠정 울결 화병 사례 소개",
-          "땀·냉감(뜨거운 죽도 차갑게 느낌)이 보중익기탕·삼기탕으로 낫지 않았으나, 현맥으로 간기 울결을 진단해 분심기음으로 완치",
-          "“분심기음은 요즘에도 화병에 많이 처방”…스트레스가 자율신경계 영향을 미쳐 발한·체온감각·소화장애 유발"
-        ],
-        "en": [
-          "Column by Korean medicine doctor Han Dong-ha reviewing a classical case of seven-emotion stagnation (hwabyeong)",
-          "Sweating and cold sensations failed tonifying formulas; a wiry pulse pointed to liver-qi stagnation, and Bunsimgi-eum relieved all symptoms",
-          "Notes Bunsimgi-eum is still commonly used for hwabyeong; modern medicine also links stress to autonomic symptoms"
-        ]
-      }
-    },
-    {
-      "id": "uae-km-license-2026-12-18",
-      "date": "2026-12-18",
-      "cat": "policy",
-      "source": "뉴스1",
-      "url": "https://www.news1.kr/bio/welfare-medical/6390744",
-      "title": {
-        "ko": "UAE 의료제도에 진입한 한의약…첫 한의사 면허 나왔다",
-        "en": "Korean medicine enters the UAE health system with its first practitioner licence"
-      },
-      "summary": {
-        "ko": "한국한의약진흥원은 12월 17일 아랍에미리트(UAE)에서 한국 한의사 면허가 처음 발급됐다고 밝혔다. 보건복지부와 진흥원이 2023년 UAE 정부에 면허 신설을 제안했고, UAE는 2025년 3월 의료인 자격요건(PQR)에 '한국 한의사(Traditional Korean Medicine Practitioner)' 면허 기준을 신설했다. 진흥원은 현지 보건당국과 시술 범위 확대, 보험 적용 개선, 표준임상진료지침 개발 등을 논의하는 실무협의체를 구성할 방침이다.",
-        "en": "The National Institute for Korean Medicine Development said on 17 December that the first licence for a Korean medicine practitioner had been issued in the United Arab Emirates. The health ministry and the institute proposed the new licence to the UAE government in 2023, and in March 2025 the UAE added a 'Traditional Korean Medicine Practitioner' licence to its professional qualification requirements. The institute plans a working group with local health authorities on expanding the scope of practice, improving insurance coverage and developing standard clinical practice guidelines."
-      },
-      "points": {
-        "ko": [
-          "한국한의약진흥원, UAE에서 한국 한의사 면허 첫 발급(12월 17일 발표)",
-          "복지부·진흥원 2023년 면허 신설 제안, UAE는 2025년 3월 의료인 자격요건에 '한국 한의사' 기준 신설",
-          "시술 범위·보험 적용·표준임상진료지침 등 후속 과제 논의 위한 실무협의체 구성 예정"
-        ],
-        "en": [
-          "NIKOM announces first Korean medicine practitioner licence issued in the UAE (17 December)",
-          "Ministry and NIKOM proposed the licence in 2023; UAE added the 'Korean medicine practitioner' criterion in March 2025",
-          "Working group planned on scope of practice, insurance coverage and standard clinical guidelines"
-        ]
-      }
-    },
-    {
-      "id": "solitary-dementia-drama-2026-12-18",
-      "date": "2026-12-18",
-      "cat": "mental",
-      "source": "한겨레",
-      "url": "https://www.hani.co.kr/arti/society/rights/1292683.html",
-      "title": {
-        "ko": "“잊어도 살아집니다”…치매 100만명 시대, 혼자 사는 사람들의 이야기",
-        "en": "Living alone with dementia: Korea's million-patient era and a three-part short drama"
-      },
-      "summary": {
-        "ko": "보건복지부가 12월 17일 유튜브에 3부작 숏드라마 '잊어도 살아지는 날들'을 공개했다. 1인 가구 출판기획자가 60대에 경도인지장애 진단을 받고 지역 치매안심센터의 돌봄과 지인의 도움으로 일상을 이어가는 이야기로, 치매안심센터와 치매안심재산관리서비스 등 정부 사업도 보여준다. 복지부는 65세 이상 추정 치매 환자가 올해 100만 명을 넘어 2030년 121만 명, 2050년 226만 명에 이를 것으로 전망했다.",
-        "en": "The Ministry of Health and Welfare released a three-part short drama, 'Days We Live Even If We Forget', on YouTube on 17 December. It follows a publishing planner living alone who is diagnosed with mild cognitive impairment in her 60s and keeps up her daily life with help from a local dementia relief centre and friends, and it also shows government schemes such as dementia relief centres and the dementia-safe property management service. The ministry projects that people aged 65 and over with dementia will exceed one million this year, reaching 1.21 million by 2030 and 2.26 million by 2050."
-      },
-      "points": {
-        "ko": [
-          "복지부, 1인 가구 치매 소재 3부작 숏드라마 '잊어도 살아지는 날들'을 12월 17일 유튜브에 공개",
-          "경도인지장애부터 경증 치매까지의 진행 과정과 치매안심센터·치매안심재산관리서비스 등 정부 지원 사업 소개",
-          "65세 이상 추정 치매 환자 올해 100만 명 넘어 2030년 121만 명·2050년 226만 명 전망"
-        ],
-        "en": [
-          "Ministry releases three-part short drama 'Days We Live Even If We Forget' on YouTube on 17 December",
-          "Depicts progression from mild cognitive impairment to mild dementia and government services such as dementia relief centres",
-          "Estimated dementia patients aged 65+ exceed 1 million this year, projected at 1.21 million by 2030 and 2.26 million by 2050"
-        ]
-      }
-    },
-    {
-      "id": "mfds-clinical-trial-gmp-2026-12-18",
-      "date": "2026-12-18",
-      "cat": "policy",
-      "source": "식품의약품안전처",
-      "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50617",
-      "title": {
-        "ko": "[보도참고] 식약처, 임상시험용의약품 제조·품질관리기준(GMP) 국제조화 추진",
-        "en": "MFDS aligns clinical trial medicine GMP with international standards"
-      },
-      "summary": {
-        "ko": "식품의약품안전처가 임상시험용의약품 제조·품질관리기준(GMP)의 국제조화를 위해 「의약품 제조 및 품질관리에 관한 규정」을 12월 18일 개정 고시했다. 의약품실사상호협력기구(PIC/S)의 최신 임상시험용의약품 GMP 개정사항을 반영해 일탈 기록·조사 등 의약품품질시스템 세부기준을 명확히 하고, 개발 단계를 고려한 공정 밸리데이션과 참조검체 보관 요건을 합리화했다. 식약처는 이번 개정이 국내 임상시험용의약품의 품질 확보와 국제 경쟁력 강화에 도움이 될 것으로 기대했다.",
-        "en": "The Ministry of Food and Drug Safety revised its regulations on good manufacturing practice for medicinal products on 18 December to align clinical trial medicine GMP with international standards. Reflecting the latest PIC/S amendments, the revision clarifies detailed criteria such as recording and investigating deviations under the pharmaceutical quality system and rationalises process validation considering the development stage and the storage of reference samples. The ministry expects the revision to help secure the quality of domestic clinical trial medicines and strengthen international competitiveness."
-      },
-      "points": {
-        "ko": [
-          "식약처, 「의약품 제조 및 품질관리에 관한 규정」 12월 18일 개정 고시",
-          "PIC/S 최신 임상시험용의약품 GMP 반영 — 일탈 관리 등 세부기준 명확화, 개발단계 고려한 공정 밸리데이션",
-          "참조검체를 생산국 또는 양국 관리방안이 마련된 상대국에서 보관하도록 합리화"
-        ],
-        "en": [
-          "MFDS revises the regulation on good manufacturing practice for medicinal products on 18 December",
-          "Reflects latest PIC/S clinical trial GMP: clearer deviation management and development-stage process validation",
-          "Allows reference samples to be stored in the producing country or a partner country with agreed arrangements"
-        ]
-      }
-    },
-    {
-      "id": "jeonbuk-welfare-health-2026-12-18",
-      "date": "2026-12-18",
-      "cat": "policy",
-      "source": "이투데이",
-      "url": "https://www.etoday.co.kr/news/view/2662474",
-      "title": {
-        "ko": "국립의전원 설립 확정·노인일자리 역대 최대…전북도, 복지·보건 성과 발표",
-        "en": "Jeonbuk unveils welfare and health results: national medical school and record senior jobs"
-      },
-      "summary": {
-        "ko": "전북특별자치도가 12월 17일 '2026년 복지·보건분야 주요성과와 2027년 추진계획'을 발표했다. 국립의학전문대학원 남원 설립이 확정돼 내년도 국가 예산에 43억 원이 반영됐고, 한의약 육성지역계획은 3년 연속 최우수 기관에 선정됐다. 노인일자리는 역대 최대인 8만 9,633개를 확보했으며, 3월부터 14개 시군에서 의료·요양 통합돌봄을 시행해 어르신 7,471명에게 서비스를 연계했다.",
-        "en": "Jeonbuk Special Self-Governing Province announced its 2026 welfare and health results and 2027 plans on 17 December. A national graduate medical school was confirmed for Namwon with 4.3 billion won in next year's national budget, and the province was named the best institution for its Korean medicine development plan for a third straight year. It secured a record 89,633 senior jobs, and since March has linked 7,471 older adults to medical and long-term care through integrated care in 14 cities and counties."
-      },
-      "points": {
-        "ko": [
-          "전북도, 12월 17일 복지·보건분야 성과와 2027년 추진계획 발표",
-          "국립의전원 남원 설립 확정·내년 국가예산 43억 원 반영, 한의약 육성지역계획 3년 연속 최우수",
-          "노인일자리 역대 최대 8만 9,633개, 14개 시군 통합돌봄으로 어르신 7,471명 연계"
-        ],
-        "en": [
-          "Jeonbuk announces welfare and health results and 2027 plans on 17 December",
-          "National graduate medical school confirmed for Namwon with 4.3 billion won; Korean medicine plan ranked best for third year",
-          "Record 89,633 senior jobs; integrated care links 7,471 older adults across 14 cities and counties"
-        ]
-      }
-    },
-    {
-      "id": "galaxy-watch-sleep-apnea-2026-12-18",
-      "date": "2026-12-18",
-      "cat": "mental",
-      "source": "헤럴드경제",
-      "url": "https://biz.heraldcorp.com/article/10974132",
-      "title": {
-        "ko": "갤럭시 워치 건강 지킴이 되나?… ‘수면 무호흡 기능’, 병원 표준검사와 94% 일치",
-        "en": "Galaxy Watch sleep apnea detection matches hospital standard test 94% of the time"
-      },
-      "summary": {
-        "ko": "삼성전자가 미국 스탠퍼드 의과대학과 공동으로 진행한 갤럭시 워치 수면 무호흡 감지 기능 임상 연구에서 병원 표준 검사인 수면 다원 검사와 94% 일치하는 결과를 얻었다고 12월 18일 밝혔다. 2024년 12월부터 약 12개월간 152명을 대상으로 1,850시간 분량의 수면 데이터를 분석했으며, 중증도~중증 수면 무호흡증 확진 참가자의 94%에서 같은 이상 징후가 감지됐다. 이 기능은 84개국에서 지원되고 진단 이력이 없는 만 18세 이상이 대상이며, 전문 의료 진단과 상담을 대체하지 않는다.",
-        "en": "Samsung Electronics said on 18 December that a joint clinical study with Stanford University School of Medicine found its Galaxy Watch sleep apnea detection matched attended polysomnography, the hospital standard, 94% of the time. The study analysed 1,850 hours of sleep data from 152 participants over about 12 months from December 2024, detecting the same abnormal signs in 94% of participants confirmed with moderate-to-severe sleep apnea. The feature is available in 84 countries for adults 18 and over with no prior diagnosis and does not replace professional medical diagnosis or consultation."
-      },
-      "points": {
-        "ko": [
-          "삼성전자·스탠퍼드 의대 공동 연구, 갤럭시 워치 수면 무호흡 감지가 수면 다원 검사와 94% 일치",
-          "152명·1,850시간 수면 데이터 분석, 중증도~중증 확진 참가자 94%에서 이상 징후 감지",
-          "84개국 지원·만 18세 이상 대상, 전문 의료 진단과 상담을 대체하지 않아"
-        ],
-        "en": [
-          "Samsung-Stanford study: Galaxy Watch sleep apnea detection matches polysomnography 94% of the time",
-          "1,850 hours of sleep data from 152 participants; signs detected in 94% of confirmed moderate-to-severe cases",
-          "Available in 84 countries for adults 18+; does not replace professional diagnosis or consultation"
-        ]
-      }
-    },
-    {
-      "id": "daegu-digital-health-2026-12-18",
-      "date": "2026-12-18",
-      "cat": "digital",
-      "source": "서울경제",
-      "url": "https://www.sedaily.com/article/20128349",
-      "title": {
-        "ko": "[2026 지역경제리더]FDA 허가·CES 혁신상까지…디지털헬스 선도도시 도약 이끈다",
-        "en": "From FDA clearance to a CES award: Daegu's push to lead in digital health"
-      },
-      "summary": {
-        "ko": "대구디지털혁신진흥원(DIP)이 과기정통부와 대구시 지원으로 2024년부터 3년간 총 300억 원 규모로 추진한 'AI 기반 뇌발달질환 디지털의료기기 실증지원사업' 성과를 소개했다. 엘브이아이에스코리아의 뇌파 분석 솔루션 '뉴로매치'가 미국 FDA 510(k) 심사를 통과하고 에디슨 어워즈 은상을 받았으며, 인더텍의 시선추적 기반 인지훈련 '아이어스 포커스'는 CES 2026 디지털헬스 부문 혁신상을 수상했다. 원소프트다임은 동국제강 포항공장 근로자 62명을 대상으로 웨어러블 수면 모니터링을 실증해 평균 수면시간이 5시간 28분에서 6시간 2분으로 늘고 만족도 87.72점을 기록했다.",
-        "en": "The Daegu Digital Innovation Promotion Agency (DIP) presented results from a three-year, 30 billion won programme funded by the science ministry and Daegu city since 2024 to test AI-based digital medical devices for brain development disorders. An EEG analysis solution named NeuroMatch cleared the US FDA's 510(k) review and won a silver Edison Award, while a gaze-tracking cognitive training tool, Eyeus Focus, won a CES 2026 digital health innovation award. One participating company piloted wearable sleep monitoring with 62 workers at Dongkuk Steel's Pohang plant, raising average sleep from 5 hours 28 minutes to 6 hours 2 minutes with a satisfaction score of 87.72 out of 100."
-      },
-      "points": {
-        "ko": [
-          "대구 DIP, 과기정통부·대구시 지원으로 2024년부터 3년간 300억 원 규모 뇌발달질환 디지털의료기기 실증사업 추진",
-          "뉴로매치 FDA 510(k) 통과·에디슨 어워즈 은상, 아이어스 포커스 CES 2026 디지털헬스 혁신상",
-          "동국제강 포항공장 근로자 62명 웨어러블 수면 모니터링 실증, 평균 수면시간 34분 늘고 만족도 87.72점"
-        ],
-        "en": [
-          "Daegu DIP ran a three-year, 30 billion won AI digital medical device pilot for brain development disorders from 2024",
-          "NeuroMatch cleared FDA 510(k) and won a silver Edison Award; Eyeus Focus won a CES 2026 digital health innovation award",
-          "Wearable sleep monitoring for 62 Dongkuk Steel workers added 34 minutes of average sleep, satisfaction 87.72"
-        ]
-      }
-    },
-    {
-      "id": "angel-suit-h10-donation-2026-12-18",
-      "date": "2026-12-18",
-      "cat": "digital",
-      "source": "서울경제",
-      "url": "https://www.sedaily.com/article/20128396",
-      "title": {
-        "ko": "하나은행 충청하나그룹, 엔젤슈트 기탁…장애인 보행훈련과 일상 복귀 지원",
-        "en": "Hana Bank's Chungcheong group donates Angel Suit H10 for gait rehabilitation"
-      },
-      "summary": {
-        "ko": "하나은행 충청하나그룹이 12월 18일 대전시와 행복한우리복지관에 약 3,300만 원 상당의 웨어러블 보행재활로봇 '엔젤슈트 H10' 1대를 기탁했다. 이 로봇은 행복한우리복지관에서 장애인의 보행훈련과 일상 복귀를 위한 재활에 활용된다. 허태정 대전시장은 장애인이 다시 걷고 일상으로 복귀하는 데 힘이 되도록 재활과 돌봄서비스를 강화하겠다고 밝혔다.",
-        "en": "Hana Bank's Chungcheong group donated one Angel Suit H10 wearable gait rehabilitation robot, worth about 33 million won, to Daejeon city and the Happy Woori Welfare Centre on 18 December. The robot will be used at the centre for gait training and rehabilitation to help people with disabilities return to daily life. Mayor Heo Tae-jeong said the city would strengthen rehabilitation and care services so the robot helps residents walk again and return to their routines."
-      },
-      "points": {
-        "ko": [
-          "하나은행 충청하나그룹, 12월 18일 대전시·행복한우리복지관에 웨어러블 보행재활로봇 기탁",
-          "약 3,300만 원 상당 '엔젤슈트 H10' 1대, 장애인 보행훈련과 일상 복귀 재활에 활용",
-          "대전시, 재활과 돌봄서비스 강화 계획 밝혀"
-        ],
-        "en": [
-          "Hana Bank's Chungcheong group donates a wearable gait rehabilitation robot to Daejeon and Happy Woori Welfare Centre on 18 December",
-          "One Angel Suit H10 worth about 33 million won for gait training and return to daily life",
-          "Daejeon says it will strengthen rehabilitation and care services"
         ]
       }
     }
