@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "generator": "bin/modu (KT 이음큐브 ieum / SKT 에이닷올 adot)",
   "count": 60,
   "categories": [
@@ -20,6 +20,60 @@
     }
   ],
   "items": [
+    {
+      "id": "mfds-2026-12-31-16431",
+      "date": "2026-12-31",
+      "cat": "policy",
+      "source": "식품의약품안전처",
+      "url": "https://www.mfds.go.kr/brd/m_76/view.do?seq=16431",
+      "title": {
+        "ko": "의료기기 임상시험기관 지정현황 (2026.12.31 기준, 공고 제2026-620호)",
+        "en": "List of Designated Medical Device Clinical Trial Institutions (as of Dec 31, 2026)"
+      },
+      "summary": {
+        "ko": "식품의약품안전처 의료기기허가과가 「의료기기법 시행규칙」 제21조 제8항에 따라 2026년 12월 31일 기준 의료기기 임상시험기관 지정현황을 공고(제2026-620호)했다.",
+        "en": "On December 31, 2026, the MFDS Medical Device Approval Division released Notice No. 2026-620 updating designated medical device clinical trial institutions."
+      },
+      "points": {
+        "ko": [
+          "공고번호 제2026-620호, 등록일 2026-12-31 최신 지정현황 반영",
+          "근거: 「의료기기법 시행규칙」 제21조 제8항 (담당: 의료기기허가과 043-719-5371)",
+          "원문 게시판에서 PDF·XLSX 목록 파일 제공"
+        ],
+        "en": [
+          "Notice No. 2026-620, published December 31, 2026",
+          "Issued under Article 21(8) of the Medical Devices Act Enforcement Rules",
+          "PDF and XLSX spreadsheets available on the official MFDS board"
+        ]
+      }
+    },
+    {
+      "id": "mfds-2026-12-31-16093",
+      "date": "2026-12-31",
+      "cat": "policy",
+      "source": "식품의약품안전처",
+      "url": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16093",
+      "title": {
+        "ko": "[식약처 가이드라인] 디지털융합의약품 임상시험 가이드라인(민원인 안내서)",
+        "en": "[MFDS Guideline] Clinical Trial Guideline for Digital Combination Medicinal Products"
+      },
+      "summary": {
+        "ko": "식품의약품안전처 약효동등성과가 2026년 12월 31일 디지털융합의약품 임상시험 가이드라인(민원인 안내서, 안내서-1604-01)을 제정·게시했다.",
+        "en": "On December 31, 2026, the MFDS Bioequivalence Division published the Clinical Trial Guideline for Digital Combination Medicinal Products (Guide-1604-01)."
+      },
+      "points": {
+        "ko": [
+          "등록번호 안내서-1604-01, 고시·등록일 2026-12-31 신규 제정",
+          "담당 부서: 식품의약품안전처 약효동등성과 (043-719-3155)",
+          "원문 게시판에서 PDF 첨부파일 제공"
+        ],
+        "en": [
+          "Newly issued as Guide-1604-01 on December 31, 2026",
+          "Responsible division: MFDS Bioequivalence Division (+82-43-719-3155)",
+          "Full guideline PDF attached on the official MFDS board"
+        ]
+      }
+    },
     {
       "id": "2026-12-31-sedaily-young-women-depression",
       "date": "2026-12-31",
@@ -1583,60 +1637,6 @@
           "Funding covers 21 core (KRW 6.345B), 28 translational (KRW 10.284B), and 9 therapeutic development (KRW 5.874B) projects.",
           "Prioritizes functional organoid advancement, in vivo validation, and follow-on relay translational projects.",
           "Separates Phase 1 and Phase 2 support tracks and raises per-project funding ceilings for Phase 2 trials."
-        ]
-      }
-    },
-    {
-      "id": "2026-12-22-kcilbo-yuseong-ai-care-pilot",
-      "date": "2026-12-22",
-      "cat": "digital",
-      "source": "경충일보",
-      "url": "https://www.kcilbo.com/articles/2026122252993",
-      "title": {
-        "ko": "유성구, 인공지능 기술로 돌봄 사각지대 줄인다",
-        "en": "Yuseong-gu turns to AI to close care blind spots"
-      },
-      "summary": {
-        "ko": "대전 유성구가 내년 3월까지 비접촉 생체신호 기반 'AI 안심돌봄 플랫폼'과 스마트폰 기반 'AI 구강관리' 두 가지 실증사업을 진행한다. ㈜슬립웨이브와 함께하는 AI 안심돌봄 플랫폼은 침대에 설치한 비접촉 센서로 심박·호흡·수면 패턴을 측정해 AI로 이상 징후를 분석하며, 독거 어르신 등 13가구에 설치를 마쳤다. ㈜아이클로의 '홈덴(HOMEDEN)'을 활용한 AI 구강관리는 스마트폰으로 입안을 촬영하면 AI가 충치 의심 부위와 잇몸 상태를 분석하고 치과의사 검토를 거친 리포트를 제공하며, 현재 거동 불편 어르신 6명이 이용 중이고 대상자를 15명으로 늘릴 계획이다.",
-        "en": "Yuseong-gu in Daejeon is running two pilot projects through March next year: an AI safe-care platform using contactless vital-sign sensors and a smartphone-based AI oral care service. The platform, with Sleepwave, uses a contactless sensor on the bed to measure heart rate, respiration and sleep patterns and AI to analyze abnormal signs; it has been installed in 13 households, including seniors living alone. The oral care service uses Iclo's HOMEDEN, in which a smartphone photo of the mouth is analyzed by AI for suspected cavities and gum condition and a report is reviewed by a dentist; six mobility-limited seniors are using it now, with plans to expand to 15."
-      },
-      "points": {
-        "ko": [
-          "대전 유성구, 내년 3월까지 비접촉 'AI 안심돌봄 플랫폼'과 스마트폰 'AI 구강관리' 실증",
-          "슬립웨이브 센서로 심박·호흡·수면 패턴을 측정해 이상 징후 분석…독거 어르신 등 13가구 설치",
-          "아이클로 '홈덴'은 입안 사진을 AI가 분석해 치과의사 검토 리포트 제공…현재 6명, 15명으로 확대 예정"
-        ],
-        "en": [
-          "Yuseong-gu runs pilots through March: a contactless 'AI safe-care platform' and smartphone 'AI oral care'",
-          "Sleepwave bedside sensors measure heart rate, breathing and sleep to flag anomalies; installed in 13 households including seniors living alone",
-          "Iclo's HOMEDEN has AI assess mouth photos with a dentist-reviewed report; 6 users now, expanding to 15"
-        ]
-      }
-    },
-    {
-      "id": "2026-12-22-etoday-medical-ai-workforce-design",
-      "date": "2026-12-22",
-      "cat": "digital",
-      "source": "이투데이",
-      "url": "https://www.etoday.co.kr/news/view/2663642",
-      "title": {
-        "ko": "[진단과 제언] 의료 AI, 현장 인력과 함께 설계해야",
-        "en": "[Diagnosis & Proposal] Medical AI must be designed with the workforce on the ground"
-      },
-      "summary": {
-        "ko": "손윤희 연세대 의과대학 예방의학교실 연구교수가 2027년 보건복지부 예산안에 '전국민 AI 기본의료' 2,467억 원과 돌봄로봇 등 돌봄 AI 예산 377억 원이 편성된 것을 두고, AI가 현장에 안착하려면 기술 자체보다 사람과 서비스의 연계가 핵심이라고 짚었다. AI가 위험 징후를 찾아내도 문을 두드려 사정을 살피는 일은 방문간호사·재택의료팀·사회복지 공무원의 몫이며, AI 사업은 기존 사업과 따로 갈 것이 아니라 현장 인력과 함께 설계돼야 한다는 것이다. 예산의 성적표도 도입 규모나 이용자 수가 아니라 지역 간 건강 격차 감소와 미충족 진료 해소 같은 결과로 평가해야 한다고 강조했다.",
-        "en": "In a column, Son Yun-hee, a research professor in Yonsei University College of Medicine's Department of Preventive Medicine, notes that the 2027 health ministry budget sets aside 246.7 billion won for 'AI basic healthcare for all' and 37.7 billion won for care AI including care robots, and argues that making AI stick depends less on the technology than on how it connects to people and services. AI can flag risks, she writes, but visiting nurses, home-care teams and social welfare officials are still the ones who knock on doors; AI projects should be designed with the existing workforce rather than run separately. She urges that the budget be judged by outcomes such as narrowing regional health gaps and unmet care needs, not by deployment counts or users."
-      },
-      "points": {
-        "ko": [
-          "2027년 복지부 예산안에 '전국민 AI 기본의료' 2,467억 원, 돌봄로봇 등 돌봄 AI 377억 원 편성",
-          "위험을 찾아내는 AI와 그 위험을 덜어 주는 사람(방문간호사·재택의료팀·복지 공무원)은 다른 일…현장 인력과 함께 설계해야",
-          "성과는 도입 병원 수·이용자 수가 아니라 지역 건강 격차 감소·미충족 진료 해소 등 결과로 평가해야"
-        ],
-        "en": [
-          "2027 health budget includes 246.7 billion won for 'AI basic healthcare for all' and 37.7 billion won for care AI including care robots",
-          "Spotting risk is not the same as addressing it; visiting nurses, home-care teams and welfare officials still do the door-to-door work, so AI must be designed with them",
-          "Evaluate by outcomes—narrower regional health gaps, less unmet need—not by the number of sites or users"
         ]
       }
     }
